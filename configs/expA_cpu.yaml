@@ -1,0 +1,50 @@
+# Experiments A + C at CPU scale (2 cores): QM9S subsample, smaller spectral transformer,
+# 80 cm^-1 windows of 10 points, one seed. Same objective, augmentations, evaluation and conformal code
+# as expA_clip.yaml; only capacity and budget differ.
+name: main
+data: data/qm9s_grid4.npz
+exp_data: null
+out_dir: results/expA
+split_dir: data/splits_qm9s_25k
+split: scaffold
+seed: 0
+max_molecules: 25000
+model:
+  backbone: DeepChem/ChemBERTa-77M-MLM   # pinned revision ed8a537
+  adapt: lora
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.1
+  pooling: mean
+  spec_d: 128
+  spec_layers: 3
+  spec_heads: 4
+  spec_ff: 256
+  pe: physical
+  emb_dim: 128
+  init_temp: 0.07
+  grad_checkpoint: true      # activation checkpointing: same model, less memory (2 CPU cores, 7.6 GB)
+tokens:
+  window: 80.0             # 80 cm^-1 windows x 10 points = 8 cm^-1 sampling (as 40 x 5)
+  points_per_window: 10
+train:
+  epochs: 8
+  batch_size: 256
+  lr: 1.0e-3
+  lr_mol: 5.0e-4
+  weight_decay: 0.01
+  lambda_msm: 0.5
+  mask_ratio: 0.3
+  mask_span: [1, 2]        # 80-160 cm^-1 spans (protocol: 2-6 windows of 20 cm^-1 = 40-120 cm^-1)
+  msm_pretrain_epochs: 0
+  smiles_aug: true
+  phys_aug: true
+  view_probs: {both: 0.5, ir: 0.25, raman: 0.25}
+  workers: 1
+eval:
+  alphas: [0.1, 0.05]
+  full_library: true
+  novelty_bins: true
+  truncations:
+    fingerprint_only: [500, 1800]
+    no_XH: [500, 2600]

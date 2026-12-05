@@ -1,0 +1,29 @@
+# Experiment B at CPU scale (2 cores, no GPU): one seed, shorter schedule. Same models,
+# split, loss and metrics as expB_repr.yaml; only the training budget differs.
+data: data/mol2raman_grid4.npz
+out_dir: results/expB
+split_dir: data/splits_m2r
+split: scaffold
+seed: 0
+modality: raman
+alphas: [0.1, 0.05]
+model:
+  family: gine
+  backbone: DeepChem/ChemBERTa-77M-MLM   # pinned revision ed8a537
+  adapt: lora
+  lora_r: 8
+  lora_alpha: 16
+  smiles_mode: canonical
+  tta: 10
+  feats: none
+  gine_layers: 4
+  gine_d: 256
+  k: 10
+train:
+  epochs: 20
+  batch_size: 128
+  lr: 1.0e-3
+  lr_mol: 5.0e-4
+  weight_decay: 1.0e-4
+  patience: 5
+  workers: 1

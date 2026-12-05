@@ -1,0 +1,16 @@
+torch>=2.2
+transformers>=4.40
+peft>=0.10
+rdkit>=2024.3.1
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.4
+pyyaml>=6.0
+matplotlib>=3.8
+jcamp>=1.2          # NIST JCAMP-DX parsing (fetch_nist_ir.py)
+requests>=2.31
+pytest>=8.0
+python-docx>=1.1    # fill_manuscript.py
+# Experiment E only (full RamanBench protocol needs its patched AutoGluon fork, see its docs):
+# raman-bench

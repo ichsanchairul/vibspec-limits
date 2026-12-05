@@ -1,0 +1,11 @@
+# Smoke test for Experiment B on TOY data (random ChemBERTa-shaped backbone). Numbers meaningless.
+data: data/toy.npz
+out_dir: results/smoke_s2s
+split_dir: data/splits_toy
+split: scaffold
+seed: 0
+modality: raman
+alphas: [0.1]
+model: {family: chemberta, backbone: DeepChem/ChemBERTa-77M-MLM, offline_tiny: true, adapt: full,
+        smiles_mode: canonical, tta: 3, feats: none, gine_layers: 2, gine_d: 64, k: 5}
+train: {epochs: 2, batch_size: 64, lr: 1.0e-3, lr_mol: 3.0e-4, weight_decay: 1.0e-4, patience: 5, workers: 0}

@@ -1,0 +1,593 @@
+{
+ "baseline": "chemberta|lora|canonical|tta=0|none",
+ "reference_gnn": "gine|L=4|none",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "gine_val_sis": {
+  "gine|L=1|none": 0.5736479998670907,
+  "gine|L=2|none": 0.5918651252872098,
+  "gine|L=4|none": 0.5983701751268843
+ },
+ "contrasts": {
+  "gap|sis": {
+   "mean_diff": 0.05347821648118883,
+   "ci_lo": 0.052219014338252996,
+   "ci_hi": 0.05472462648859885,
+   "p": 0.0,
+   "z": 68.16203381465007,
+   "rank_biserial": 0.8055028484855545,
+   "per_stratum": [
+    0.05232279688719307,
+    0.05116096412204557,
+    0.05695088843432782
+   ],
+   "sd_strata": 0.003063013502113769,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|canonical|tta=0|ecfp2 - base|sis": {
+   "mean_diff": 0.005175719531313468,
+   "ci_lo": 0.003842759218297957,
+   "ci_hi": 0.006510819337045293,
+   "p": 1.0945122025196284e-17,
+   "z": 8.563542792276998,
+   "rank_biserial": 0.10119941742149839,
+   "per_stratum": [
+    0.0053469544589182325,
+    0.005073422684300852,
+    0.00510678145072132
+   ],
+   "sd_strata": 0.00014922885829533937,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 2.1890244050392568e-17
+  },
+  "chemberta|lora|randomized|tta=0|none - base|sis": {
+   "mean_diff": -0.02200489266598572,
+   "ci_lo": -0.02285779049995059,
+   "ci_hi": -0.0211265775674387,
+   "p": 0.0,
+   "z": -45.5586728204735,
+   "rank_biserial": -0.538388288558159,
+   "per_stratum": [
+    -0.02813528110065376,
+    -0.019236984545052387,
+    -0.018642412352251003
+   ],
+   "sd_strata": 0.005317389001478728,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|randomized|tta=1|none - base|sis": {
+   "mean_diff": -0.02019695063716157,
+   "ci_lo": -0.021123679478280286,
+   "ci_hi": -0.019303514584434554,
+   "p": 0.0,
+   "z": -39.7775846412145,
+   "rank_biserial": -0.47007044745027776,
+   "per_stratum": [
+    -0.02909045274024636,
+    -0.018496773607846254,
+    -0.013003625563392093
+   ],
+   "sd_strata": 0.008177068765930297,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|canonical|tta=1|none - base|sis": {
+   "mean_diff": -0.041054679550310114,
+   "ci_lo": -0.04254743239206059,
+   "ci_hi": -0.03965914502832395,
+   "p": 0.0,
+   "z": -50.16738003497949,
+   "rank_biserial": -0.5928776231942093,
+   "per_stratum": [
+    -0.04661139268439795,
+    -0.04441571887992299,
+    -0.0321369270866094
+   ],
+   "sd_strata": 0.00780063956459946,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "gap|sis_R1_fingerprint": {
+   "mean_diff": 0.006176177366222447,
+   "ci_lo": 0.005687848626068747,
+   "ci_hi": 0.006658519416885157,
+   "p": 1.692383270608231e-121,
+   "z": 23.439480941206284,
+   "rank_biserial": 0.27699538303838767,
+   "per_stratum": [
+    0.006219493465218284,
+    0.004943163411037342,
+    0.007365875222411716
+   ],
+   "sd_strata": 0.0012119366087248078,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 1.3539066164865848e-120
+  },
+  "chemberta|lora|canonical|tta=0|ecfp2 - base|sis_R1_fingerprint": {
+   "mean_diff": 0.003085987431284219,
+   "ci_lo": 0.002656186538871956,
+   "ci_hi": 0.0035133030959037196,
+   "p": 7.417787020875113e-42,
+   "z": 13.554835881611194,
+   "rank_biserial": 0.16018387806740175,
+   "per_stratum": [
+    0.003964086127011451,
+    0.0032526260741771503,
+    0.0020412500926640558
+   ],
+   "sd_strata": 0.0009721887325643631,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 2.967114808350045e-41
+  },
+  "chemberta|lora|randomized|tta=0|none - base|sis_R1_fingerprint": {
+   "mean_diff": -0.00509706523722881,
+   "ci_lo": -0.005471416045953562,
+   "ci_hi": -0.00470770438253043,
+   "p": 4.51566513428795e-131,
+   "z": -24.360241086452433,
+   "rank_biserial": -0.28787643922553946,
+   "per_stratum": [
+    -0.006621963226855139,
+    -0.004908550064718102,
+    -0.00376068242011319
+   ],
+   "sd_strata": 0.00143992549857884,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 4.51566513428795e-130
+  },
+  "chemberta|lora|randomized|tta=1|none - base|sis_R1_fingerprint": {
+   "mean_diff": -0.0031581336307295858,
+   "ci_lo": -0.0035454721949259335,
+   "ci_hi": -0.0027796163468173088,
+   "p": 1.1613821354675234e-47,
+   "z": -14.502899675952966,
+   "rank_biserial": -0.17138759433216177,
+   "per_stratum": [
+    -0.005429515564763868,
+    -0.0029193028283149174,
+    -0.0011255824991099719
+   ],
+   "sd_strata": 0.0021618834548938486,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 5.806910677337617e-47
+  },
+  "chemberta|lora|canonical|tta=1|none - base|sis_R1_fingerprint": {
+   "mean_diff": -0.003500750435490092,
+   "ci_lo": -0.003944185608402815,
+   "ci_hi": -0.003070194592979215,
+   "p": 1.2738479615338494e-41,
+   "z": -13.515098670484665,
+   "rank_biserial": -0.15972290405210818,
+   "per_stratum": [
+    -0.0035050417326442256,
+    -0.0032777388625216887,
+    -0.003719470711304361
+   ],
+   "sd_strata": 0.0002208971887115999,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 3.8215438846015483e-41
+  },
+  "gap|sis_R2_multiple_bond": {
+   "mean_diff": 0.054902204181456526,
+   "ci_lo": 0.05263219283594776,
+   "ci_hi": 0.057102406711824726,
+   "p": 0.0,
+   "z": 44.847613834917446,
+   "rank_biserial": 0.5299853697153305,
+   "per_stratum": [
+    0.055502068855472514,
+    0.05935143550482094,
+    0.04985310818407612
+   ],
+   "sd_strata": 0.004777492406414802,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|canonical|tta=0|ecfp2 - base|sis_R2_multiple_bond": {
+   "mean_diff": 0.016912668566037067,
+   "ci_lo": 0.01492418609816123,
+   "ci_hi": 0.018851610983009907,
+   "p": 1.1247865403146392e-60,
+   "z": 16.432212727980385,
+   "rank_biserial": 0.1941871951077834,
+   "per_stratum": [
+    0.021788106618963046,
+    0.018113830585166166,
+    0.010836068493981993
+   ],
+   "sd_strata": 0.005573946305797029,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 6.748719241887835e-60
+  },
+  "chemberta|lora|randomized|tta=0|none - base|sis_R2_multiple_bond": {
+   "mean_diff": -0.019683809436993504,
+   "ci_lo": -0.021133710401680605,
+   "ci_hi": -0.018131428695608322,
+   "p": 1.7087126637533602e-124,
+   "z": -23.731432812074484,
+   "rank_biserial": -0.28044551576542015,
+   "per_stratum": [
+    -0.026535335232782932,
+    -0.017544256594666588,
+    -0.014971836483530995
+   ],
+   "sd_strata": 0.006071399394276386,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 1.5378413973780242e-123
+  },
+  "chemberta|lora|randomized|tta=1|none - base|sis_R2_multiple_bond": {
+   "mean_diff": -0.017014935899899736,
+   "ci_lo": -0.01842842601345438,
+   "ci_hi": -0.015554346837110782,
+   "p": 6.649510862531863e-99,
+   "z": -21.108466711541986,
+   "rank_biserial": -0.24944869030089203,
+   "per_stratum": [
+    -0.020846225517976966,
+    -0.014554452784429699,
+    -0.015644129397292546
+   ],
+   "sd_strata": 0.0033624297588715265,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 4.654657603772304e-98
+  },
+  "chemberta|lora|canonical|tta=1|none - base|sis_R2_multiple_bond": {
+   "mean_diff": -0.0807958146568529,
+   "ci_lo": -0.08409268503674795,
+   "ci_hi": -0.07741918048747048,
+   "p": 0.0,
+   "z": -43.96041225273581,
+   "rank_biserial": -0.5195222455613153,
+   "per_stratum": [
+    -0.11022957245333999,
+    -0.07829151440606148,
+    -0.053866357111157226
+   ],
+   "sd_strata": 0.028264936772207754,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "gap|sis_R3_XH_stretch": {
+   "mean_diff": 0.06246697721878375,
+   "ci_lo": 0.06085476261170816,
+   "ci_hi": 0.06406994191661404,
+   "p": 0.0,
+   "z": 64.65635555478985,
+   "rank_biserial": 0.7640745977988158,
+   "per_stratum": [
+    0.05934941660704139,
+    0.06032256279690958,
+    0.06772895225240029
+   ],
+   "sd_strata": 0.004582907299686145,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|canonical|tta=0|ecfp2 - base|sis_R3_XH_stretch": {
+   "mean_diff": 0.002729251905854283,
+   "ci_lo": 0.0010118987602286123,
+   "ci_hi": 0.00440780593734215,
+   "p": 0.0016672705484782455,
+   "z": 3.1438742748940647,
+   "rank_biserial": 0.03715264263671865,
+   "per_stratum": [
+    0.00017520539242467514,
+    0.003205513661243794,
+    0.00480703666389438
+   ],
+   "sd_strata": 0.002352357153277578,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0016672705484782455
+  },
+  "chemberta|lora|randomized|tta=0|none - base|sis_R3_XH_stretch": {
+   "mean_diff": -0.024047230658539556,
+   "ci_lo": -0.025130258817309594,
+   "ci_hi": -0.02300916116763895,
+   "p": 0.0,
+   "z": -42.00456428136268,
+   "rank_biserial": -0.4963877144575477,
+   "per_stratum": [
+    -0.029592191806328813,
+    -0.02125037048482655,
+    -0.021299129684463302
+   ],
+   "sd_strata": 0.004802139102812056,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|randomized|tta=1|none - base|sis_R3_XH_stretch": {
+   "mean_diff": -0.024012899271349298,
+   "ci_lo": -0.025196753807918873,
+   "ci_hi": -0.022911486016307787,
+   "p": 0.0,
+   "z": -38.59190334910281,
+   "rank_biserial": -0.4560586933293682,
+   "per_stratum": [
+    -0.033931837801772946,
+    -0.02226183970419586,
+    -0.015845020308079095
+   ],
+   "sd_strata": 0.0091696727841476,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  },
+  "chemberta|lora|canonical|tta=1|none - base|sis_R3_XH_stretch": {
+   "mean_diff": -0.033904964323613146,
+   "ci_lo": -0.035315341419286106,
+   "ci_hi": -0.032534893097768844,
+   "p": 0.0,
+   "z": -44.379645082584155,
+   "rank_biserial": -0.5244790099119759,
+   "per_stratum": [
+    -0.0345636894311791,
+    -0.038267398250741755,
+    -0.028883805288918582
+   ],
+   "sd_strata": 0.004726350949072411,
+   "n": [
+    3182,
+    3182,
+    3182
+   ],
+   "p_holm": 0.0
+  }
+ },
+ "closure": {
+  "chemberta|lora|canonical|tta=0|ecfp2|sis": 0.09678182766499042,
+  "chemberta|lora|randomized|tta=0|none|sis": -0.41147394423159245,
+  "chemberta|lora|randomized|tta=1|none|sis": -0.37766687010337985,
+  "chemberta|lora|canonical|tta=1|none|sis": -0.7676897670054359,
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R1_fingerprint": 0.4996597811716846,
+  "chemberta|lora|randomized|tta=0|none|sis_R1_fingerprint": -0.8252783129423537,
+  "chemberta|lora|randomized|tta=1|none|sis_R1_fingerprint": -0.5113411489769446,
+  "chemberta|lora|canonical|tta=1|none|sis_R1_fingerprint": -0.5668150747476454,
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R2_multiple_bond": 0.3080508117695828,
+  "chemberta|lora|randomized|tta=0|none|sis_R2_multiple_bond": -0.3585249395805096,
+  "chemberta|lora|randomized|tta=1|none|sis_R2_multiple_bond": -0.3099135299497977,
+  "chemberta|lora|canonical|tta=1|none|sis_R2_multiple_bond": -1.47163152848683,
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R3_XH_stretch": 0.04369111532794963,
+  "chemberta|lora|randomized|tta=0|none|sis_R3_XH_stretch": -0.3849590892531387,
+  "chemberta|lora|randomized|tta=1|none|sis_R3_XH_stretch": -0.38440949667288604,
+  "chemberta|lora|canonical|tta=1|none|sis_R3_XH_stretch": -0.5427662075733987
+ },
+ "closure_ci": {
+  "chemberta|lora|canonical|tta=0|ecfp2|sis": [
+   0.07288109905416536,
+   0.120290256707697
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis": [
+   -0.43232100912729715,
+   -0.39206541416819374
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis": [
+   -0.4000916141374174,
+   -0.3570672911563117
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis": [
+   -0.8049024050292976,
+   -0.7343388824079229
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R1_fingerprint": [
+   0.4416288250977079,
+   0.5531926303904162
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R1_fingerprint": [
+   -0.9349421016299666,
+   -0.7255769480150148
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R1_fingerprint": [
+   -0.601194917095629,
+   -0.4297979247748497
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R1_fingerprint": [
+   -0.6713442837619024,
+   -0.47336553632241835
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R2_multiple_bond": [
+   0.2745087923449456,
+   0.3413001687405874
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R2_multiple_bond": [
+   -0.3922930303424058,
+   -0.32487356862545086
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R2_multiple_bond": [
+   -0.3423859794785039,
+   -0.27872929892419135
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R2_multiple_bond": [
+   -1.5661557885688036,
+   -1.3859134274478835
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R3_XH_stretch": [
+   0.016482777361364078,
+   0.06970697111016558
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R3_XH_stretch": [
+   -0.4068328996270232,
+   -0.36455652171398095
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R3_XH_stretch": [
+   -0.40839517280130505,
+   -0.3624281821787841
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R3_XH_stretch": [
+   -0.572881889652095,
+   -0.5157743116247926
+  ]
+ },
+ "closure_per_seed": {
+  "chemberta|lora|canonical|tta=0|ecfp2|sis": [
+   0.10219167890520384,
+   0.09916589281230304,
+   0.08966991720612294
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis": [
+   -0.5377250983221115,
+   -0.3760090310097001,
+   -0.32734190571492594
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis": [
+   -0.5559804611164959,
+   -0.3615407552469458,
+   -0.22833051284857575
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis": [
+   -0.8908429108805328,
+   -0.8681564087410149,
+   -0.5642919359136545
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R1_fingerprint": [
+   0.6373647868882076,
+   0.6580049663975349,
+   0.27712254566209105
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R1_fingerprint": [
+   -1.0647110192956413,
+   -0.9929977337504252,
+   -0.5105547279257164
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R1_fingerprint": [
+   -0.8729835629103454,
+   -0.5905738057933817,
+   -0.1528104217249334
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R1_fingerprint": [
+   -0.5635574267013416,
+   -0.6630852735321252,
+   -0.5049597772152514
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R2_multiple_bond": [
+   0.3925638641633218,
+   0.3051961663790732,
+   0.21735993779908805
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R2_multiple_bond": [
+   -0.47809632649696343,
+   -0.2955995326050963,
+   -0.30031901778820763
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R2_multiple_bond": [
+   -0.3755936661074847,
+   -0.24522494966861388,
+   -0.31380449418577133
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R2_multiple_bond": [
+   -1.986044389451103,
+   -1.319117452512199,
+   -1.0805014787094658
+  ],
+  "chemberta|lora|canonical|tta=0|ecfp2|sis_R3_XH_stretch": [
+   0.0029520996572675365,
+   0.05313954700558607,
+   0.07097462021825415
+  ],
+  "chemberta|lora|randomized|tta=0|none|sis_R3_XH_stretch": [
+   -0.49860964939658575,
+   -0.35227897323213925,
+   -0.31447599551059746
+  ],
+  "chemberta|lora|randomized|tta=1|none|sis_R3_XH_stretch": [
+   -0.5717299299913787,
+   -0.3690466497444032,
+   -0.23394751847084055
+  ],
+  "chemberta|lora|canonical|tta=1|none|sis_R3_XH_stretch": [
+   -0.5823762289026168,
+   -0.6343795169906516,
+   -0.4264617173063526
+  ]
+ },
+ "sesoi": {
+  "sis": 0.01,
+  "sis_R1_fingerprint": 0.01,
+  "sis_R2_multiple_bond": 0.01,
+  "sis_R3_XH_stretch": 0.01
+ },
+ "gine_depth_curve": {
+  "gine|L=1|none": 0.5704022549156775,
+  "gine|L=2|none": 0.5930656124595385,
+  "gine|L=4|none": 0.5992803619500479
+ }
+}

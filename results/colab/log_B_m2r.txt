@@ -1,0 +1,483 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+wrote results/expB_m2r/knn_raman_scaffold_s1/results.json {'sis': 0.42477155494315366, 'cosine': 0.7034378793241761, 'sis_R1_fingerprint': 0.5113768082943165, 'sis_R2_multiple_bond': 0.31876899915818907, 'sis_R3_XH_stretch': 0.4303881678188431, 'f1_10': 0.42013693551867826, 'f1_15': 0.4986401415706697, 'f1_20': 0.5725696927420829}
+{'epoch': 0, 'train_sid': 2.5668444007334084, 'val_sis': 0.40852014531346975}
+{'epoch': 1, 'train_sid': 1.4813616745399707, 'val_sis': 0.46917893926074633}
+{'epoch': 2, 'train_sid': 1.2128823008200136, 'val_sis': 0.49340193568933777}
+{'epoch': 3, 'train_sid': 1.101735228841955, 'val_sis': 0.5053768223427498}
+{'epoch': 4, 'train_sid': 1.0291126430636706, 'val_sis': 0.515441896540454}
+{'epoch': 5, 'train_sid': 0.9740322175050022, 'val_sis': 0.5184193654903726}
+{'epoch': 6, 'train_sid': 0.9303187017488961, 'val_sis': 0.5268277109436401}
+{'epoch': 7, 'train_sid': 0.8930806990223702, 'val_sis': 0.5298734793820508}
+{'epoch': 8, 'train_sid': 0.8607573924642621, 'val_sis': 0.5324880331849947}
+{'epoch': 9, 'train_sid': 0.8341706160343054, 'val_sis': 0.534661786628586}
+{'epoch': 10, 'train_sid': 0.8115891404826232, 'val_sis': 0.5379042214455669}
+{'epoch': 11, 'train_sid': 0.7932896294979134, 'val_sis': 0.539340738921154}
+{'epoch': 12, 'train_sid': 0.7752686949691387, 'val_sis': 0.5380798708640404}
+{'epoch': 13, 'train_sid': 0.7626004453861353, 'val_sis': 0.5408599961105384}
+{'epoch': 14, 'train_sid': 0.7505440380838182, 'val_sis': 0.5410132196716693}
+{'epoch': 15, 'train_sid': 0.743524847006557, 'val_sis': 0.5417760919163652}
+{'epoch': 16, 'train_sid': 0.7372673385673099, 'val_sis': 0.5425644362790202}
+{'epoch': 17, 'train_sid': 0.7328578591948808, 'val_sis': 0.5429964481457848}
+{'epoch': 18, 'train_sid': 0.7296844775026495, 'val_sis': 0.5429605760092602}
+{'epoch': 19, 'train_sid': 0.7285118681011777, 'val_sis': 0.5430198661419223}
+wrote results/expB_m2r/ecfp1_raman_scaffold_s1/results.json {'sis': 0.5334841042375974, 'cosine': 0.7676227575983179, 'sis_R1_fingerprint': 0.5469098516614798, 'sis_R2_multiple_bond': 0.3773960632895559, 'sis_R3_XH_stretch': 0.5372773595529124, 'f1_10': 0.4253219003527036, 'f1_15': 0.49434974216392574, 'f1_20': 0.5536976691949348}
+{'epoch': 0, 'train_sid': 2.5912741874203538, 'val_sis': 0.39429240864087506}
+{'epoch': 1, 'train_sid': 1.5396499730119801, 'val_sis': 0.46547804307211105}
+{'epoch': 2, 'train_sid': 1.2243171448659416, 'val_sis': 0.4860468312630166}
+{'epoch': 3, 'train_sid': 1.0945931871732075, 'val_sis': 0.4972672456943611}
+{'epoch': 4, 'train_sid': 1.0028372452114567, 'val_sis': 0.5064112862291871}
+{'epoch': 5, 'train_sid': 0.9307758612464173, 'val_sis': 0.5105292261171185}
+{'epoch': 6, 'train_sid': 0.875041623308201, 'val_sis': 0.5171343726017633}
+{'epoch': 7, 'train_sid': 0.8281552258766058, 'val_sis': 0.516549385939131}
+{'epoch': 8, 'train_sid': 0.7886291221536771, 'val_sis': 0.51653074672442}
+{'epoch': 9, 'train_sid': 0.7546254688441151, 'val_sis': 0.5190988532967334}
+{'epoch': 10, 'train_sid': 0.7270071861719845, 'val_sis': 0.5222484980000154}
+{'epoch': 11, 'train_sid': 0.7038562126231916, 'val_sis': 0.5211558648730567}
+{'epoch': 12, 'train_sid': 0.6833164920710554, 'val_sis': 0.5212722145099795}
+{'epoch': 13, 'train_sid': 0.6680596434708798, 'val_sis': 0.5208832831930896}
+{'epoch': 14, 'train_sid': 0.6556765431105488, 'val_sis': 0.5219077325671939}
+{'epoch': 15, 'train_sid': 0.64602974177611, 'val_sis': 0.5222122572954738}
+wrote results/expB_m2r/ecfp2_raman_scaffold_s1/results.json {'sis': 0.5158380907205053, 'cosine': 0.7521722626619315, 'sis_R1_fingerprint': 0.5416388854926864, 'sis_R2_multiple_bond': 0.3548593412808565, 'sis_R3_XH_stretch': 0.51867342254004, 'f1_10': 0.410958856953013, 'f1_15': 0.48061765633860615, 'f1_20': 0.5435994001814636}
+{'epoch': 0, 'train_sid': 2.5953819559078024, 'val_sis': 0.39104704582770494}
+{'epoch': 1, 'train_sid': 1.5700941922688725, 'val_sis': 0.4609906144280566}
+{'epoch': 2, 'train_sid': 1.2477065613775542, 'val_sis': 0.4779072771342107}
+{'epoch': 3, 'train_sid': 1.118791441724758, 'val_sis': 0.4891307927823913}
+{'epoch': 4, 'train_sid': 1.0248279207282596, 'val_sis': 0.49825046864268535}
+{'epoch': 5, 'train_sid': 0.9475810777659368, 'val_sis': 0.4996350593676751}
+{'epoch': 6, 'train_sid': 0.8885685545627517, 'val_sis': 0.5069289195285522}
+{'epoch': 7, 'train_sid': 0.8392431296483435, 'val_sis': 0.5083561474579366}
+{'epoch': 8, 'train_sid': 0.7967089032283937, 'val_sis': 0.5082864194132911}
+{'epoch': 9, 'train_sid': 0.7637206030012381, 'val_sis': 0.5100764942477426}
+{'epoch': 10, 'train_sid': 0.7342514001359843, 'val_sis': 0.512029721760863}
+{'epoch': 11, 'train_sid': 0.710378928316964, 'val_sis': 0.5114370695784081}
+{'epoch': 12, 'train_sid': 0.6892251637246873, 'val_sis': 0.5101514771224389}
+{'epoch': 13, 'train_sid': 0.6730666422482693, 'val_sis': 0.5105587603546089}
+{'epoch': 14, 'train_sid': 0.6600854676781278, 'val_sis': 0.5105552610225913}
+{'epoch': 15, 'train_sid': 0.6502721261496496, 'val_sis': 0.5111138967400222}
+wrote results/expB_m2r/ecfp3_raman_scaffold_s1/results.json {'sis': 0.5087915372094182, 'cosine': 0.7480047446166312, 'sis_R1_fingerprint': 0.5415580237039064, 'sis_R2_multiple_bond': 0.35015822852505746, 'sis_R3_XH_stretch': 0.5105232114427998, 'f1_10': 0.4083395422979611, 'f1_15': 0.47805344082069173, 'f1_20': 0.5447394670777658}
+{'epoch': 0, 'train_sid': 1.7971571105899233, 'val_sis': 0.4646371773506156}
+{'epoch': 1, 'train_sid': 1.2294158791050767, 'val_sis': 0.48628837100039973}
+{'epoch': 2, 'train_sid': 1.1210075556629835, 'val_sis': 0.5052224979952769}
+{'epoch': 3, 'train_sid': 1.0565247318961404, 'val_sis': 0.5190132422547419}
+{'epoch': 4, 'train_sid': 1.0042252919890664, 'val_sis': 0.5275028359407177}
+{'epoch': 5, 'train_sid': 0.9654963224223165, 'val_sis': 0.5381712645051862}
+{'epoch': 6, 'train_sid': 0.9302173064212607, 'val_sis': 0.5403266515492303}
+{'epoch': 7, 'train_sid': 0.9023405211140411, 'val_sis': 0.5461219176451713}
+{'epoch': 8, 'train_sid': 0.8721945767450814, 'val_sis': 0.5442289168530132}
+{'epoch': 9, 'train_sid': 0.84700329586713, 'val_sis': 0.5554649671847276}
+{'epoch': 10, 'train_sid': 0.8251441018749969, 'val_sis': 0.5612746300183733}
+{'epoch': 11, 'train_sid': 0.8032237968661569, 'val_sis': 0.5630157338879955}
+{'epoch': 12, 'train_sid': 0.7846607008967736, 'val_sis': 0.5635446192818042}
+{'epoch': 13, 'train_sid': 0.7673647870319058, 'val_sis': 0.5665211812547114}
+{'epoch': 14, 'train_sid': 0.754883918196264, 'val_sis': 0.5662624712972716}
+{'epoch': 15, 'train_sid': 0.7410178205581627, 'val_sis': 0.5692221200973381}
+{'epoch': 16, 'train_sid': 0.7324342146666363, 'val_sis': 0.5699936940560779}
+{'epoch': 17, 'train_sid': 0.7255388209314058, 'val_sis': 0.5704271829593884}
+{'epoch': 18, 'train_sid': 0.7205696638786432, 'val_sis': 0.570636682435294}
+{'epoch': 19, 'train_sid': 0.7198112748488031, 'val_sis': 0.5701966422289027}
+wrote results/expB_m2r/gine_L1_raman_scaffold_s1/results.json {'sis': 0.5662178163455511, 'cosine': 0.7920392162200754, 'sis_R1_fingerprint': 0.5629851658794084, 'sis_R2_multiple_bond': 0.4384928974907571, 'sis_R3_XH_stretch': 0.5727503676841597, 'f1_10': 0.4643477024209956, 'f1_15': 0.5304496112953649, 'f1_20': 0.5931111714987555}
+{'epoch': 0, 'train_sid': 1.772391145879572, 'val_sis': 0.4817093867379684}
+{'epoch': 1, 'train_sid': 1.2146194119646092, 'val_sis': 0.5067642482761701}
+{'epoch': 2, 'train_sid': 1.097863530269777, 'val_sis': 0.5193018907479576}
+{'epoch': 3, 'train_sid': 1.0364576322261734, 'val_sis': 0.5308981781491846}
+{'epoch': 4, 'train_sid': 0.9808478225963284, 'val_sis': 0.5418244019713622}
+{'epoch': 5, 'train_sid': 0.938805597298073, 'val_sis': 0.54484682381145}
+{'epoch': 6, 'train_sid': 0.9022267286223594, 'val_sis': 0.5479243969202765}
+{'epoch': 7, 'train_sid': 0.8745354639761376, 'val_sis': 0.558863319628614}
+{'epoch': 8, 'train_sid': 0.8448433039164303, 'val_sis': 0.5664677435211753}
+{'epoch': 9, 'train_sid': 0.8191321194171906, 'val_sis': 0.5703265622033006}
+{'epoch': 10, 'train_sid': 0.7947496741709082, 'val_sis': 0.573213568327155}
+{'epoch': 11, 'train_sid': 0.7746728893482324, 'val_sis': 0.5774643211020587}
+{'epoch': 12, 'train_sid': 0.7534492985166684, 'val_sis': 0.5794093013353185}
+{'epoch': 13, 'train_sid': 0.736887461308277, 'val_sis': 0.5829124251261407}
+{'epoch': 14, 'train_sid': 0.7220964549165784, 'val_sis': 0.5851158585919609}
+{'epoch': 15, 'train_sid': 0.7106760237554107, 'val_sis': 0.5872084764562007}
+{'epoch': 16, 'train_sid': 0.6994416024347748, 'val_sis': 0.5893296535719956}
+{'epoch': 17, 'train_sid': 0.6930654560676729, 'val_sis': 0.5885670492811983}
+{'epoch': 18, 'train_sid': 0.6886548092871001, 'val_sis': 0.5890101654897963}
+{'epoch': 19, 'train_sid': 0.6860698304995142, 'val_sis': 0.5887352696806677}
+wrote results/expB_m2r/gine_L2_raman_scaffold_s1/results.json {'sis': 0.5918004189802352, 'cosine': 0.8079269088627555, 'sis_R1_fingerprint': 0.561595395242059, 'sis_R2_multiple_bond': 0.44012929399780226, 'sis_R3_XH_stretch': 0.6065993924071145, 'f1_10': 0.4701253308574085, 'f1_15': 0.5396401959757696, 'f1_20': 0.6010457075676423}
+{'epoch': 0, 'train_sid': 1.7568271334725196, 'val_sis': 0.48061800753343403}
+{'epoch': 1, 'train_sid': 1.2149987612107787, 'val_sis': 0.5084732843473424}
+{'epoch': 2, 'train_sid': 1.1132216504727952, 'val_sis': 0.5189334914815799}
+{'epoch': 3, 'train_sid': 1.0392861718481237, 'val_sis': 0.536141718111993}
+{'epoch': 4, 'train_sid': 0.991930715363435, 'val_sis': 0.5406596803710424}
+{'epoch': 5, 'train_sid': 0.955393148492081, 'val_sis': 0.5470574459815712}
+{'epoch': 6, 'train_sid': 0.9153675361715182, 'val_sis': 0.5591631574437086}
+{'epoch': 7, 'train_sid': 0.8826697185786083, 'val_sis': 0.5630645024551879}
+{'epoch': 8, 'train_sid': 0.8588390199825017, 'val_sis': 0.5642452938711493}
+{'epoch': 9, 'train_sid': 0.8315608131163048, 'val_sis': 0.5684727723390905}
+{'epoch': 10, 'train_sid': 0.8103029423891895, 'val_sis': 0.5739084746045895}
+{'epoch': 11, 'train_sid': 0.7859586618765436, 'val_sis': 0.5824561705600929}
+{'epoch': 12, 'train_sid': 0.7669572947603284, 'val_sis': 0.5811881661623277}
+{'epoch': 13, 'train_sid': 0.7494559748606249, 'val_sis': 0.5888341644210375}
+{'epoch': 14, 'train_sid': 0.7315757861643126, 'val_sis': 0.5907130165202789}
+{'epoch': 15, 'train_sid': 0.718995682217858, 'val_sis': 0.5939623201959741}
+{'epoch': 16, 'train_sid': 0.7089437890534449, 'val_sis': 0.5953557875964517}
+{'epoch': 17, 'train_sid': 0.7007117467095153, 'val_sis': 0.5955498861656298}
+{'epoch': 18, 'train_sid': 0.696151573850651, 'val_sis': 0.5959674079775613}
+{'epoch': 19, 'train_sid': 0.69307732642299, 'val_sis': 0.596523349872741}
+wrote results/expB_m2r/gine_L4_raman_scaffold_s1/results.json {'sis': 0.5945832644792907, 'cosine': 0.8104006955687535, 'sis_R1_fingerprint': 0.5563746367994126, 'sis_R2_multiple_bond': 0.43418982086073393, 'sis_R3_XH_stretch': 0.6124119937433383, 'f1_10': 0.4670565806377543, 'f1_15': 0.537714196496734, 'f1_20': 0.5969870285255715}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 8970.51it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.3279551436202697, 'val_sis': 0.4328021887268987}
+{'epoch': 1, 'train_sid': 1.4541437806505146, 'val_sis': 0.4744993023526761}
+{'epoch': 2, 'train_sid': 1.3011891071242516, 'val_sis': 0.4914077927617615}
+{'epoch': 3, 'train_sid': 1.2292652635863333, 'val_sis': 0.5019055954436358}
+{'epoch': 4, 'train_sid': 1.1777018742127852, 'val_sis': 0.5079983254006242}
+{'epoch': 5, 'train_sid': 1.140016788786108, 'val_sis': 0.5129701060816794}
+{'epoch': 6, 'train_sid': 1.1086888545089297, 'val_sis': 0.5184846861003736}
+{'epoch': 7, 'train_sid': 1.0826132797231578, 'val_sis': 0.520891314694277}
+{'epoch': 8, 'train_sid': 1.0598431753389763, 'val_sis': 0.5270558559541413}
+{'epoch': 9, 'train_sid': 1.0360869187297244, 'val_sis': 0.5291716546586499}
+{'epoch': 10, 'train_sid': 1.0207415027449829, 'val_sis': 0.5309259452668126}
+{'epoch': 11, 'train_sid': 1.0015538226474414, 'val_sis': 0.536718830762939}
+{'epoch': 12, 'train_sid': 0.9914953380522101, 'val_sis': 0.5365516501085402}
+{'epoch': 13, 'train_sid': 0.9797394037848771, 'val_sis': 0.5388853966161419}
+{'epoch': 14, 'train_sid': 0.9679340325822734, 'val_sis': 0.5410124812878504}
+{'epoch': 15, 'train_sid': 0.9628660010569023, 'val_sis': 0.5411174371871378}
+{'epoch': 16, 'train_sid': 0.9563104799299529, 'val_sis': 0.5423468360853576}
+{'epoch': 17, 'train_sid': 0.9530358293441811, 'val_sis': 0.5419880131647294}
+{'epoch': 18, 'train_sid': 0.9480669995148977, 'val_sis': 0.5423851724642503}
+{'epoch': 19, 'train_sid': 0.9509282085028562, 'val_sis': 0.5423939988621779}
+wrote results/expB_m2r/cb_canon_raman_scaffold_s1/results.json {'sis': 0.5434223002599101, 'cosine': 0.7697519163001622, 'sis_R1_fingerprint': 0.5514314734249547, 'sis_R2_multiple_bond': 0.3748383857406868, 'sis_R3_XH_stretch': 0.5520894311796437, 'f1_10': 0.4229996056446689, 'f1_15': 0.4925087381094793, 'f1_20': 0.5571474115769883}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23091.11it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2394757318978358, 'val_sis': 0.4491905978072325}
+{'epoch': 1, 'train_sid': 1.2791446694219955, 'val_sis': 0.48844038291781255}
+{'epoch': 2, 'train_sid': 1.110726229771219, 'val_sis': 0.5061778313750825}
+{'epoch': 3, 'train_sid': 1.0145235847343097, 'val_sis': 0.5201228695751855}
+{'epoch': 4, 'train_sid': 0.9383995213893929, 'val_sis': 0.5250086427228355}
+{'epoch': 5, 'train_sid': 0.8798912155507791, 'val_sis': 0.5287755419643958}
+{'epoch': 6, 'train_sid': 0.8290312229984939, 'val_sis': 0.5348513414082472}
+{'epoch': 7, 'train_sid': 0.7869483277653203, 'val_sis': 0.5391690616414716}
+{'epoch': 8, 'train_sid': 0.7510601315233443, 'val_sis': 0.5416259610580196}
+{'epoch': 9, 'train_sid': 0.7211512372349248, 'val_sis': 0.5420064370246845}
+{'epoch': 10, 'train_sid': 0.6964679944394815, 'val_sis': 0.5459383183907224}
+{'epoch': 11, 'train_sid': 0.6733358975010689, 'val_sis': 0.5453569835269343}
+{'epoch': 12, 'train_sid': 0.6554483771324158, 'val_sis': 0.5462978386826076}
+{'epoch': 13, 'train_sid': 0.6399019032415717, 'val_sis': 0.5465123304157273}
+{'epoch': 14, 'train_sid': 0.6275804623810932, 'val_sis': 0.5472833856570096}
+{'epoch': 15, 'train_sid': 0.6186010864647952, 'val_sis': 0.5477428709712727}
+{'epoch': 16, 'train_sid': 0.6119502809914675, 'val_sis': 0.5480283182558819}
+{'epoch': 17, 'train_sid': 0.6066829535094175, 'val_sis': 0.5482577006447098}
+{'epoch': 18, 'train_sid': 0.6032492187288072, 'val_sis': 0.548316340221151}
+{'epoch': 19, 'train_sid': 0.6023748983638455, 'val_sis': 0.5483639806707958}
+wrote results/expB_m2r/cb_canon_ecfp2_raman_scaffold_s1/results.json {'sis': 0.5484957226862729, 'cosine': 0.7743628582301665, 'sis_R1_fingerprint': 0.5546840991893035, 'sis_R2_multiple_bond': 0.3929522163402605, 'sis_R3_XH_stretch': 0.5552949445874856, 'f1_10': 0.4410076469139659, 'f1_15': 0.5115311380136038, 'f1_20': 0.5771125128031627}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 11370.75it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.3992787990907227, 'val_sis': 0.4114747491706613}
+{'epoch': 1, 'train_sid': 1.5968017897220572, 'val_sis': 0.45439611523478285}
+{'epoch': 2, 'train_sid': 1.418477015061812, 'val_sis': 0.47336498028266244}
+{'epoch': 3, 'train_sid': 1.3437425963806384, 'val_sis': 0.4851485657987733}
+{'epoch': 4, 'train_sid': 1.3001919316523003, 'val_sis': 0.4874914535809639}
+{'epoch': 5, 'train_sid': 1.2597282071306248, 'val_sis': 0.49559592310046324}
+{'epoch': 6, 'train_sid': 1.223443567150771, 'val_sis': 0.5002347367901638}
+{'epoch': 7, 'train_sid': 1.2017457545405688, 'val_sis': 0.5037786766224446}
+{'epoch': 8, 'train_sid': 1.1810880917491335, 'val_sis': 0.50661454404805}
+{'epoch': 9, 'train_sid': 1.1652054130428968, 'val_sis': 0.5095231416155257}
+{'epoch': 10, 'train_sid': 1.142370199615305, 'val_sis': 0.511057867534367}
+{'epoch': 11, 'train_sid': 1.1307788777230965, 'val_sis': 0.5149929237673214}
+{'epoch': 12, 'train_sid': 1.1157586381892965, 'val_sis': 0.5144706528767021}
+{'epoch': 13, 'train_sid': 1.1071970459788736, 'val_sis': 0.517002288814393}
+{'epoch': 14, 'train_sid': 1.0974967043207149, 'val_sis': 0.5186915956760746}
+{'epoch': 15, 'train_sid': 1.0914047435678618, 'val_sis': 0.5199627287336899}
+{'epoch': 16, 'train_sid': 1.0868376373040556, 'val_sis': 0.5204428244108352}
+{'epoch': 17, 'train_sid': 1.08398558184354, 'val_sis': 0.5208773036638953}
+{'epoch': 18, 'train_sid': 1.0831245987704305, 'val_sis': 0.5205797393730842}
+{'epoch': 19, 'train_sid': 1.0807483024669415, 'val_sis': 0.5205698941853839}
+wrote results/expB_m2r/cb_rand_raman_scaffold_s1/results.json {'sis': 0.5241853156627209, 'cosine': 0.7521793383195435, 'sis_R1_fingerprint': 0.546522923615363, 'sis_R2_multiple_bond': 0.3572941289098592, 'sis_R3_XH_stretch': 0.5308390603917907, 'f1_10': 0.3981453276393701, 'f1_15': 0.46830136886727675, 'f1_20': 0.5319643462036023}
+wrote results/expB_m2r/knn_raman_scaffold_s2/results.json {'sis': 0.4198308478490538, 'cosine': 0.6957238462986629, 'sis_R1_fingerprint': 0.5137234755020195, 'sis_R2_multiple_bond': 0.29068336463044303, 'sis_R3_XH_stretch': 0.4249018002695104, 'f1_10': 0.40849969886503595, 'f1_15': 0.4857687556384289, 'f1_20': 0.5659567035928087}
+{'epoch': 0, 'train_sid': 2.5626290476683415, 'val_sis': 0.42380603368056563}
+{'epoch': 1, 'train_sid': 1.4796730195633088, 'val_sis': 0.48694711789358697}
+{'epoch': 2, 'train_sid': 1.2070819470617506, 'val_sis': 0.5018308018459597}
+{'epoch': 3, 'train_sid': 1.1007996764447954, 'val_sis': 0.5104925482274953}
+{'epoch': 4, 'train_sid': 1.0252314378516842, 'val_sis': 0.5178544217748676}
+{'epoch': 5, 'train_sid': 0.967130095368684, 'val_sis': 0.5227539953029827}
+{'epoch': 6, 'train_sid': 0.9223257432682346, 'val_sis': 0.5274333684984802}
+{'epoch': 7, 'train_sid': 0.8831284840901693, 'val_sis': 0.5312209682973027}
+{'epoch': 8, 'train_sid': 0.8523167754062498, 'val_sis': 0.5330122160820159}
+{'epoch': 9, 'train_sid': 0.8265763030509756, 'val_sis': 0.5374151307582008}
+{'epoch': 10, 'train_sid': 0.8036248801332532, 'val_sis': 0.5390916492564846}
+{'epoch': 11, 'train_sid': 0.7829034999765531, 'val_sis': 0.5379696093943469}
+{'epoch': 12, 'train_sid': 0.7672238452265961, 'val_sis': 0.5413354256266278}
+{'epoch': 13, 'train_sid': 0.7538970702826374, 'val_sis': 0.5398008922396058}
+{'epoch': 14, 'train_sid': 0.7435163169196157, 'val_sis': 0.542262909541749}
+{'epoch': 15, 'train_sid': 0.7351744382670431, 'val_sis': 0.5425699013562686}
+{'epoch': 16, 'train_sid': 0.727641455151818, 'val_sis': 0.5419416506093323}
+{'epoch': 17, 'train_sid': 0.7248435947630141, 'val_sis': 0.5420035982556323}
+{'epoch': 18, 'train_sid': 0.7222534469281784, 'val_sis': 0.5423285780336881}
+{'epoch': 19, 'train_sid': 0.7210870418283675, 'val_sis': 0.5421486556721906}
+wrote results/expB_m2r/ecfp1_raman_scaffold_s2/results.json {'sis': 0.5353342643412465, 'cosine': 0.7605228137699813, 'sis_R1_fingerprint': 0.5471362462679088, 'sis_R2_multiple_bond': 0.31295558475397717, 'sis_R3_XH_stretch': 0.5479391856242326, 'f1_10': 0.39560008535940383, 'f1_15': 0.4673136219744656, 'f1_20': 0.5357119844874778}
+{'epoch': 0, 'train_sid': 2.567980166637536, 'val_sis': 0.4216299902640209}
+{'epoch': 1, 'train_sid': 1.5009488908931463, 'val_sis': 0.4824971304824446}
+{'epoch': 2, 'train_sid': 1.21070274439725, 'val_sis': 0.4958077414204}
+{'epoch': 3, 'train_sid': 1.0862770312362247, 'val_sis': 0.5030409176579493}
+{'epoch': 4, 'train_sid': 0.9943330814742078, 'val_sis': 0.5102559412159664}
+{'epoch': 5, 'train_sid': 0.9241288605362478, 'val_sis': 0.5147732601558233}
+{'epoch': 6, 'train_sid': 0.8669830485425815, 'val_sis': 0.5187385708021288}
+{'epoch': 7, 'train_sid': 0.8183044315588595, 'val_sis': 0.5197691633336641}
+{'epoch': 8, 'train_sid': 0.7806404949438692, 'val_sis': 0.5223259527588938}
+{'epoch': 9, 'train_sid': 0.7481313016679552, 'val_sis': 0.523520019627453}
+{'epoch': 10, 'train_sid': 0.7205483537129681, 'val_sis': 0.5232627947541233}
+{'epoch': 11, 'train_sid': 0.6964458434870748, 'val_sis': 0.5214302938346627}
+{'epoch': 12, 'train_sid': 0.6781294999098537, 'val_sis': 0.5247881485073039}
+{'epoch': 13, 'train_sid': 0.6623379001111696, 'val_sis': 0.5230527728379527}
+{'epoch': 14, 'train_sid': 0.6487274997764163, 'val_sis': 0.5232953110843896}
+{'epoch': 15, 'train_sid': 0.6392223780805414, 'val_sis': 0.5236866942869527}
+{'epoch': 16, 'train_sid': 0.631513419777456, 'val_sis': 0.5237590733530609}
+{'epoch': 17, 'train_sid': 0.6276332516260822, 'val_sis': 0.5233996061947933}
+wrote results/expB_m2r/ecfp2_raman_scaffold_s2/results.json {'sis': 0.5097572518016273, 'cosine': 0.740949737699789, 'sis_R1_fingerprint': 0.5423022305745072, 'sis_R2_multiple_bond': 0.2928837223601607, 'sis_R3_XH_stretch': 0.5183346622969656, 'f1_10': 0.38497245386815493, 'f1_15': 0.45759051249561805, 'f1_20': 0.5307652003505384}
+{'epoch': 0, 'train_sid': 2.5823483449040037, 'val_sis': 0.4176792618780862}
+{'epoch': 1, 'train_sid': 1.5300180508632852, 'val_sis': 0.47765812757373405}
+{'epoch': 2, 'train_sid': 1.2341102090748874, 'val_sis': 0.4917948071955662}
+{'epoch': 3, 'train_sid': 1.1053013991225848, 'val_sis': 0.49867740192471377}
+{'epoch': 4, 'train_sid': 1.015259239408705, 'val_sis': 0.5053242825905488}
+{'epoch': 5, 'train_sid': 0.9396616063936792, 'val_sis': 0.509495932907825}
+{'epoch': 6, 'train_sid': 0.882262963538218, 'val_sis': 0.5111314808455008}
+{'epoch': 7, 'train_sid': 0.832285506857766, 'val_sis': 0.5147864393508077}
+{'epoch': 8, 'train_sid': 0.7929228384687443, 'val_sis': 0.5178446656940949}
+{'epoch': 9, 'train_sid': 0.7583249903688527, 'val_sis': 0.517677448280486}
+{'epoch': 10, 'train_sid': 0.7288228691828371, 'val_sis': 0.5172143441859789}
+{'epoch': 11, 'train_sid': 0.7029652664757738, 'val_sis': 0.5157516081720626}
+{'epoch': 12, 'train_sid': 0.6829535527662798, 'val_sis': 0.517878943849499}
+{'epoch': 13, 'train_sid': 0.6671817666954465, 'val_sis': 0.5166788567041407}
+{'epoch': 14, 'train_sid': 0.6544364299437012, 'val_sis': 0.516889174115722}
+{'epoch': 15, 'train_sid': 0.6433680400703893, 'val_sis': 0.5162948229507502}
+{'epoch': 16, 'train_sid': 0.6358516893603585, 'val_sis': 0.5166664467091985}
+{'epoch': 17, 'train_sid': 0.631535998197517, 'val_sis': 0.5166804334166115}
+wrote results/expB_m2r/ecfp3_raman_scaffold_s2/results.json {'sis': 0.5000301371081243, 'cosine': 0.7330878795774621, 'sis_R1_fingerprint': 0.5416138480521451, 'sis_R2_multiple_bond': 0.29148464258375867, 'sis_R3_XH_stretch': 0.5059503283237179, 'f1_10': 0.3758174000765732, 'f1_15': 0.4480832050195725, 'f1_20': 0.5212951897122359}
+{'epoch': 0, 'train_sid': 1.82610091356316, 'val_sis': 0.483174795142174}
+{'epoch': 1, 'train_sid': 1.2306005322571956, 'val_sis': 0.5009896140826997}
+{'epoch': 2, 'train_sid': 1.1178922273895957, 'val_sis': 0.523952179614597}
+{'epoch': 3, 'train_sid': 1.047279583685326, 'val_sis': 0.5289676946032353}
+{'epoch': 4, 'train_sid': 0.997859901852078, 'val_sis': 0.5400577254410693}
+{'epoch': 5, 'train_sid': 0.9558014472325643, 'val_sis': 0.5413458591947565}
+{'epoch': 6, 'train_sid': 0.9232894480228424, 'val_sis': 0.5523235775439073}
+{'epoch': 7, 'train_sid': 0.8960984888100865, 'val_sis': 0.5580652909577044}
+{'epoch': 8, 'train_sid': 0.8645138960294049, 'val_sis': 0.558688692576104}
+{'epoch': 9, 'train_sid': 0.8429490953984887, 'val_sis': 0.5634297622651253}
+{'epoch': 10, 'train_sid': 0.818946811887953, 'val_sis': 0.5707066783788043}
+{'epoch': 11, 'train_sid': 0.797609866267503, 'val_sis': 0.572557941979549}
+{'epoch': 12, 'train_sid': 0.780542707503444, 'val_sis': 0.5733841030406184}
+{'epoch': 13, 'train_sid': 0.7629770928561085, 'val_sis': 0.5755719291131254}
+{'epoch': 14, 'train_sid': 0.7488093671172557, 'val_sis': 0.5771126001329099}
+{'epoch': 15, 'train_sid': 0.7365398798326049, 'val_sis': 0.5792183353557089}
+{'epoch': 16, 'train_sid': 0.7275199486751749, 'val_sis': 0.5794136750865048}
+{'epoch': 17, 'train_sid': 0.7220616096800024, 'val_sis': 0.5802894473198439}
+{'epoch': 18, 'train_sid': 0.7167600257830187, 'val_sis': 0.5811790215560322}
+{'epoch': 19, 'train_sid': 0.7151946094301012, 'val_sis': 0.5811781349592603}
+wrote results/expB_m2r/gine_L1_raman_scaffold_s2/results.json {'sis': 0.5655061583423922, 'cosine': 0.783640294983399, 'sis_R1_fingerprint': 0.5635085093902834, 'sis_R2_multiple_bond': 0.37305807996230134, 'sis_R3_XH_stretch': 0.5794990511764613, 'f1_10': 0.43237798353253426, 'f1_15': 0.5033064419231579, 'f1_20': 0.5741823156574761}
+{'epoch': 0, 'train_sid': 1.8140085411794258, 'val_sis': 0.492565881113424}
+{'epoch': 1, 'train_sid': 1.209359595269868, 'val_sis': 0.5044922670772906}
+{'epoch': 2, 'train_sid': 1.0982584537881794, 'val_sis': 0.522832045378641}
+{'epoch': 3, 'train_sid': 1.0304306971304344, 'val_sis': 0.5404515658553697}
+{'epoch': 4, 'train_sid': 0.9823639459080167, 'val_sis': 0.5535982302979667}
+{'epoch': 5, 'train_sid': 0.9376838107903799, 'val_sis': 0.5578504756218562}
+{'epoch': 6, 'train_sid': 0.9086781132100809, 'val_sis': 0.5642626976152628}
+{'epoch': 7, 'train_sid': 0.873230441050096, 'val_sis': 0.576122050649767}
+{'epoch': 8, 'train_sid': 0.8468592449872181, 'val_sis': 0.5728487301207089}
+{'epoch': 9, 'train_sid': 0.8202240301503075, 'val_sis': 0.5789603742249092}
+{'epoch': 10, 'train_sid': 0.7981938307333474, 'val_sis': 0.5868888445431035}
+{'epoch': 11, 'train_sid': 0.7762647349425037, 'val_sis': 0.5902120532604924}
+{'epoch': 12, 'train_sid': 0.7576395089578147, 'val_sis': 0.5892474479123571}
+{'epoch': 13, 'train_sid': 0.7407803914763711, 'val_sis': 0.5920277949278417}
+{'epoch': 14, 'train_sid': 0.7261616172212543, 'val_sis': 0.5946417220603792}
+{'epoch': 15, 'train_sid': 0.7112766937776045, 'val_sis': 0.5988526885596448}
+{'epoch': 16, 'train_sid': 0.7006755892676536, 'val_sis': 0.598834506508631}
+{'epoch': 17, 'train_sid': 0.6944196964755203, 'val_sis': 0.6001519246349734}
+{'epoch': 18, 'train_sid': 0.6892347675983352, 'val_sis': 0.601239939692846}
+{'epoch': 19, 'train_sid': 0.6864544403071355, 'val_sis': 0.5998438254769315}
+wrote results/expB_m2r/gine_L2_raman_scaffold_s2/results.json {'sis': 0.5818874514956506, 'cosine': 0.7953292659309918, 'sis_R1_fingerprint': 0.5624612651457538, 'sis_R2_multiple_bond': 0.36570772020019593, 'sis_R3_XH_stretch': 0.6002978931507379, 'f1_10': 0.4373779706514119, 'f1_15': 0.5109969965607554, 'f1_20': 0.5790049561191786}
+{'epoch': 0, 'train_sid': 1.7544769969853489, 'val_sis': 0.4931818594715064}
+{'epoch': 1, 'train_sid': 1.2231741956990174, 'val_sis': 0.5211742227179389}
+{'epoch': 2, 'train_sid': 1.1060761568522213, 'val_sis': 0.5302182009251696}
+{'epoch': 3, 'train_sid': 1.039189204122081, 'val_sis': 0.5439297589906796}
+{'epoch': 4, 'train_sid': 0.9934232900239001, 'val_sis': 0.5564518220140267}
+{'epoch': 5, 'train_sid': 0.948531476837216, 'val_sis': 0.5576008835676012}
+{'epoch': 6, 'train_sid': 0.9136646898707959, 'val_sis': 0.5672229210302742}
+{'epoch': 7, 'train_sid': 0.8818709835259602, 'val_sis': 0.5657851743048644}
+{'epoch': 8, 'train_sid': 0.8519281052579784, 'val_sis': 0.5820324301787067}
+{'epoch': 9, 'train_sid': 0.8278844085606661, 'val_sis': 0.5846177365410941}
+{'epoch': 10, 'train_sid': 0.803202745589343, 'val_sis': 0.5901435545432211}
+{'epoch': 11, 'train_sid': 0.7827942187737937, 'val_sis': 0.5948568583850118}
+{'epoch': 12, 'train_sid': 0.7635896576173378, 'val_sis': 0.5955115011335147}
+{'epoch': 13, 'train_sid': 0.7440772821204831, 'val_sis': 0.6031776292385466}
+{'epoch': 14, 'train_sid': 0.7280279250458034, 'val_sis': 0.6051512768694963}
+{'epoch': 15, 'train_sid': 0.7129652144932987, 'val_sis': 0.6074889672203589}
+{'epoch': 16, 'train_sid': 0.702876683437463, 'val_sis': 0.6067007977716705}
+{'epoch': 17, 'train_sid': 0.6955861945947012, 'val_sis': 0.6081602761975354}
+{'epoch': 18, 'train_sid': 0.6907276330572186, 'val_sis': 0.6086274396248714}
+{'epoch': 19, 'train_sid': 0.687268541617827, 'val_sis': 0.6087989290044701}
+wrote results/expB_m2r/gine_L4_raman_scaffold_s2/results.json {'sis': 0.5877837609673692, 'cosine': 0.799972443788956, 'sis_R1_fingerprint': 0.5589647077429606, 'sis_R2_multiple_bond': 0.3633173203068507, 'sis_R3_XH_stretch': 0.6094624567048936, 'f1_10': 0.4358566963201143, 'f1_15': 0.5106992850704406, 'f1_20': 0.5785205505650641}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 17516.20it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.355183735640362, 'val_sis': 0.4541313223467231}
+{'epoch': 1, 'train_sid': 1.4575321108403831, 'val_sis': 0.4891619982898118}
+{'epoch': 2, 'train_sid': 1.2988140607121015, 'val_sis': 0.5048601216344328}
+{'epoch': 3, 'train_sid': 1.2327809129098448, 'val_sis': 0.5117664369276232}
+{'epoch': 4, 'train_sid': 1.1783919271194574, 'val_sis': 0.5178253239196854}
+{'epoch': 5, 'train_sid': 1.142666952477561, 'val_sis': 0.5242513049659093}
+{'epoch': 6, 'train_sid': 1.1056034691406018, 'val_sis': 0.5308335008881951}
+{'epoch': 7, 'train_sid': 1.078948126597838, 'val_sis': 0.5336699984346239}
+{'epoch': 8, 'train_sid': 1.055947168908938, 'val_sis': 0.5394393195126095}
+{'epoch': 9, 'train_sid': 1.0332532543124575, 'val_sis': 0.542639821739598}
+{'epoch': 10, 'train_sid': 1.0152194963561163, 'val_sis': 0.545115911335}
+{'epoch': 11, 'train_sid': 0.9984173874060313, 'val_sis': 0.548306790397987}
+{'epoch': 12, 'train_sid': 0.9872530262277583, 'val_sis': 0.5491228129520895}
+{'epoch': 13, 'train_sid': 0.9759328238891832, 'val_sis': 0.5506306169021886}
+{'epoch': 14, 'train_sid': 0.966513249308172, 'val_sis': 0.5523833756533973}
+{'epoch': 15, 'train_sid': 0.9597105296573254, 'val_sis': 0.5533674076594397}
+{'epoch': 16, 'train_sid': 0.954491133641715, 'val_sis': 0.5545012062313515}
+{'epoch': 17, 'train_sid': 0.9505285861516239, 'val_sis': 0.5544462139509877}
+{'epoch': 18, 'train_sid': 0.9475901223192311, 'val_sis': 0.5546503407062038}
+{'epoch': 19, 'train_sid': 0.9467769569218761, 'val_sis': 0.5546805364673444}
+wrote results/expB_m2r/cb_canon_raman_scaffold_s2/results.json {'sis': 0.5308328725931063, 'cosine': 0.7552077930937993, 'sis_R1_fingerprint': 0.551598832961101, 'sis_R2_multiple_bond': 0.3134642120063034, 'sis_R3_XH_stretch': 0.5417335034290018, 'f1_10': 0.3855339603773812, 'f1_15': 0.4596723040172814, 'f1_20': 0.5317585182056322}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 18928.65it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2979870829919373, 'val_sis': 0.46959824641396725}
+{'epoch': 1, 'train_sid': 1.2893960397652906, 'val_sis': 0.5035617992403225}
+{'epoch': 2, 'train_sid': 1.108376689932563, 'val_sis': 0.513440637257735}
+{'epoch': 3, 'train_sid': 1.0101572251079058, 'val_sis': 0.5230418336862801}
+{'epoch': 4, 'train_sid': 0.929130800745704, 'val_sis': 0.5327709211986493}
+{'epoch': 5, 'train_sid': 0.8696214105143691, 'val_sis': 0.5391563552857481}
+{'epoch': 6, 'train_sid': 0.820171754468571, 'val_sis': 0.544116008860193}
+{'epoch': 7, 'train_sid': 0.7799985661651149, 'val_sis': 0.548473882678486}
+{'epoch': 8, 'train_sid': 0.7426977735577207, 'val_sis': 0.5519777943314566}
+{'epoch': 9, 'train_sid': 0.71361930623199, 'val_sis': 0.5493131707088147}
+{'epoch': 10, 'train_sid': 0.6904407971435123, 'val_sis': 0.5530391728958817}
+{'epoch': 11, 'train_sid': 0.6665985165822386, 'val_sis': 0.5548441202733359}
+{'epoch': 12, 'train_sid': 0.6489318907260895, 'val_sis': 0.554406319253432}
+{'epoch': 13, 'train_sid': 0.6344129774305556, 'val_sis': 0.5542400825605788}
+{'epoch': 14, 'train_sid': 0.6217577990257379, 'val_sis': 0.5554162218619235}
+{'epoch': 15, 'train_sid': 0.6129557755258348, 'val_sis': 0.5546439404313249}
+{'epoch': 16, 'train_sid': 0.6061327692234155, 'val_sis': 0.5561151340490442}
+{'epoch': 17, 'train_sid': 0.6013295487924055, 'val_sis': 0.5560676218007873}
+{'epoch': 18, 'train_sid': 0.5985963016447394, 'val_sis': 0.5559609541942538}
+{'epoch': 19, 'train_sid': 0.5972215078695856, 'val_sis': 0.5559866588736919}
+wrote results/expB_m2r/cb_canon_ecfp2_raman_scaffold_s2/results.json {'sis': 0.5359396544384383, 'cosine': 0.7588308553347666, 'sis_R1_fingerprint': 0.5536400824917623, 'sis_R2_multiple_bond': 0.3243002807666207, 'sis_R3_XH_stretch': 0.5465405409553947, 'f1_10': 0.40994452943688653, 'f1_15': 0.48269714897171867, 'f1_20': 0.5527537911236537}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 20073.88it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.4043131211791375, 'val_sis': 0.42803083016768045}
+{'epoch': 1, 'train_sid': 1.599907297076601, 'val_sis': 0.47415191625536557}
+{'epoch': 2, 'train_sid': 1.4220410483052033, 'val_sis': 0.4898373208768282}
+{'epoch': 3, 'train_sid': 1.3507041991359057, 'val_sis': 0.49652760125951534}
+{'epoch': 4, 'train_sid': 1.3016297991829688, 'val_sis': 0.5038868242628162}
+{'epoch': 5, 'train_sid': 1.2634632039551783, 'val_sis': 0.5077424195087572}
+{'epoch': 6, 'train_sid': 1.2270134241894037, 'val_sis': 0.5128375891472073}
+{'epoch': 7, 'train_sid': 1.2010629875491363, 'val_sis': 0.5120761890140116}
+{'epoch': 8, 'train_sid': 1.1804775234424707, 'val_sis': 0.519039004456973}
+{'epoch': 9, 'train_sid': 1.162380165523953, 'val_sis': 0.5217679179258871}
+{'epoch': 10, 'train_sid': 1.1467748374649973, 'val_sis': 0.521763680656972}
+{'epoch': 11, 'train_sid': 1.1323832547423816, 'val_sis': 0.523573961011818}
+{'epoch': 12, 'train_sid': 1.1190315108708662, 'val_sis': 0.5258065119102686}
+{'epoch': 13, 'train_sid': 1.1103012188516481, 'val_sis': 0.5281243738598866}
+{'epoch': 14, 'train_sid': 1.1020450170594032, 'val_sis': 0.5289088476219674}
+{'epoch': 15, 'train_sid': 1.0947745032984801, 'val_sis': 0.5290924252376875}
+{'epoch': 16, 'train_sid': 1.090624772238009, 'val_sis': 0.5289178799850957}
+{'epoch': 17, 'train_sid': 1.086535705159409, 'val_sis': 0.5300020814973159}
+{'epoch': 18, 'train_sid': 1.0852488062598489, 'val_sis': 0.5300579913670198}
+{'epoch': 19, 'train_sid': 1.0858099270950665, 'val_sis': 0.5300934164612832}
+wrote results/expB_m2r/cb_rand_raman_scaffold_s2/results.json {'sis': 0.5121904600846695, 'cosine': 0.7377709715772963, 'sis_R1_fingerprint': 0.5478381503918889, 'sis_R2_multiple_bond': 0.29849237530879236, 'sis_R3_XH_stretch': 0.5204343744055265, 'f1_10': 0.36444603787405055, 'f1_15': 0.4361435435922288, 'f1_20': 0.5080304427570644}

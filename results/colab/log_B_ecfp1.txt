@@ -1,0 +1,280 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 24233.96it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2478446442671496, 'val_sis': 0.4623807002838764}
+{'epoch': 1, 'train_sid': 1.2688982811841099, 'val_sis': 0.4978688195027487}
+{'epoch': 2, 'train_sid': 1.1229568969721746, 'val_sis': 0.5103615685865207}
+{'epoch': 3, 'train_sid': 1.0368797559328753, 'val_sis': 0.5230161482939187}
+{'epoch': 4, 'train_sid': 0.9735687814577662, 'val_sis': 0.5322387000857423}
+{'epoch': 5, 'train_sid': 0.9208551202759598, 'val_sis': 0.5376327587382469}
+{'epoch': 6, 'train_sid': 0.8773231105973022, 'val_sis': 0.5442578182418699}
+{'epoch': 7, 'train_sid': 0.8428451268359868, 'val_sis': 0.5487163585545674}
+{'epoch': 8, 'train_sid': 0.8125605899276156, 'val_sis': 0.5524838019921625}
+{'epoch': 9, 'train_sid': 0.7868522899319427, 'val_sis': 0.556456824136627}
+{'epoch': 10, 'train_sid': 0.7634377931103562, 'val_sis': 0.5590412274044549}
+{'epoch': 11, 'train_sid': 0.7457332487660225, 'val_sis': 0.5605789868329606}
+{'epoch': 12, 'train_sid': 0.728407046710602, 'val_sis': 0.5629413067319461}
+{'epoch': 13, 'train_sid': 0.7153910931312677, 'val_sis': 0.5641276653447931}
+{'epoch': 14, 'train_sid': 0.7048097279938784, 'val_sis': 0.5648047372185522}
+{'epoch': 15, 'train_sid': 0.6948714647630249, 'val_sis': 0.5658087411481147}
+{'epoch': 16, 'train_sid': 0.689490795135498, 'val_sis': 0.5665675474330306}
+{'epoch': 17, 'train_sid': 0.6857423427129032, 'val_sis': 0.5666999251858567}
+{'epoch': 18, 'train_sid': 0.6826448235848938, 'val_sis': 0.5669090376033322}
+{'epoch': 19, 'train_sid': 0.6807561206697214, 'val_sis': 0.5668605315198625}
+wrote results/expB_m2r/cb_canon_ecfp1_raman_scaffold_s0/results.json {'sis': 0.5812892759787711, 'cosine': 0.8046924383782663, 'sis_R1_fingerprint': 0.5696825453941641, 'sis_R2_multiple_bond': 0.45351280012536416, 'sis_R3_XH_stretch': 0.5846958595556859, 'f1_10': 0.48493088158454395, 'f1_15': 0.5514553351320484, 'f1_20': 0.609674471094151}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 16783.55it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2726119238920885, 'val_sis': 0.45428291949004385}
+{'epoch': 1, 'train_sid': 1.3014704296083162, 'val_sis': 0.4900590849502441}
+{'epoch': 2, 'train_sid': 1.1324121955067221, 'val_sis': 0.5033592384084465}
+{'epoch': 3, 'train_sid': 1.030817611650987, 'val_sis': 0.5120019317348432}
+{'epoch': 4, 'train_sid': 0.9501778519514835, 'val_sis': 0.5192624565148259}
+{'epoch': 5, 'train_sid': 0.885746118095186, 'val_sis': 0.5236660527287756}
+{'epoch': 6, 'train_sid': 0.8345816093261795, 'val_sis': 0.5280349681548503}
+{'epoch': 7, 'train_sid': 0.7898368501301968, 'val_sis': 0.528653597818751}
+{'epoch': 8, 'train_sid': 0.7532919395451594, 'val_sis': 0.5301876203957643}
+{'epoch': 9, 'train_sid': 0.7213073992970014, 'val_sis': 0.5315938567123356}
+{'epoch': 10, 'train_sid': 0.6946494660594247, 'val_sis': 0.5334370597597838}
+{'epoch': 11, 'train_sid': 0.6727861828274198, 'val_sis': 0.5324012061524905}
+{'epoch': 12, 'train_sid': 0.6535111801190809, 'val_sis': 0.5329281036562493}
+{'epoch': 13, 'train_sid': 0.6388770817506193, 'val_sis': 0.5349826895115543}
+{'epoch': 14, 'train_sid': 0.6264042857319417, 'val_sis': 0.5338944687832464}
+{'epoch': 15, 'train_sid': 0.6151197290781772, 'val_sis': 0.5335688593928244}
+{'epoch': 16, 'train_sid': 0.6083012033592571, 'val_sis': 0.5342212362904405}
+{'epoch': 17, 'train_sid': 0.6042380694187048, 'val_sis': 0.5339992493462911}
+{'epoch': 18, 'train_sid': 0.6012034560694839, 'val_sis': 0.5342189014257646}
+wrote results/expB_m2r/cb_canon_ecfp3_raman_scaffold_s0/results.json {'sis': 0.5643743087422185, 'cosine': 0.7921954882584303, 'sis_R1_fingerprint': 0.5668797432643761, 'sis_R2_multiple_bond': 0.4340013444343164, 'sis_R3_XH_stretch': 0.5654819297591465, 'f1_10': 0.4736916658594824, 'f1_15': 0.540003941861073, 'f1_20': 0.599876437574076}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 16357.48it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2241289898602647, 'val_sis': 0.4544152099460725}
+{'epoch': 1, 'train_sid': 1.2646398086740513, 'val_sis': 0.4934074065710435}
+{'epoch': 2, 'train_sid': 1.1085129976272583, 'val_sis': 0.5130133599590947}
+{'epoch': 3, 'train_sid': 1.025862225077369, 'val_sis': 0.5276523874957851}
+{'epoch': 4, 'train_sid': 0.9600981335447292, 'val_sis': 0.5329613557400374}
+{'epoch': 5, 'train_sid': 0.9130853733631096, 'val_sis': 0.5374437901732156}
+{'epoch': 6, 'train_sid': 0.8684834720510425, 'val_sis': 0.5447132556837102}
+{'epoch': 7, 'train_sid': 0.83666146885265, 'val_sis': 0.5525735266695557}
+{'epoch': 8, 'train_sid': 0.8055280766101799, 'val_sis': 0.5560086883516996}
+{'epoch': 9, 'train_sid': 0.781231693848215, 'val_sis': 0.5576891254613701}
+{'epoch': 10, 'train_sid': 0.7587321316352998, 'val_sis': 0.562949058017331}
+{'epoch': 11, 'train_sid': 0.7390594392111807, 'val_sis': 0.5633330060323054}
+{'epoch': 12, 'train_sid': 0.7232946404302963, 'val_sis': 0.5655452259597357}
+{'epoch': 13, 'train_sid': 0.7093449180776422, 'val_sis': 0.5671118763436401}
+{'epoch': 14, 'train_sid': 0.6980129501434288, 'val_sis': 0.569279528844005}
+{'epoch': 15, 'train_sid': 0.6905707933685996, 'val_sis': 0.5691891102945219}
+{'epoch': 16, 'train_sid': 0.6841552546530059, 'val_sis': 0.5704268776164381}
+{'epoch': 17, 'train_sid': 0.6796188649505076, 'val_sis': 0.5705686809982805}
+{'epoch': 18, 'train_sid': 0.6764279652123499, 'val_sis': 0.5707840853408628}
+{'epoch': 19, 'train_sid': 0.6743633912669288, 'val_sis': 0.5708377740956089}
+wrote results/expB_m2r/cb_canon_ecfp1_raman_scaffold_s1/results.json {'sis': 0.5649740150371589, 'cosine': 0.7879561838950442, 'sis_R1_fingerprint': 0.5562988027902357, 'sis_R2_multiple_bond': 0.4001378083108143, 'sis_R3_XH_stretch': 0.5740312441518854, 'f1_10': 0.4529982818208956, 'f1_15': 0.5241415398491063, 'f1_20': 0.5858981066895838}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 21696.09it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.254947168658478, 'val_sis': 0.4448978050668442}
+{'epoch': 1, 'train_sid': 1.2984538584044485, 'val_sis': 0.48592396690080336}
+{'epoch': 2, 'train_sid': 1.1223216032741046, 'val_sis': 0.5043082946615645}
+{'epoch': 3, 'train_sid': 1.0225897238712118, 'val_sis': 0.5156933577113164}
+{'epoch': 4, 'train_sid': 0.9441628438053709, 'val_sis': 0.5219750428991461}
+{'epoch': 5, 'train_sid': 0.883420839153155, 'val_sis': 0.5227340671346592}
+{'epoch': 6, 'train_sid': 0.828662818429446, 'val_sis': 0.5310898883390511}
+{'epoch': 7, 'train_sid': 0.7858654799485447, 'val_sis': 0.5337499280304647}
+{'epoch': 8, 'train_sid': 0.7488063691240369, 'val_sis': 0.5371314171643929}
+{'epoch': 9, 'train_sid': 0.7185335631924447, 'val_sis': 0.5369384927430457}
+{'epoch': 10, 'train_sid': 0.6938887455246665, 'val_sis': 0.5410819149687844}
+{'epoch': 11, 'train_sid': 0.6707895861731635, 'val_sis': 0.5399547314445517}
+{'epoch': 12, 'train_sid': 0.6511170927322272, 'val_sis': 0.540748557645107}
+{'epoch': 13, 'train_sid': 0.6358156526329541, 'val_sis': 0.5405894807205504}
+{'epoch': 14, 'train_sid': 0.6229479502547871, 'val_sis': 0.5414253728687353}
+{'epoch': 15, 'train_sid': 0.6140871219562761, 'val_sis': 0.5404385205313007}
+{'epoch': 16, 'train_sid': 0.607042521238327, 'val_sis': 0.5409891391131553}
+{'epoch': 17, 'train_sid': 0.6015996827621652, 'val_sis': 0.541188667169234}
+{'epoch': 18, 'train_sid': 0.5988648852916679, 'val_sis': 0.5413697575545023}
+{'epoch': 19, 'train_sid': 0.59723689790928, 'val_sis': 0.5414203723325528}
+wrote results/expB_m2r/cb_canon_ecfp3_raman_scaffold_s1/results.json {'sis': 0.5429597139892887, 'cosine': 0.7712585552761488, 'sis_R1_fingerprint': 0.5531564245672741, 'sis_R2_multiple_bond': 0.3877350258179912, 'sis_R3_XH_stretch': 0.5489155688589407, 'f1_10': 0.4412144671221065, 'f1_15': 0.5129792223047688, 'f1_20': 0.5740622522750093}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 15324.56it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.2820894718170166, 'val_sis': 0.4729776806515486}
+{'epoch': 1, 'train_sid': 1.2715855921157684, 'val_sis': 0.5063645855602368}
+{'epoch': 2, 'train_sid': 1.1079770419934782, 'val_sis': 0.5203302590870394}
+{'epoch': 3, 'train_sid': 1.0227890977955827, 'val_sis': 0.5261155796265896}
+{'epoch': 4, 'train_sid': 0.9575052011494685, 'val_sis': 0.5416852825805396}
+{'epoch': 5, 'train_sid': 0.9079865033578391, 'val_sis': 0.5501135543877692}
+{'epoch': 6, 'train_sid': 0.8677847147589982, 'val_sis': 0.5545385821089526}
+{'epoch': 7, 'train_sid': 0.8313058677947882, 'val_sis': 0.5608285352915833}
+{'epoch': 8, 'train_sid': 0.8001641188607072, 'val_sis': 0.5658926735323483}
+{'epoch': 9, 'train_sid': 0.7764596881890538, 'val_sis': 0.5670495244390417}
+{'epoch': 10, 'train_sid': 0.7555327147546441, 'val_sis': 0.5705099604408254}
+{'epoch': 11, 'train_sid': 0.7353175712956322, 'val_sis': 0.5734052790490356}
+{'epoch': 12, 'train_sid': 0.719473664808755, 'val_sis': 0.5737515349946805}
+{'epoch': 13, 'train_sid': 0.7073138356208801, 'val_sis': 0.5744590577334505}
+{'epoch': 14, 'train_sid': 0.6952127994913043, 'val_sis': 0.5761435598258092}
+{'epoch': 15, 'train_sid': 0.6876963367967894, 'val_sis': 0.5763642172479861}
+{'epoch': 16, 'train_sid': 0.6807002265646, 'val_sis': 0.5777221417483369}
+{'epoch': 17, 'train_sid': 0.6764881065999618, 'val_sis': 0.5775323383975246}
+{'epoch': 18, 'train_sid': 0.6746398598858805, 'val_sis': 0.5777436792552477}
+{'epoch': 19, 'train_sid': 0.6722289709129718, 'val_sis': 0.5778334990029091}
+wrote results/expB_m2r/cb_canon_ecfp1_raman_scaffold_s2/results.json {'sis': 0.5641072481676516, 'cosine': 0.7810014823098118, 'sis_R1_fingerprint': 0.5575957098392075, 'sis_R2_multiple_bond': 0.33697100581607964, 'sis_R3_XH_stretch': 0.5798376360458959, 'f1_10': 0.41972002114503065, 'f1_15': 0.4945302005976156, 'f1_20': 0.5627554520870861}
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 14760.83it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.3011341426107617, 'val_sis': 0.465017789297415}
+{'epoch': 1, 'train_sid': 1.3032061812853573, 'val_sis': 0.50167888975674}
+{'epoch': 2, 'train_sid': 1.1181399728914705, 'val_sis': 0.5127205918761827}
+{'epoch': 3, 'train_sid': 1.0169629716511928, 'val_sis': 0.5205054823806773}
+{'epoch': 4, 'train_sid': 0.9356081618203057, 'val_sis': 0.5302885500002321}
+{'epoch': 5, 'train_sid': 0.873872583261644, 'val_sis': 0.5381609341021847}
+{'epoch': 6, 'train_sid': 0.8224864966339536, 'val_sis': 0.540307657295566}
+{'epoch': 7, 'train_sid': 0.7809684685986451, 'val_sis': 0.5460911580938523}
+{'epoch': 8, 'train_sid': 0.7423097455140316, 'val_sis': 0.5484693809970584}
+{'epoch': 9, 'train_sid': 0.7125243071955863, 'val_sis': 0.5461579232766383}
+{'epoch': 10, 'train_sid': 0.6883851786454519, 'val_sis': 0.5495045638819686}
+{'epoch': 11, 'train_sid': 0.6640002567960759, 'val_sis': 0.5494723182978859}
+{'epoch': 12, 'train_sid': 0.6466278457882428, 'val_sis': 0.5510768888822936}
+{'epoch': 13, 'train_sid': 0.6302314123722038, 'val_sis': 0.5494941820716135}
+{'epoch': 14, 'train_sid': 0.6175324874694901, 'val_sis': 0.5512397788698374}
+{'epoch': 15, 'train_sid': 0.6088625517758456, 'val_sis': 0.550469396674419}
+{'epoch': 16, 'train_sid': 0.601496266596245, 'val_sis': 0.5517041913801939}
+{'epoch': 17, 'train_sid': 0.5966673932894312, 'val_sis': 0.5516699875694393}
+{'epoch': 18, 'train_sid': 0.5938992714039003, 'val_sis': 0.5514505264626609}
+{'epoch': 19, 'train_sid': 0.5923762845270562, 'val_sis': 0.5515062627282686}
+wrote results/expB_m2r/cb_canon_ecfp3_raman_scaffold_s2/results.json {'sis': 0.5281767231327196, 'cosine': 0.7529374528988336, 'sis_R1_fingerprint': 0.5530393346687827, 'sis_R2_multiple_bond': 0.32451595163866975, 'sis_R3_XH_stretch': 0.5370557139359305, 'f1_10': 0.4028095084302976, 'f1_15': 0.47813151171952245, 'f1_20': 0.5512829583594169}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 13961.70it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 2.345649778842926, 'val_sis': 0.4373311510185998}
+{'epoch': 1, 'train_sid': 1.4756239189041986, 'val_sis': 0.47391650700662613}
+{'epoch': 2, 'train_sid': 1.3183392111701195, 'val_sis': 0.48926245073900393}
+{'epoch': 3, 'train_sid': 1.2453859761507824, 'val_sis': 0.49567660974606126}
+{'epoch': 4, 'train_sid': 1.195645069835162, 'val_sis': 0.504455892149056}
+{'epoch': 5, 'train_sid': 1.156874088325886, 'val_sis': 0.5091416210712929}
+{'epoch': 6, 'train_sid': 1.1220573518011305, 'val_sis': 0.5139842987031169}
+{'epoch': 7, 'train_sid': 1.095816362987865, 'val_sis': 0.5156814887442873}
+{'epoch': 8, 'train_sid': 1.0686301589012146, 'val_sis': 0.5162576699593624}
+{'epoch': 9, 'train_sid': 1.0458700337795297, 'val_sis': 0.5224691694296032}
+{'epoch': 10, 'train_sid': 1.0287040231203792, 'val_sis': 0.5246990081025089}
+{'epoch': 11, 'train_sid': 1.0139118706939196, 'val_sis': 0.5270244181830627}
+{'epoch': 12, 'train_sid': 0.9994154286504996, 'val_sis': 0.5289428177954931}
+{'epoch': 13, 'train_sid': 0.9864963982442413, 'val_sis': 0.5310331457751117}
+{'epoch': 14, 'train_sid': 0.9803828299045563, 'val_sis': 0.5307690320229929}
+{'epoch': 15, 'train_sid': 0.970345408025414, 'val_sis': 0.5317006852949133}
+{'epoch': 16, 'train_sid': 0.9645970858106709, 'val_sis': 0.5326708842079078}
+{'epoch': 17, 'train_sid': 0.9616199123738992, 'val_sis': 0.5327179451460566}
+{'epoch': 18, 'train_sid': 0.959666016727987, 'val_sis': 0.5328919461450953}
+{'epoch': 19, 'train_sid': 0.9561814849424843, 'val_sis': 0.5329212526800717}
+wrote results/expB_m2r_hwcheck/cb_canon_raman_scaffold_s0/results.json {'sis': 0.5609823535710627, 'cosine': 0.7905411352762732, 'sis_R1_fingerprint': 0.5635006403597169, 'sis_R2_multiple_bond': 0.4199266836793865, 'sis_R3_XH_stretch': 0.5663844221431537, 'f1_10': 0.4581248431104041, 'f1_15': 0.5270949395975691, 'f1_20': 0.5901670331977942}

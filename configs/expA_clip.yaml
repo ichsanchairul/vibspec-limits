@@ -1,0 +1,47 @@
+# Experiment A (+C ablations): contrastive SMILES <-> spectrum alignment, retrieval,
+# range truncation, DFT->experiment, conformal retrieval sets.  Colab T4 settings.
+name: clip_lora_physPE_msm
+data: data/qm9s_grid4.npz          # produced by scripts/prepare_data.py
+exp_data: null                     # e.g. data/nist_ir_exp.npz (DFT->experiment test)
+out_dir: results/expA
+split_dir: data/splits
+split: scaffold                    # scaffold | random
+seed: 0
+max_molecules: null                # e.g. 20000 for a quick run
+model:
+  backbone: DeepChem/ChemBERTa-77M-MLM
+  adapt: lora                      # lora | full | frozen
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.1
+  pooling: mean
+  spec_d: 256
+  spec_layers: 4
+  spec_heads: 8
+  spec_ff: 512
+  pe: physical                     # physical | index | learned   (Experiment C)
+  emb_dim: 256
+  init_temp: 0.07
+tokens:
+  window: 20.0
+  points_per_window: 5
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 3.0e-4
+  lr_mol: 5.0e-4                   # LoRA; use 5e-5 for adapt=full
+  weight_decay: 0.01
+  lambda_msm: 0.5                  # 0 disables masked spectral modelling (Experiment C)
+  mask_ratio: 0.3
+  msm_pretrain_epochs: 0
+  smiles_aug: true
+  phys_aug: true
+  view_probs: {both: 0.5, ir: 0.25, raman: 0.25}
+  workers: 2
+eval:
+  alphas: [0.1, 0.05]
+  full_library: true
+  novelty_bins: true
+  truncations:
+    fingerprint_only: [500, 1800]
+    no_XH: [500, 2600]

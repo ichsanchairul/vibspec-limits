@@ -1,0 +1,164 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 18910.94it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 4.909269859761368, 'val_R@1': 0.005318738919293918, 'temperature': 0.06926503777503967}
+{'epoch': 1, 'train_loss': 2.5997789244592924, 'val_R@1': 0.05179989208355816, 'temperature': 0.058836571872234344}
+{'epoch': 2, 'train_loss': 1.432371828879839, 'val_R@1': 0.08217066214445387, 'temperature': 0.05120641738176346}
+{'epoch': 3, 'train_loss': 1.0695480598343743, 'val_R@1': 0.15640175749633856, 'temperature': 0.04610646888613701}
+{'epoch': 4, 'train_loss': 0.8719845090383365, 'val_R@1': 0.1755954675094427, 'temperature': 0.04227733984589577}
+{'epoch': 5, 'train_loss': 0.7466472468258422, 'val_R@1': 0.18661836121174746, 'temperature': 0.03928971290588379}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 9500.33it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 4.907942561750059, 'val_R@1': 0.005010406228320358, 'temperature': 0.06924889981746674}
+{'epoch': 1, 'train_loss': 2.600071330423708, 'val_R@1': 0.04848531565559239, 'temperature': 0.0588819682598114}
+{'epoch': 2, 'train_loss': 1.4375152002146214, 'val_R@1': 0.07507901025206197, 'temperature': 0.05124317482113838}
+{'epoch': 3, 'train_loss': 1.074470313537268, 'val_R@1': 0.15108301857704462, 'temperature': 0.046150315552949905}
+{'epoch': 4, 'train_loss': 0.8717078385529695, 'val_R@1': 0.17574963385492948, 'temperature': 0.04229942709207535}
+{'epoch': 5, 'train_loss': 0.7465810425487566, 'val_R@1': 0.20095583134201803, 'temperature': 0.03928251937031746}
+{'epoch': 6, 'train_loss': 0.6581286136750821, 'val_R@1': 0.21113081014414553, 'temperature': 0.03679726645350456}
+{'epoch': 7, 'train_loss': 0.5846834098851239, 'val_R@1': 0.26138903877283587, 'temperature': 0.03479936346411705}
+{'epoch': 8, 'train_loss': 0.5396439023223925, 'val_R@1': 0.2628536190549603, 'temperature': 0.03307192027568817}
+{'epoch': 9, 'train_loss': 0.49749736565130726, 'val_R@1': 0.28898481461496955, 'temperature': 0.03156839311122894}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23204.40it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 4.909030451009303, 'val_R@1': 0.004779156710090188, 'temperature': 0.06926970183849335}
+{'epoch': 1, 'train_loss': 2.6041466489250276, 'val_R@1': 0.04840823248284899, 'temperature': 0.05888022854924202}
+{'epoch': 2, 'train_loss': 1.435781623110359, 'val_R@1': 0.07338318045170739, 'temperature': 0.051212090998888016}
+{'epoch': 3, 'train_loss': 1.0700299207075143, 'val_R@1': 0.15709550605102907, 'temperature': 0.04608980566263199}
+{'epoch': 4, 'train_loss': 0.8724384853869309, 'val_R@1': 0.17112464349032605, 'temperature': 0.04225783422589302}
+{'epoch': 5, 'train_loss': 0.7475335809919569, 'val_R@1': 0.19247668234024512, 'temperature': 0.03924039751291275}
+{'epoch': 6, 'train_loss': 0.6583056697874894, 'val_R@1': 0.23294534803052494, 'temperature': 0.03675089403986931}
+{'epoch': 7, 'train_loss': 0.5847659155910397, 'val_R@1': 0.2487473984429199, 'temperature': 0.03471475467085838}
+{'epoch': 8, 'train_loss': 0.5378114843810046, 'val_R@1': 0.26740152624682034, 'temperature': 0.03297432139515877}
+{'epoch': 9, 'train_loss': 0.4960265361968382, 'val_R@1': 0.2840514915593926, 'temperature': 0.031490787863731384}
+{'epoch': 10, 'train_loss': 0.45685518163221855, 'val_R@1': 0.3159639250751561, 'temperature': 0.030232766643166542}
+{'epoch': 11, 'train_loss': 0.42393202980359396, 'val_R@1': 0.31557850921143915, 'temperature': 0.029071208089590073}
+{'epoch': 12, 'train_loss': 0.3964128293005037, 'val_R@1': 0.33577430047020734, 'temperature': 0.028115907683968544}
+{'epoch': 13, 'train_loss': 0.3746448990739422, 'val_R@1': 0.3316888923148077, 'temperature': 0.027270320802927017}
+{'epoch': 14, 'train_loss': 0.3475982353643135, 'val_R@1': 0.3545825946195945, 'temperature': 0.026492130011320114}
+{'epoch': 15, 'train_loss': 0.33314673297199204, 'val_R@1': 0.3495721883912742, 'temperature': 0.025839069858193398}
+{'epoch': 16, 'train_loss': 0.3172857391981431, 'val_R@1': 0.37269714021429123, 'temperature': 0.025296658277511597}
+{'epoch': 17, 'train_loss': 0.30378506455892396, 'val_R@1': 0.39566792569182146, 'temperature': 0.024823060259222984}
+{'epoch': 18, 'train_loss': 0.2889512257811464, 'val_R@1': 0.3980575040468666, 'temperature': 0.02440745010972023}
+{'epoch': 19, 'train_loss': 0.28008258335384323, 'val_R@1': 0.40923456409465814, 'temperature': 0.024055343121290207}
+{'epoch': 20, 'train_loss': 0.2672249879366086, 'val_R@1': 0.4137824712865181, 'temperature': 0.02375980094075203}
+{'epoch': 21, 'train_loss': 0.2565533360581339, 'val_R@1': 0.41216372465890694, 'temperature': 0.023494403809309006}
+{'epoch': 22, 'train_loss': 0.2507126995810756, 'val_R@1': 0.4154012179141294, 'temperature': 0.023310698568820953}
+{'epoch': 23, 'train_loss': 0.239687861851704, 'val_R@1': 0.4276574423803284, 'temperature': 0.0231469813734293}
+{'epoch': 24, 'train_loss': 0.2345879010580204, 'val_R@1': 0.42095120635165345, 'temperature': 0.02303364872932434}
+{'epoch': 25, 'train_loss': 0.22753418194658961, 'val_R@1': 0.43313034764510905, 'temperature': 0.022945210337638855}
+{'epoch': 26, 'train_loss': 0.22945637263265656, 'val_R@1': 0.43089493563555076, 'temperature': 0.022896815091371536}
+{'epoch': 27, 'train_loss': 0.2254297489369357, 'val_R@1': 0.43328451399059587, 'temperature': 0.02287113480269909}
+{'epoch': 28, 'train_loss': 0.22204206751452552, 'val_R@1': 0.43490326061820705, 'temperature': 0.022860780358314514}
+{'epoch': 29, 'train_loss': 0.22171940682110963, 'val_R@1': 0.4333615971633392, 'temperature': 0.022859467193484306}
+/content/run_A.sh: line 7:  1751 Killed                  $A name=main
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 22145.66it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23402.26it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 4.9071772963912395, 'val_R@1': 0.006012487473984429, 'temperature': 0.06926818937063217}
+resume: evaluating the saved model, training skipped: results/expA/main_scaffold_s0/model_state.pt
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23074.33it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+wrote results/expA/main_scaffold_s0/results.json

@@ -1,0 +1,119 @@
+{
+  "config": {
+    "data": "data/qm9s_grid4.npz",
+    "out_dir": "results/expB",
+    "split_dir": "data/splits",
+    "split": "scaffold",
+    "seed": 0,
+    "modality": "ir",
+    "max_molecules": null,
+    "train_fraction": 1.0,
+    "alphas": [
+      0.1,
+      0.05
+    ],
+    "model": {
+      "family": "knn",
+      "backbone": "DeepChem/ChemBERTa-77M-MLM",
+      "adapt": "lora",
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "smiles_mode": "canonical",
+      "tta": 10,
+      "report_tta_as_main": false,
+      "feats": "none",
+      "gine_layers": 4,
+      "gine_d": 256,
+      "k": 10
+    },
+    "train": {
+      "epochs": 60,
+      "batch_size": 128,
+      "lr": 0.001,
+      "lr_mol": 0.0005,
+      "weight_decay": 0.0001,
+      "patience": 10,
+      "workers": 2
+    },
+    "run_tag": "knn"
+  },
+  "n": {
+    "train": 103787,
+    "val": 12973,
+    "test": 12974
+  },
+  "test": {
+    "sis": 0.5559791259920316,
+    "cosine": 0.7278013702139825,
+    "sis_R1_fingerprint": 0.5685573480679809,
+    "sis_R2_multiple_bond": 0.6487493065585805,
+    "sis_R3_XH_stretch": 0.5900383814132371,
+    "f1_10": 0.35805982705228306,
+    "f1_15": 0.4422096444887637,
+    "f1_20": 0.5543644303210288
+  },
+  "test_by_novelty": {
+    "maxsim<0.4": {
+      "sis": 0.46381035721537595,
+      "cosine": 0.6285964933553359,
+      "sis_R1_fingerprint": 0.5298206591504717,
+      "sis_R2_multiple_bond": 0.4528671642717618,
+      "sis_R3_XH_stretch": 0.4951969353148696,
+      "f1_10": 0.2965657408977266,
+      "f1_15": 0.3716173249493814,
+      "f1_20": 0.49355768615154444
+    },
+    "maxsim<0.6": {
+      "sis": 0.5240280916751887,
+      "cosine": 0.6939587641332445,
+      "sis_R1_fingerprint": 0.5531002951935363,
+      "sis_R2_multiple_bond": 0.5916546106318379,
+      "sis_R3_XH_stretch": 0.5540135118189403,
+      "f1_10": 0.3430488318461593,
+      "f1_15": 0.42686550910593035,
+      "f1_20": 0.5410646474264561
+    },
+    "maxsim<1.01": {
+      "sis": 0.6164515648472441,
+      "cosine": 0.7919322902541535,
+      "sis_R1_fingerprint": 0.5975218961175811,
+      "sis_R2_multiple_bond": 0.7583574580140121,
+      "sis_R3_XH_stretch": 0.657770679178669,
+      "f1_10": 0.3873732682479694,
+      "f1_15": 0.4725573957969523,
+      "f1_20": 0.580649973072069
+    }
+  },
+  "conformal": {
+    "alpha=0.1": {
+      "sis_lower_bound": 0.3795419818452761,
+      "coverage_sis_bound": 0.8336673346693386,
+      "band_coverage": 0.8951749653152459,
+      "band_mean_width": 2.8757495432778457,
+      "coverage_sis_bound_by_novelty": {
+        "0": 0.6033057851239669,
+        "1": 0.7576913297737097,
+        "2": 0.967940813810111
+      }
+    },
+    "alpha=0.05": {
+      "sis_lower_bound": 0.32912695376515855,
+      "coverage_sis_bound": 0.9127485740712193,
+      "band_coverage": 0.946045938029906,
+      "band_mean_width": 4.423463563538608,
+      "coverage_sis_bound_by_novelty": {
+        "0": 0.7355371900826446,
+        "1": 0.8723620645817443,
+        "2": 0.9868475133579943
+      }
+    }
+  },
+  "compute": {
+    "wall_s": 835.5,
+    "peak_rss_mb": 3659.8,
+    "device": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "n_threads": 1,
+    "peak_vram_mb": 0.0
+  }
+}

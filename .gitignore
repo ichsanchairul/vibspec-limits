@@ -1,0 +1,7 @@
+raw/
+data/*.npz
+data/splits*/
+results/smoke*
+__pycache__/
+*.pyc
+.cache*/

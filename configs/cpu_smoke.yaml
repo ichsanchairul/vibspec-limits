@@ -1,0 +1,28 @@
+# End-to-end smoke test on TOY data with a randomly initialised ChemBERTa-shaped model.
+# Exercises every code path in minutes on a laptop CPU. Numbers are meaningless.
+name: smoke
+data: data/toy.npz
+out_dir: results/smoke
+split_dir: data/splits_toy
+split: scaffold
+seed: 0
+model:
+  backbone: DeepChem/ChemBERTa-77M-MLM
+  offline_tiny: true
+  adapt: full        # random backbone: LoRA alone cannot learn; real runs use lora
+  lora_r: 4
+  lora_alpha: 8
+  spec_d: 64
+  spec_layers: 2
+  spec_heads: 4
+  spec_ff: 128
+  pe: physical
+  emb_dim: 64
+tokens: {window: 40.0, points_per_window: 5}
+train: {epochs: 2, batch_size: 32, lr: 1.0e-3, lr_mol: 3.0e-4, lambda_msm: 0.5, mask_ratio: 0.3,
+        msm_pretrain_epochs: 1, smiles_aug: true, phys_aug: true, workers: 0}
+eval:
+  alphas: [0.1]
+  full_library: true
+  novelty_bins: true
+  truncations: {fingerprint_only: [500, 1800]}

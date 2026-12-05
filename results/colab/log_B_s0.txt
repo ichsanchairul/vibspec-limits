@@ -1,0 +1,1273 @@
+skip (claimed by another queue): results/expB/knn_raman_scaffold_s0
+skip (claimed by another queue): results/expB/gine_L1_raman_scaffold_s0
+skip (already done): results/expB/gine_L2_raman_scaffold_s0
+skip (already done): results/expB/gine_L3_raman_scaffold_s0
+skip (already done): results/expB/gine_L4_raman_scaffold_s0
+skip (already done): results/expB/gine_L6_raman_scaffold_s0
+skip (already done): results/expB/cb_canon_raman_scaffold_s0
+skip (claimed by another queue): results/expB/cb_rand_raman_scaffold_s0
+skip (claimed by another queue): results/expB/cb_canon_ecfp1_raman_scaffold_s0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 22757.79it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.025386976386294, 'val_sis': 0.5755485408571377}
+{'epoch': 1, 'train_sid': 0.7219460915636133, 'val_sis': 0.6024814489798624}
+{'epoch': 2, 'train_sid': 0.6460981985669078, 'val_sis': 0.614367761450103}
+{'epoch': 3, 'train_sid': 0.5991971572976054, 'val_sis': 0.6245105822897847}
+{'epoch': 4, 'train_sid': 0.5665434551827702, 'val_sis': 0.6289195126981486}
+{'epoch': 5, 'train_sid': 0.5410623820107661, 'val_sis': 0.6328970870525896}
+{'epoch': 6, 'train_sid': 0.5206711641064397, 'val_sis': 0.6379300387272377}
+{'epoch': 7, 'train_sid': 0.5048293152341137, 'val_sis': 0.6398822520748146}
+{'epoch': 8, 'train_sid': 0.49175382013674135, 'val_sis': 0.6404152812942084}
+{'epoch': 9, 'train_sid': 0.4798394283762685, 'val_sis': 0.6410711179203415}
+{'epoch': 10, 'train_sid': 0.4701911116087878, 'val_sis': 0.6422116162565688}
+{'epoch': 11, 'train_sid': 0.46167117614804964, 'val_sis': 0.6446227606526882}
+{'epoch': 12, 'train_sid': 0.4536901358469033, 'val_sis': 0.6443555181604229}
+{'epoch': 13, 'train_sid': 0.4468038041282583, 'val_sis': 0.6442618772935989}
+{'epoch': 14, 'train_sid': 0.4397467564653467, 'val_sis': 0.6461686256508666}
+{'epoch': 15, 'train_sid': 0.43440449624149885, 'val_sis': 0.6456183020096727}
+{'epoch': 16, 'train_sid': 0.42971270680427553, 'val_sis': 0.6473063800887726}
+{'epoch': 17, 'train_sid': 0.4235920629751535, 'val_sis': 0.6465570064382204}
+{'epoch': 18, 'train_sid': 0.41895387371381126, 'val_sis': 0.6475387850829636}
+{'epoch': 19, 'train_sid': 0.4138242990882308, 'val_sis': 0.6480387245958762}
+{'epoch': 20, 'train_sid': 0.4102419753133515, 'val_sis': 0.6476836079166268}
+{'epoch': 21, 'train_sid': 0.40600290294782615, 'val_sis': 0.6480566368772498}
+{'epoch': 22, 'train_sid': 0.40187867762129986, 'val_sis': 0.6471566676201332}
+{'epoch': 23, 'train_sid': 0.3981981739953712, 'val_sis': 0.6473149908182783}
+{'epoch': 24, 'train_sid': 0.3949542255313308, 'val_sis': 0.6482629096645863}
+{'epoch': 25, 'train_sid': 0.39154006136052405, 'val_sis': 0.6479587450971263}
+{'epoch': 26, 'train_sid': 0.38771110938655007, 'val_sis': 0.6486172539170181}
+{'epoch': 27, 'train_sid': 0.3849175290193087, 'val_sis': 0.6481692985104953}
+{'epoch': 28, 'train_sid': 0.3812437352942832, 'val_sis': 0.648245112827288}
+{'epoch': 29, 'train_sid': 0.3789719473432612, 'val_sis': 0.6491995720951672}
+{'epoch': 30, 'train_sid': 0.3762256413698196, 'val_sis': 0.6495734028115964}
+{'epoch': 31, 'train_sid': 0.37329840733681197, 'val_sis': 0.6503181790981521}
+{'epoch': 32, 'train_sid': 0.37094415569746936, 'val_sis': 0.6489730020851008}
+{'epoch': 33, 'train_sid': 0.3679178730573183, 'val_sis': 0.6500716411414751}
+{'epoch': 34, 'train_sid': 0.36566213292104227, 'val_sis': 0.6502356415560778}
+{'epoch': 35, 'train_sid': 0.36379661401848734, 'val_sis': 0.65053719575074}
+{'epoch': 36, 'train_sid': 0.3612400921774499, 'val_sis': 0.6504841123130991}
+{'epoch': 37, 'train_sid': 0.3589549110259539, 'val_sis': 0.6508921770622327}
+{'epoch': 38, 'train_sid': 0.3567555416513372, 'val_sis': 0.650410884736637}
+{'epoch': 39, 'train_sid': 0.3552389085660746, 'val_sis': 0.6506887710361356}
+{'epoch': 40, 'train_sid': 0.3530368804195781, 'val_sis': 0.6507563819016341}
+{'epoch': 41, 'train_sid': 0.35128190922148433, 'val_sis': 0.6515268442909645}
+{'epoch': 42, 'train_sid': 0.3494969379754714, 'val_sis': 0.6515193782233757}
+{'epoch': 43, 'train_sid': 0.348129106193413, 'val_sis': 0.6513940721351651}
+{'epoch': 44, 'train_sid': 0.34689710765709114, 'val_sis': 0.6516645457581849}
+{'epoch': 45, 'train_sid': 0.3453189840287338, 'val_sis': 0.6517162878992263}
+{'epoch': 46, 'train_sid': 0.3444600913627648, 'val_sis': 0.6518050571994195}
+{'epoch': 47, 'train_sid': 0.34293090962333445, 'val_sis': 0.6517099760711634}
+{'epoch': 48, 'train_sid': 0.34188023577501747, 'val_sis': 0.6519314557532486}
+{'epoch': 49, 'train_sid': 0.3412217079489319, 'val_sis': 0.6518096657141594}
+{'epoch': 50, 'train_sid': 0.3404362544969276, 'val_sis': 0.651673139211037}
+{'epoch': 51, 'train_sid': 0.33987805214193134, 'val_sis': 0.6520533802371337}
+{'epoch': 52, 'train_sid': 0.33887450595696766, 'val_sis': 0.6519038153820865}
+{'epoch': 53, 'train_sid': 0.33857748449584585, 'val_sis': 0.6520184056034735}
+{'epoch': 54, 'train_sid': 0.3382944024639365, 'val_sis': 0.6519492842528701}
+{'epoch': 55, 'train_sid': 0.3379178163813956, 'val_sis': 0.652028178452242}
+{'epoch': 56, 'train_sid': 0.3377506771205384, 'val_sis': 0.6520519571766151}
+{'epoch': 57, 'train_sid': 0.3372906832047451, 'val_sis': 0.6520843531347681}
+{'epoch': 58, 'train_sid': 0.3373967924971639, 'val_sis': 0.6520703683870832}
+{'epoch': 59, 'train_sid': 0.3370366265376409, 'val_sis': 0.6520593035370169}
+wrote results/expB/cb_canon_ecfp2_raman_scaffold_s0/results.json {'sis': 0.6572599582905571, 'cosine': 0.8373282824969664, 'sis_R1_fingerprint': 0.5814511067433034, 'sis_R2_multiple_bond': 0.6629113874812542, 'sis_R3_XH_stretch': 0.6796448123088356, 'f1_10': 0.5302656384745602, 'f1_15': 0.5992984577349723, 'f1_20': 0.6555516549736681}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 16544.96it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.0345645243003045, 'val_sis': 0.5737418480250844}
+{'epoch': 1, 'train_sid': 0.7318416005299415, 'val_sis': 0.5993458011037376}
+{'epoch': 2, 'train_sid': 0.655337490785269, 'val_sis': 0.610218125426137}
+{'epoch': 3, 'train_sid': 0.6076920144351912, 'val_sis': 0.6213534455706016}
+{'epoch': 4, 'train_sid': 0.5739806964809512, 'val_sis': 0.6252730365170609}
+{'epoch': 5, 'train_sid': 0.5482575829014366, 'val_sis': 0.6287201679977985}
+{'epoch': 6, 'train_sid': 0.5269389023383458, 'val_sis': 0.6339379748821363}
+{'epoch': 7, 'train_sid': 0.5112952096226775, 'val_sis': 0.6344016737321632}
+{'epoch': 8, 'train_sid': 0.4978382478893539, 'val_sis': 0.6355489802722343}
+{'epoch': 9, 'train_sid': 0.48605710841991284, 'val_sis': 0.6359223326330259}
+{'epoch': 10, 'train_sid': 0.47549382863957207, 'val_sis': 0.6367868068104927}
+{'epoch': 11, 'train_sid': 0.46657493195416017, 'val_sis': 0.6383632325397409}
+{'epoch': 12, 'train_sid': 0.45884776380327014, 'val_sis': 0.6391226478523673}
+{'epoch': 13, 'train_sid': 0.4520216233936357, 'val_sis': 0.6393549730350886}
+{'epoch': 14, 'train_sid': 0.44507590223241733, 'val_sis': 0.6400646153768788}
+{'epoch': 15, 'train_sid': 0.43965246438244243, 'val_sis': 0.6390846264888528}
+{'epoch': 16, 'train_sid': 0.43384916867003026, 'val_sis': 0.6404554232632347}
+{'epoch': 17, 'train_sid': 0.42801602287792867, 'val_sis': 0.6409556749988629}
+{'epoch': 18, 'train_sid': 0.42406943837801614, 'val_sis': 0.6407088144090399}
+{'epoch': 19, 'train_sid': 0.4194845234906232, 'val_sis': 0.6412943108541197}
+{'epoch': 20, 'train_sid': 0.4150849234174799, 'val_sis': 0.6406469366512825}
+{'epoch': 21, 'train_sid': 0.41037108519195037, 'val_sis': 0.6399843768659311}
+{'epoch': 22, 'train_sid': 0.40679685867127074, 'val_sis': 0.6410925443355144}
+{'epoch': 23, 'train_sid': 0.40259259298995687, 'val_sis': 0.640862592324041}
+{'epoch': 24, 'train_sid': 0.3996323349667184, 'val_sis': 0.6420585772624148}
+{'epoch': 25, 'train_sid': 0.39605826058505494, 'val_sis': 0.6413944680792512}
+{'epoch': 26, 'train_sid': 0.3920683508669889, 'val_sis': 0.6426883238609297}
+{'epoch': 27, 'train_sid': 0.38928985084280554, 'val_sis': 0.6423496419642186}
+{'epoch': 28, 'train_sid': 0.38595657981472253, 'val_sis': 0.642054807227225}
+{'epoch': 29, 'train_sid': 0.38279909443708116, 'val_sis': 0.6420229313143815}
+{'epoch': 30, 'train_sid': 0.38017463996822454, 'val_sis': 0.6426197202414715}
+{'epoch': 31, 'train_sid': 0.3776468111777011, 'val_sis': 0.6427043749129632}
+{'epoch': 32, 'train_sid': 0.3748923894431856, 'val_sis': 0.6424720361833042}
+{'epoch': 33, 'train_sid': 0.3721019600276594, 'val_sis': 0.6429797926955791}
+{'epoch': 34, 'train_sid': 0.36975122156702445, 'val_sis': 0.6427292574195003}
+{'epoch': 35, 'train_sid': 0.3671811748801926, 'val_sis': 0.6431421081509533}
+{'epoch': 36, 'train_sid': 0.36486754516760506, 'val_sis': 0.6429522398335497}
+{'epoch': 37, 'train_sid': 0.3628584790376969, 'val_sis': 0.6433074549187543}
+{'epoch': 38, 'train_sid': 0.3609884477691886, 'val_sis': 0.6431762799349714}
+{'epoch': 39, 'train_sid': 0.3588499250603311, 'val_sis': 0.643356600955283}
+{'epoch': 40, 'train_sid': 0.3567097997223889, 'val_sis': 0.6430830264870616}
+{'epoch': 41, 'train_sid': 0.35483360871856595, 'val_sis': 0.6437085847529745}
+{'epoch': 42, 'train_sid': 0.3533782985843258, 'val_sis': 0.6433371341749816}
+{'epoch': 43, 'train_sid': 0.3516067511137621, 'val_sis': 0.6433874330559414}
+{'epoch': 44, 'train_sid': 0.3502822165871844, 'val_sis': 0.643890452465634}
+{'epoch': 45, 'train_sid': 0.34883665953889303, 'val_sis': 0.6438847104192916}
+{'epoch': 46, 'train_sid': 0.3476142885140431, 'val_sis': 0.6439220309609465}
+{'epoch': 47, 'train_sid': 0.34665345247880913, 'val_sis': 0.6440155363556029}
+{'epoch': 48, 'train_sid': 0.34571953213509216, 'val_sis': 0.6441797924405903}
+{'epoch': 49, 'train_sid': 0.3444062691779784, 'val_sis': 0.6440765233545912}
+{'epoch': 50, 'train_sid': 0.3436083097148825, 'val_sis': 0.6438641254582146}
+{'epoch': 51, 'train_sid': 0.3431856652468811, 'val_sis': 0.6441928672522781}
+{'epoch': 52, 'train_sid': 0.3423202533412863, 'val_sis': 0.6442483902305848}
+{'epoch': 53, 'train_sid': 0.34173977702488134, 'val_sis': 0.6441788860840122}
+{'epoch': 54, 'train_sid': 0.34156740977440353, 'val_sis': 0.6441370571528315}
+{'epoch': 55, 'train_sid': 0.3412331470736751, 'val_sis': 0.6441606767330028}
+{'epoch': 56, 'train_sid': 0.3410142158284599, 'val_sis': 0.6441823421945341}
+{'epoch': 57, 'train_sid': 0.3406713319781386, 'val_sis': 0.6441958065619303}
+{'epoch': 58, 'train_sid': 0.3408227021311536, 'val_sis': 0.6441903910879272}
+{'epoch': 59, 'train_sid': 0.34052685845045394, 'val_sis': 0.6441862832000579}
+wrote results/expB/cb_canon_ecfp3_raman_scaffold_s0/results.json {'sis': 0.6520915068906469, 'cosine': 0.8328744201380702, 'sis_R1_fingerprint': 0.5805790116935763, 'sis_R2_multiple_bond': 0.660794306465449, 'sis_R3_XH_stretch': 0.6734622602810243, 'f1_10': 0.5263903650224943, 'f1_15': 0.5941674310394742, 'f1_20': 0.6528907290431774}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 12875.65it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 0.9643151528305478, 'val_sis': 0.5864288383019238}
+{'epoch': 1, 'train_sid': 0.7227726251990707, 'val_sis': 0.6117617175246872}
+{'epoch': 2, 'train_sid': 0.6679481988335834, 'val_sis': 0.6221306380991566}
+{'epoch': 3, 'train_sid': 0.635216118303346, 'val_sis': 0.6299908971066289}
+{'epoch': 4, 'train_sid': 0.6118248613528263, 'val_sis': 0.6341714671018955}
+{'epoch': 5, 'train_sid': 0.5938804138589788, 'val_sis': 0.6384752581686716}
+{'epoch': 6, 'train_sid': 0.5800326303567416, 'val_sis': 0.64208373945933}
+{'epoch': 7, 'train_sid': 0.567840889684948, 'val_sis': 0.6450060145501169}
+{'epoch': 8, 'train_sid': 0.5578339060515534, 'val_sis': 0.6472886884222006}
+{'epoch': 9, 'train_sid': 0.5493437589686594, 'val_sis': 0.6495592903346211}
+{'epoch': 10, 'train_sid': 0.5408179912670159, 'val_sis': 0.6499808186984778}
+{'epoch': 11, 'train_sid': 0.5343233056642391, 'val_sis': 0.6525457280934037}
+{'epoch': 12, 'train_sid': 0.5278661261370152, 'val_sis': 0.6539725543968629}
+{'epoch': 13, 'train_sid': 0.5215203166007996, 'val_sis': 0.6553106156552094}
+{'epoch': 14, 'train_sid': 0.5158092169114101, 'val_sis': 0.6556309101291803}
+{'epoch': 15, 'train_sid': 0.5106639832626154, 'val_sis': 0.6580650972030773}
+{'epoch': 16, 'train_sid': 0.5061473041404912, 'val_sis': 0.6571003199141522}
+{'epoch': 17, 'train_sid': 0.5014559790676023, 'val_sis': 0.6579185510388811}
+{'epoch': 18, 'train_sid': 0.4967329977839081, 'val_sis': 0.6593181366897884}
+{'epoch': 19, 'train_sid': 0.492332766821355, 'val_sis': 0.6605574363394965}
+{'epoch': 20, 'train_sid': 0.4886051605880996, 'val_sis': 0.659948805058358}
+{'epoch': 21, 'train_sid': 0.48431756525863834, 'val_sis': 0.6608730104979004}
+{'epoch': 22, 'train_sid': 0.48092964269496774, 'val_sis': 0.6615073378422299}
+{'epoch': 23, 'train_sid': 0.47684521877471314, 'val_sis': 0.6622484557194918}
+{'epoch': 24, 'train_sid': 0.47373218749776297, 'val_sis': 0.6620773759286006}
+{'epoch': 25, 'train_sid': 0.47004122211609356, 'val_sis': 0.662847358182921}
+{'epoch': 26, 'train_sid': 0.46715654734476114, 'val_sis': 0.6634618403815657}
+{'epoch': 27, 'train_sid': 0.46338434752858715, 'val_sis': 0.6643967555318482}
+{'epoch': 28, 'train_sid': 0.4602099375592338, 'val_sis': 0.6642867378698969}
+{'epoch': 29, 'train_sid': 0.4578852270488386, 'val_sis': 0.6649425872754766}
+{'epoch': 30, 'train_sid': 0.4542769604994927, 'val_sis': 0.6652156726607934}
+{'epoch': 31, 'train_sid': 0.45140194874486805, 'val_sis': 0.6655274118844392}
+{'epoch': 32, 'train_sid': 0.44851782969486564, 'val_sis': 0.666401138418262}
+{'epoch': 33, 'train_sid': 0.4459723124533524, 'val_sis': 0.666970722004804}
+{'epoch': 34, 'train_sid': 0.44347129975572047, 'val_sis': 0.6675096703407774}
+{'epoch': 35, 'train_sid': 0.44120705506683866, 'val_sis': 0.6677849523171107}
+{'epoch': 36, 'train_sid': 0.4387757142384847, 'val_sis': 0.6677465269659194}
+{'epoch': 37, 'train_sid': 0.4358879034165983, 'val_sis': 0.6686909259065457}
+{'epoch': 38, 'train_sid': 0.4335812660647027, 'val_sis': 0.6689280182004369}
+{'epoch': 39, 'train_sid': 0.43149015594411777, 'val_sis': 0.6689349194313159}
+{'epoch': 40, 'train_sid': 0.42958584567646924, 'val_sis': 0.6695676093191659}
+{'epoch': 41, 'train_sid': 0.42799606989195316, 'val_sis': 0.6697140293176391}
+{'epoch': 42, 'train_sid': 0.42569897561161607, 'val_sis': 0.6700507063795922}
+{'epoch': 43, 'train_sid': 0.4237677971522013, 'val_sis': 0.6702667185934833}
+{'epoch': 44, 'train_sid': 0.42266287167131167, 'val_sis': 0.6705535997597267}
+{'epoch': 45, 'train_sid': 0.4208560895772628, 'val_sis': 0.670171784630386}
+{'epoch': 46, 'train_sid': 0.4197785855811319, 'val_sis': 0.6707438555645999}
+{'epoch': 47, 'train_sid': 0.4187363448702259, 'val_sis': 0.6710653482203333}
+{'epoch': 48, 'train_sid': 0.41687107067785145, 'val_sis': 0.6709624664604518}
+{'epoch': 49, 'train_sid': 0.4156728037345557, 'val_sis': 0.6709905078052669}
+{'epoch': 50, 'train_sid': 0.4150854977928562, 'val_sis': 0.6713356229179581}
+{'epoch': 51, 'train_sid': 0.41421746692539735, 'val_sis': 0.6713171693441943}
+{'epoch': 52, 'train_sid': 0.41349859112574733, 'val_sis': 0.671255841142882}
+{'epoch': 53, 'train_sid': 0.4127420841175833, 'val_sis': 0.6713405721907948}
+{'epoch': 54, 'train_sid': 0.4125406041189476, 'val_sis': 0.6714130740184462}
+{'epoch': 55, 'train_sid': 0.4122350555143239, 'val_sis': 0.6715229677178898}
+{'epoch': 56, 'train_sid': 0.4112853942094026, 'val_sis': 0.6715197280319367}
+{'epoch': 57, 'train_sid': 0.41126314688611915, 'val_sis': 0.671535665213046}
+{'epoch': 58, 'train_sid': 0.4118022401391724, 'val_sis': 0.6715557319036106}
+{'epoch': 59, 'train_sid': 0.4113189454063957, 'val_sis': 0.6715574089959238}
+wrote results/expB/cb_canon_rdkit_raman_scaffold_s0/results.json {'sis': 0.6769058571376028, 'cosine': 0.8515977170942853, 'sis_R1_fingerprint': 0.5852388292889152, 'sis_R2_multiple_bond': 0.6728835195859215, 'sis_R3_XH_stretch': 0.7012142417767898, 'f1_10': 0.543020567333053, 'f1_15': 0.6074905983256288, 'f1_20': 0.6602572730877364}
+wrote results/expB/knn_ir_scaffold_s0/results.json {'sis': 0.5559791259920316, 'cosine': 0.7278013702139825, 'sis_R1_fingerprint': 0.5685573480679809, 'sis_R2_multiple_bond': 0.6487493065585805, 'sis_R3_XH_stretch': 0.5900383814132371, 'f1_10': 0.35805982705228306, 'f1_15': 0.4422096444887637, 'f1_20': 0.5543644303210288}
+{'epoch': 0, 'train_sid': 0.9051090251516413, 'val_sis': 0.5811793489773476}
+{'epoch': 1, 'train_sid': 0.7229244114440164, 'val_sis': 0.5964933811481357}
+{'epoch': 2, 'train_sid': 0.6735372922302764, 'val_sis': 0.6023621074062385}
+{'epoch': 3, 'train_sid': 0.6420297072257525, 'val_sis': 0.607427949228464}
+{'epoch': 4, 'train_sid': 0.6199243318887404, 'val_sis': 0.6153747002055497}
+{'epoch': 5, 'train_sid': 0.6020321503097629, 'val_sis': 0.6177508742128957}
+{'epoch': 6, 'train_sid': 0.5884381957996039, 'val_sis': 0.6194861798946321}
+{'epoch': 7, 'train_sid': 0.5766647118109244, 'val_sis': 0.6235380706505156}
+{'epoch': 8, 'train_sid': 0.5664718645590323, 'val_sis': 0.62561556823582}
+{'epoch': 9, 'train_sid': 0.5574111337647026, 'val_sis': 0.6258690951860634}
+{'epoch': 10, 'train_sid': 0.5501681873827805, 'val_sis': 0.6286740160975621}
+{'epoch': 11, 'train_sid': 0.5421069646691099, 'val_sis': 0.6310922695292597}
+{'epoch': 12, 'train_sid': 0.5358234174825527, 'val_sis': 0.6334189144696846}
+{'epoch': 13, 'train_sid': 0.5298183687675146, 'val_sis': 0.6356716590183324}
+{'epoch': 14, 'train_sid': 0.5243639469882588, 'val_sis': 0.6350013512859364}
+{'epoch': 15, 'train_sid': 0.5185269121402576, 'val_sis': 0.63696374140444}
+{'epoch': 16, 'train_sid': 0.5139441582891676, 'val_sis': 0.6392337103517873}
+{'epoch': 17, 'train_sid': 0.5092589606841406, 'val_sis': 0.6383608941154935}
+{'epoch': 18, 'train_sid': 0.5049093617701236, 'val_sis': 0.6404430320069141}
+{'epoch': 19, 'train_sid': 0.4995039297842685, 'val_sis': 0.6411482733941464}
+{'epoch': 20, 'train_sid': 0.49630677924479966, 'val_sis': 0.6411180002539457}
+{'epoch': 21, 'train_sid': 0.4922721849179562, 'val_sis': 0.6401061069156501}
+{'epoch': 22, 'train_sid': 0.48874027684882837, 'val_sis': 0.6427712635442601}
+{'epoch': 23, 'train_sid': 0.4849430495574151, 'val_sis': 0.6438206815487272}
+{'epoch': 24, 'train_sid': 0.4815236163360101, 'val_sis': 0.6442989576354071}
+{'epoch': 25, 'train_sid': 0.47839754933928264, 'val_sis': 0.6425910561516814}
+{'epoch': 26, 'train_sid': 0.47499216618361295, 'val_sis': 0.6452096899138643}
+{'epoch': 27, 'train_sid': 0.47131954898804795, 'val_sis': 0.6458883361253087}
+{'epoch': 28, 'train_sid': 0.46891128339885196, 'val_sis': 0.6458833317842702}
+{'epoch': 29, 'train_sid': 0.4656722989715176, 'val_sis': 0.6457236951908547}
+{'epoch': 30, 'train_sid': 0.4622446470054579, 'val_sis': 0.6449083741257651}
+{'epoch': 31, 'train_sid': 0.45960782085671836, 'val_sis': 0.64717983477507}
+{'epoch': 32, 'train_sid': 0.4567290361648724, 'val_sis': 0.6478332643713772}
+{'epoch': 33, 'train_sid': 0.4540392927917433, 'val_sis': 0.6477976610594245}
+{'epoch': 34, 'train_sid': 0.4513215333591273, 'val_sis': 0.6477102541773874}
+{'epoch': 35, 'train_sid': 0.44892801686569495, 'val_sis': 0.6487007433049333}
+{'epoch': 36, 'train_sid': 0.44641523092617225, 'val_sis': 0.6483800947500584}
+{'epoch': 37, 'train_sid': 0.4440692201440717, 'val_sis': 0.6491374124497427}
+{'epoch': 38, 'train_sid': 0.44207821311774076, 'val_sis': 0.6494940092930135}
+{'epoch': 39, 'train_sid': 0.4395193392847791, 'val_sis': 0.6499292012256829}
+{'epoch': 40, 'train_sid': 0.4372304083020599, 'val_sis': 0.6488444189599415}
+{'epoch': 41, 'train_sid': 0.4353916417669367, 'val_sis': 0.6503928401084039}
+{'epoch': 42, 'train_sid': 0.4337197056155146, 'val_sis': 0.6499941289981885}
+{'epoch': 43, 'train_sid': 0.4319499417955493, 'val_sis': 0.6506204265801341}
+{'epoch': 44, 'train_sid': 0.43027672160554814, 'val_sis': 0.6510971527050795}
+{'epoch': 45, 'train_sid': 0.4284492924625491, 'val_sis': 0.6507557582401767}
+{'epoch': 46, 'train_sid': 0.42656031725583254, 'val_sis': 0.6507468816508638}
+{'epoch': 47, 'train_sid': 0.4254407397022954, 'val_sis': 0.6507701478738798}
+{'epoch': 48, 'train_sid': 0.4244099938943062, 'val_sis': 0.651341617058896}
+{'epoch': 49, 'train_sid': 0.42326615897961606, 'val_sis': 0.6519174540398287}
+{'epoch': 50, 'train_sid': 0.42242465607913926, 'val_sis': 0.6511486661466862}
+{'epoch': 51, 'train_sid': 0.42160875881895604, 'val_sis': 0.6517834121118633}
+{'epoch': 52, 'train_sid': 0.4209889148488457, 'val_sis': 0.6521741129678938}
+{'epoch': 53, 'train_sid': 0.4199898389386542, 'val_sis': 0.6519670640016924}
+{'epoch': 54, 'train_sid': 0.41947322366414247, 'val_sis': 0.651880149521176}
+{'epoch': 55, 'train_sid': 0.41929834569677893, 'val_sis': 0.6518120890063007}
+{'epoch': 56, 'train_sid': 0.4186404162718926, 'val_sis': 0.65215627516448}
+{'epoch': 57, 'train_sid': 0.417972406597785, 'val_sis': 0.6518079852435118}
+{'epoch': 58, 'train_sid': 0.4181865040902738, 'val_sis': 0.6520887092719793}
+{'epoch': 59, 'train_sid': 0.4179463241571262, 'val_sis': 0.6520379786476574}
+wrote results/expB/gine_L1_ir_scaffold_s0/results.json {'sis': 0.6605616724774248, 'cosine': 0.8178211065527051, 'sis_R1_fingerprint': 0.6234225649324395, 'sis_R2_multiple_bond': 0.7639011823827638, 'sis_R3_XH_stretch': 0.7191163669668359, 'f1_10': 0.39236586840585236, 'f1_15': 0.46259278900896905, 'f1_20': 0.5438973113844413}
+{'epoch': 0, 'train_sid': 0.9010100987222459, 'val_sis': 0.5814253816863104}
+{'epoch': 1, 'train_sid': 0.712611456785673, 'val_sis': 0.6038719439910485}
+{'epoch': 2, 'train_sid': 0.6570470086586329, 'val_sis': 0.6154887012751247}
+{'epoch': 3, 'train_sid': 0.6229147357705199, 'val_sis': 0.6234043139191606}
+{'epoch': 4, 'train_sid': 0.5985241723649296, 'val_sis': 0.6300876572378737}
+{'epoch': 5, 'train_sid': 0.5815573350882824, 'val_sis': 0.6343895273184869}
+{'epoch': 6, 'train_sid': 0.5656755806855214, 'val_sis': 0.6386845588153373}
+{'epoch': 7, 'train_sid': 0.5526352516294998, 'val_sis': 0.6417734207492245}
+{'epoch': 8, 'train_sid': 0.541522103364085, 'val_sis': 0.6432971796574891}
+{'epoch': 9, 'train_sid': 0.5324508276250627, 'val_sis': 0.6476530743775121}
+{'epoch': 10, 'train_sid': 0.5222925945932483, 'val_sis': 0.6480479538440673}
+{'epoch': 11, 'train_sid': 0.5148898068033618, 'val_sis': 0.6514630149485044}
+{'epoch': 12, 'train_sid': 0.5071188509464264, 'val_sis': 0.6533815220631654}
+{'epoch': 13, 'train_sid': 0.4999618061162807, 'val_sis': 0.6566466815769}
+{'epoch': 14, 'train_sid': 0.4937866343760196, 'val_sis': 0.6553689791041188}
+{'epoch': 15, 'train_sid': 0.48781997506265284, 'val_sis': 0.6588275781912358}
+{'epoch': 16, 'train_sid': 0.48225980430473514, 'val_sis': 0.6572775306106954}
+{'epoch': 17, 'train_sid': 0.4771584694032316, 'val_sis': 0.659647882921566}
+{'epoch': 18, 'train_sid': 0.471319251185582, 'val_sis': 0.6606622785327786}
+{'epoch': 19, 'train_sid': 0.4669559633290326, 'val_sis': 0.6618190663469923}
+{'epoch': 20, 'train_sid': 0.46211419204870857, 'val_sis': 0.6617121037203489}
+{'epoch': 21, 'train_sid': 0.4579605496224062, 'val_sis': 0.6648323554365817}
+{'epoch': 22, 'train_sid': 0.45371260746025743, 'val_sis': 0.66367822425016}
+{'epoch': 23, 'train_sid': 0.4495586266120275, 'val_sis': 0.6644894497669412}
+{'epoch': 24, 'train_sid': 0.4453688772004328, 'val_sis': 0.6667312462841386}
+{'epoch': 25, 'train_sid': 0.4412788466538912, 'val_sis': 0.6668136924908021}
+{'epoch': 26, 'train_sid': 0.4375397050822223, 'val_sis': 0.6654644049635443}
+{'epoch': 27, 'train_sid': 0.4336712814775514, 'val_sis': 0.6675078397617983}
+{'epoch': 28, 'train_sid': 0.42994630410347456, 'val_sis': 0.6687554738613072}
+{'epoch': 29, 'train_sid': 0.4271109877913086, 'val_sis': 0.6702181054259599}
+{'epoch': 30, 'train_sid': 0.4232039797085303, 'val_sis': 0.670314194880562}
+{'epoch': 31, 'train_sid': 0.4200571167984127, 'val_sis': 0.6703412637678818}
+{'epoch': 32, 'train_sid': 0.4163236817827931, 'val_sis': 0.6717389957372853}
+{'epoch': 33, 'train_sid': 0.41369905192175027, 'val_sis': 0.6717223105074736}
+{'epoch': 34, 'train_sid': 0.4109204549112438, 'val_sis': 0.6717014860216265}
+{'epoch': 35, 'train_sid': 0.40819382656503606, 'val_sis': 0.6723916232838092}
+{'epoch': 36, 'train_sid': 0.40545648921419075, 'val_sis': 0.6728055546361642}
+{'epoch': 37, 'train_sid': 0.4024539673769916, 'val_sis': 0.6726929001668667}
+{'epoch': 38, 'train_sid': 0.4001426802005297, 'val_sis': 0.6732566864926942}
+{'epoch': 39, 'train_sid': 0.3978287001082927, 'val_sis': 0.6734855071711384}
+{'epoch': 40, 'train_sid': 0.39542628162437016, 'val_sis': 0.6742245869846011}
+{'epoch': 41, 'train_sid': 0.3932111099546338, 'val_sis': 0.673828620317466}
+{'epoch': 42, 'train_sid': 0.39130055072866843, 'val_sis': 0.6751070397420665}
+{'epoch': 43, 'train_sid': 0.3892154844454777, 'val_sis': 0.6749222952748187}
+{'epoch': 44, 'train_sid': 0.3875450203816096, 'val_sis': 0.6753995515213144}
+{'epoch': 45, 'train_sid': 0.38613482963891677, 'val_sis': 0.6756349270539973}
+{'epoch': 46, 'train_sid': 0.38446204864684447, 'val_sis': 0.6756683967967443}
+{'epoch': 47, 'train_sid': 0.3825015043770825, 'val_sis': 0.6764348615716524}
+{'epoch': 48, 'train_sid': 0.3812934368480871, 'val_sis': 0.6758052389132236}
+{'epoch': 49, 'train_sid': 0.38039904678309405, 'val_sis': 0.6761423392119562}
+{'epoch': 50, 'train_sid': 0.3790135501711457, 'val_sis': 0.6758479127581416}
+{'epoch': 51, 'train_sid': 0.3785533905397227, 'val_sis': 0.6761255513923675}
+{'epoch': 52, 'train_sid': 0.377273608321025, 'val_sis': 0.6761129803575501}
+{'epoch': 53, 'train_sid': 0.37633826831976575, 'val_sis': 0.6761763203478005}
+{'epoch': 54, 'train_sid': 0.37627540013672395, 'val_sis': 0.6765415097225282}
+{'epoch': 55, 'train_sid': 0.37585869961314733, 'val_sis': 0.6768194434037186}
+{'epoch': 56, 'train_sid': 0.3753421456725509, 'val_sis': 0.6764473826565703}
+{'epoch': 57, 'train_sid': 0.3748786623095289, 'val_sis': 0.6763874977685765}
+{'epoch': 58, 'train_sid': 0.37494864618336715, 'val_sis': 0.676373531560916}
+{'epoch': 59, 'train_sid': 0.37454474373364155, 'val_sis': 0.6763670585842485}
+wrote results/expB/gine_L2_ir_scaffold_s0/results.json {'sis': 0.6893902810831698, 'cosine': 0.8385357400366564, 'sis_R1_fingerprint': 0.6427196645136898, 'sis_R2_multiple_bond': 0.7950745937088661, 'sis_R3_XH_stretch': 0.7487565405960486, 'f1_10': 0.41088760236279814, 'f1_15': 0.4819707420696706, 'f1_20': 0.5579213393293891}
+{'epoch': 0, 'train_sid': 0.9067904641598831, 'val_sis': 0.5837553749842315}
+{'epoch': 1, 'train_sid': 0.7164689629902075, 'val_sis': 0.6017782486757058}
+{'epoch': 2, 'train_sid': 0.6602286677301666, 'val_sis': 0.6169569115436403}
+{'epoch': 3, 'train_sid': 0.6251692132449445, 'val_sis': 0.6231905692826777}
+{'epoch': 4, 'train_sid': 0.5996462862432739, 'val_sis': 0.6336538774684946}
+{'epoch': 5, 'train_sid': 0.5803108548676527, 'val_sis': 0.6392889554779961}
+{'epoch': 6, 'train_sid': 0.5633593112230301, 'val_sis': 0.6420245373501077}
+{'epoch': 7, 'train_sid': 0.5493784529191477, 'val_sis': 0.6460567133407473}
+{'epoch': 8, 'train_sid': 0.5369424678293275, 'val_sis': 0.6501637457757952}
+{'epoch': 9, 'train_sid': 0.5256753575286748, 'val_sis': 0.6518601688153627}
+{'epoch': 10, 'train_sid': 0.515657001292264, 'val_sis': 0.6572368093572376}
+{'epoch': 11, 'train_sid': 0.5079103466169334, 'val_sis': 0.654919132947469}
+{'epoch': 12, 'train_sid': 0.4992801685392121, 'val_sis': 0.659538036925989}
+{'epoch': 13, 'train_sid': 0.4913962686503375, 'val_sis': 0.6618406996222752}
+{'epoch': 14, 'train_sid': 0.4843816668898971, 'val_sis': 0.6623154914425946}
+{'epoch': 15, 'train_sid': 0.47754119943689416, 'val_sis': 0.6624465219095543}
+{'epoch': 16, 'train_sid': 0.47150315057348324, 'val_sis': 0.6678301425594618}
+{'epoch': 17, 'train_sid': 0.4653885611045508, 'val_sis': 0.6682594134034884}
+{'epoch': 18, 'train_sid': 0.4597959892249402, 'val_sis': 0.6682880991083971}
+{'epoch': 19, 'train_sid': 0.45388502809736464, 'val_sis': 0.6694864964204785}
+{'epoch': 20, 'train_sid': 0.44915025072333253, 'val_sis': 0.6703160783756469}
+{'epoch': 21, 'train_sid': 0.4444654480542666, 'val_sis': 0.6725328354000765}
+{'epoch': 22, 'train_sid': 0.4387532609112469, 'val_sis': 0.6731248707572508}
+{'epoch': 23, 'train_sid': 0.43446351300787045, 'val_sis': 0.6737154026944556}
+{'epoch': 24, 'train_sid': 0.4305869322500111, 'val_sis': 0.6764074239450609}
+{'epoch': 25, 'train_sid': 0.4258562543877849, 'val_sis': 0.6757714346682256}
+{'epoch': 26, 'train_sid': 0.4215929654277401, 'val_sis': 0.6773516945092306}
+{'epoch': 27, 'train_sid': 0.41736998815595366, 'val_sis': 0.6769153484443048}
+{'epoch': 28, 'train_sid': 0.41354366184016805, 'val_sis': 0.6770514114314}
+{'epoch': 29, 'train_sid': 0.40981713367833034, 'val_sis': 0.6782657823787921}
+{'epoch': 30, 'train_sid': 0.40613352218527854, 'val_sis': 0.6792160764434721}
+{'epoch': 31, 'train_sid': 0.4022474260977757, 'val_sis': 0.6791653621318195}
+{'epoch': 32, 'train_sid': 0.39945692798973603, 'val_sis': 0.6796016661864643}
+{'epoch': 33, 'train_sid': 0.39503485714947734, 'val_sis': 0.6809989345805441}
+{'epoch': 34, 'train_sid': 0.3922858931032228, 'val_sis': 0.6805695148263553}
+{'epoch': 35, 'train_sid': 0.3895546509527866, 'val_sis': 0.681485415817166}
+{'epoch': 36, 'train_sid': 0.38598501222369114, 'val_sis': 0.6815419213047526}
+{'epoch': 37, 'train_sid': 0.38311010742629015, 'val_sis': 0.6825857121389032}
+{'epoch': 38, 'train_sid': 0.3805591568902687, 'val_sis': 0.6828938685176607}
+{'epoch': 39, 'train_sid': 0.3779287354077822, 'val_sis': 0.682298719948542}
+{'epoch': 40, 'train_sid': 0.37544807894730275, 'val_sis': 0.6825226322340481}
+{'epoch': 41, 'train_sid': 0.3732346968886293, 'val_sis': 0.6823875110718711}
+{'epoch': 42, 'train_sid': 0.3708404802245858, 'val_sis': 0.6826331562519266}
+{'epoch': 43, 'train_sid': 0.36872294935179345, 'val_sis': 0.6834238647417127}
+{'epoch': 44, 'train_sid': 0.3665000484681424, 'val_sis': 0.6833194970778302}
+{'epoch': 45, 'train_sid': 0.3650622789138629, 'val_sis': 0.6839319511360763}
+{'epoch': 46, 'train_sid': 0.3632235440575046, 'val_sis': 0.6836595628057057}
+{'epoch': 47, 'train_sid': 0.361843619560018, 'val_sis': 0.6839469449674627}
+{'epoch': 48, 'train_sid': 0.3600275107371954, 'val_sis': 0.6843494887816531}
+{'epoch': 49, 'train_sid': 0.35886174433025314, 'val_sis': 0.6843506232094554}
+{'epoch': 50, 'train_sid': 0.35767220188806087, 'val_sis': 0.6847140518347659}
+{'epoch': 51, 'train_sid': 0.3571939117010729, 'val_sis': 0.6843273422948208}
+{'epoch': 52, 'train_sid': 0.35594002810525305, 'val_sis': 0.6847050711967283}
+{'epoch': 53, 'train_sid': 0.35537532229482394, 'val_sis': 0.6847954444918006}
+{'epoch': 54, 'train_sid': 0.3548216319746441, 'val_sis': 0.6844375412722858}
+{'epoch': 55, 'train_sid': 0.3537979521869141, 'val_sis': 0.6848707979859965}
+{'epoch': 56, 'train_sid': 0.354018039431101, 'val_sis': 0.6846521059093674}
+{'epoch': 57, 'train_sid': 0.3533641782071855, 'val_sis': 0.6844800011611021}
+{'epoch': 58, 'train_sid': 0.3535469239508664, 'val_sis': 0.6847636346542892}
+{'epoch': 59, 'train_sid': 0.35376882291870354, 'val_sis': 0.6846328884534248}
+wrote results/expB/gine_L3_ir_scaffold_s0/results.json {'sis': 0.6953071281723302, 'cosine': 0.8435930932682177, 'sis_R1_fingerprint': 0.6467793747184845, 'sis_R2_multiple_bond': 0.8041151912994207, 'sis_R3_XH_stretch': 0.7550961242659041, 'f1_10': 0.41572055940762725, 'f1_15': 0.48525604758321284, 'f1_20': 0.5607877356853758}
+{'epoch': 0, 'train_sid': 0.9030571093529831, 'val_sis': 0.585734164286198}
+{'epoch': 1, 'train_sid': 0.7186795467947736, 'val_sis': 0.6011832946550668}
+{'epoch': 2, 'train_sid': 0.6628886337633486, 'val_sis': 0.6129673703116912}
+{'epoch': 3, 'train_sid': 0.6286450884224456, 'val_sis': 0.618797008766067}
+{'epoch': 4, 'train_sid': 0.6029077878704777, 'val_sis': 0.6345539790082588}
+{'epoch': 5, 'train_sid': 0.5821345879707808, 'val_sis': 0.6378167955612067}
+{'epoch': 6, 'train_sid': 0.5663447553728833, 'val_sis': 0.6450890623336064}
+{'epoch': 7, 'train_sid': 0.5525740994347467, 'val_sis': 0.6506790281458266}
+{'epoch': 8, 'train_sid': 0.539131987609981, 'val_sis': 0.6533779764211901}
+{'epoch': 9, 'train_sid': 0.5282895001364343, 'val_sis': 0.6562964747351313}
+{'epoch': 10, 'train_sid': 0.517843144285826, 'val_sis': 0.6574654953407899}
+{'epoch': 11, 'train_sid': 0.5089096783119955, 'val_sis': 0.6575349269370716}
+{'epoch': 12, 'train_sid': 0.4996024121104935, 'val_sis': 0.6640428264482158}
+{'epoch': 13, 'train_sid': 0.4912764875609198, 'val_sis': 0.6660447923620512}
+{'epoch': 14, 'train_sid': 0.4831300483073717, 'val_sis': 0.6656281581362083}
+{'epoch': 15, 'train_sid': 0.47656001062304887, 'val_sis': 0.6693921412661944}
+{'epoch': 16, 'train_sid': 0.4692467838157842, 'val_sis': 0.6709549729466048}
+{'epoch': 17, 'train_sid': 0.46226881790308305, 'val_sis': 0.6724297936558254}
+{'epoch': 18, 'train_sid': 0.4563989128963447, 'val_sis': 0.6748733722949924}
+{'epoch': 19, 'train_sid': 0.45052354081913276, 'val_sis': 0.6745369983362396}
+{'epoch': 20, 'train_sid': 0.4440522344392023, 'val_sis': 0.677104040002951}
+{'epoch': 21, 'train_sid': 0.4386065654180668, 'val_sis': 0.6781237820990617}
+{'epoch': 22, 'train_sid': 0.43408162225911645, 'val_sis': 0.6783386889535497}
+{'epoch': 23, 'train_sid': 0.4281095962833475, 'val_sis': 0.6789986587880527}
+{'epoch': 24, 'train_sid': 0.4240076567287798, 'val_sis': 0.682018651671799}
+{'epoch': 25, 'train_sid': 0.41854478841946446, 'val_sis': 0.6802426959948664}
+{'epoch': 26, 'train_sid': 0.41369147370626896, 'val_sis': 0.6836652146565885}
+{'epoch': 27, 'train_sid': 0.40942703316241136, 'val_sis': 0.6836878859532263}
+{'epoch': 28, 'train_sid': 0.404765988316065, 'val_sis': 0.6834824366511826}
+{'epoch': 29, 'train_sid': 0.4007224288251665, 'val_sis': 0.6850437568546163}
+{'epoch': 30, 'train_sid': 0.39667461256922026, 'val_sis': 0.6853418945455202}
+{'epoch': 31, 'train_sid': 0.3926854607131746, 'val_sis': 0.684437094229432}
+{'epoch': 32, 'train_sid': 0.3886288711686193, 'val_sis': 0.686019141980771}
+{'epoch': 33, 'train_sid': 0.3853081026195008, 'val_sis': 0.6869111953152964}
+{'epoch': 34, 'train_sid': 0.3813837101797999, 'val_sis': 0.6876873677864381}
+{'epoch': 35, 'train_sid': 0.37800627174200835, 'val_sis': 0.6880470587766216}
+{'epoch': 36, 'train_sid': 0.3747878430802145, 'val_sis': 0.6888081227381161}
+{'epoch': 37, 'train_sid': 0.3721056893651868, 'val_sis': 0.6894935478073358}
+{'epoch': 38, 'train_sid': 0.3689853920244876, 'val_sis': 0.6889041769703363}
+{'epoch': 39, 'train_sid': 0.36605287201610615, 'val_sis': 0.6881730810092264}
+{'epoch': 40, 'train_sid': 0.36376551809134305, 'val_sis': 0.6897862685807079}
+{'epoch': 41, 'train_sid': 0.361152269994771, 'val_sis': 0.6899241268082449}
+{'epoch': 42, 'train_sid': 0.35829950795497423, 'val_sis': 0.6894281068810975}
+{'epoch': 43, 'train_sid': 0.3565089168739908, 'val_sis': 0.6905145782311801}
+{'epoch': 44, 'train_sid': 0.35419784361197626, 'val_sis': 0.6904734535785815}
+{'epoch': 45, 'train_sid': 0.35227471696741786, 'val_sis': 0.6906223914295389}
+{'epoch': 46, 'train_sid': 0.3503068071088673, 'val_sis': 0.6903324436324452}
+{'epoch': 47, 'train_sid': 0.3488984321738467, 'val_sis': 0.6908805335886238}
+{'epoch': 48, 'train_sid': 0.3471258401134868, 'val_sis': 0.6908896624956432}
+{'epoch': 49, 'train_sid': 0.34623521996868983, 'val_sis': 0.6912372280895331}
+{'epoch': 50, 'train_sid': 0.34473971599414027, 'val_sis': 0.6909083753464829}
+{'epoch': 51, 'train_sid': 0.3441903524192763, 'val_sis': 0.6910578387423297}
+{'epoch': 52, 'train_sid': 0.3432029065894492, 'val_sis': 0.69135316281185}
+{'epoch': 53, 'train_sid': 0.3421650775052883, 'val_sis': 0.6914956496827823}
+{'epoch': 54, 'train_sid': 0.3417440623044968, 'val_sis': 0.6909551113384141}
+{'epoch': 55, 'train_sid': 0.34130273303131997, 'val_sis': 0.6912019878348227}
+{'epoch': 56, 'train_sid': 0.3406244235274232, 'val_sis': 0.6914168114914896}
+{'epoch': 57, 'train_sid': 0.3406110879815655, 'val_sis': 0.6912757748833467}
+{'epoch': 58, 'train_sid': 0.3401472936809799, 'val_sis': 0.6913351865438214}
+{'epoch': 59, 'train_sid': 0.34061470561557344, 'val_sis': 0.691112966396175}
+wrote results/expB/gine_L4_ir_scaffold_s0/results.json {'sis': 0.700107442324713, 'cosine': 0.8475139473061697, 'sis_R1_fingerprint': 0.6488994301229354, 'sis_R2_multiple_bond': 0.8108898162184137, 'sis_R3_XH_stretch': 0.7610926034763804, 'f1_10': 0.42033343224690073, 'f1_15': 0.4919945999071595, 'f1_20': 0.5672214953601891}
+{'epoch': 0, 'train_sid': 0.9189529815573751, 'val_sis': 0.5718655101905565}
+{'epoch': 1, 'train_sid': 0.7351570237565923, 'val_sis': 0.6020308506444371}
+{'epoch': 2, 'train_sid': 0.6787354514186765, 'val_sis': 0.6127499865452939}
+{'epoch': 3, 'train_sid': 0.6438324291764954, 'val_sis': 0.6205666005988446}
+{'epoch': 4, 'train_sid': 0.6176775408379825, 'val_sis': 0.6300275685633199}
+{'epoch': 5, 'train_sid': 0.597598648439219, 'val_sis': 0.6347880963671569}
+{'epoch': 6, 'train_sid': 0.580444261394901, 'val_sis': 0.642120499620029}
+{'epoch': 7, 'train_sid': 0.56475485191669, 'val_sis': 0.6426581043901283}
+{'epoch': 8, 'train_sid': 0.5515483363910958, 'val_sis': 0.649233092168522}
+{'epoch': 9, 'train_sid': 0.5408330426907834, 'val_sis': 0.6484885600359729}
+{'epoch': 10, 'train_sid': 0.5299528266544695, 'val_sis': 0.6556642643411367}
+{'epoch': 11, 'train_sid': 0.520009591034901, 'val_sis': 0.6593707706600178}
+{'epoch': 12, 'train_sid': 0.5101702046615106, 'val_sis': 0.6610538695413866}
+{'epoch': 13, 'train_sid': 0.502185704237149, 'val_sis': 0.6637076095301141}
+{'epoch': 14, 'train_sid': 0.49242867470523455, 'val_sis': 0.6647726727110175}
+{'epoch': 15, 'train_sid': 0.48419514346269915, 'val_sis': 0.6679236446080483}
+{'epoch': 16, 'train_sid': 0.4769068478066244, 'val_sis': 0.6705242564467346}
+{'epoch': 17, 'train_sid': 0.4686691963746224, 'val_sis': 0.6724573260348456}
+{'epoch': 18, 'train_sid': 0.460857578670537, 'val_sis': 0.6749094058366181}
+{'epoch': 19, 'train_sid': 0.4545241234479127, 'val_sis': 0.676041640272891}
+{'epoch': 20, 'train_sid': 0.44747490172768817, 'val_sis': 0.6781523177479523}
+{'epoch': 21, 'train_sid': 0.44041957042099517, 'val_sis': 0.6803195042950358}
+{'epoch': 22, 'train_sid': 0.4341233984923657, 'val_sis': 0.680976298119385}
+{'epoch': 23, 'train_sid': 0.4273753170613889, 'val_sis': 0.6813027804211018}
+{'epoch': 24, 'train_sid': 0.42200445937521663, 'val_sis': 0.6844068145224206}
+{'epoch': 25, 'train_sid': 0.4162644415725896, 'val_sis': 0.6835954956765303}
+{'epoch': 26, 'train_sid': 0.40989758648254254, 'val_sis': 0.6861483659572793}
+{'epoch': 27, 'train_sid': 0.40559702335316455, 'val_sis': 0.6855918400903228}
+{'epoch': 28, 'train_sid': 0.3997387093158416, 'val_sis': 0.6878789440010178}
+{'epoch': 29, 'train_sid': 0.39414666791756947, 'val_sis': 0.6876949373058322}
+{'epoch': 30, 'train_sid': 0.3899826757333897, 'val_sis': 0.6874510824398966}
+{'epoch': 31, 'train_sid': 0.384909388275794, 'val_sis': 0.6900516239952462}
+{'epoch': 32, 'train_sid': 0.3807339569668711, 'val_sis': 0.6912178585836014}
+{'epoch': 33, 'train_sid': 0.37632586139219776, 'val_sis': 0.6920904714550461}
+{'epoch': 34, 'train_sid': 0.37233899033363954, 'val_sis': 0.6912147252758257}
+{'epoch': 35, 'train_sid': 0.3681179664385172, 'val_sis': 0.6921513628136099}
+{'epoch': 36, 'train_sid': 0.36460340836165867, 'val_sis': 0.6927690448009943}
+{'epoch': 37, 'train_sid': 0.36117313986207233, 'val_sis': 0.6928955463398679}
+{'epoch': 38, 'train_sid': 0.3575102425283856, 'val_sis': 0.693168856855598}
+{'epoch': 39, 'train_sid': 0.35461016838197357, 'val_sis': 0.6938080917797999}
+{'epoch': 40, 'train_sid': 0.3516082046944418, 'val_sis': 0.6940401007636359}
+{'epoch': 41, 'train_sid': 0.3481770646424941, 'val_sis': 0.693693737322538}
+{'epoch': 42, 'train_sid': 0.34559053944216833, 'val_sis': 0.694195358281245}
+{'epoch': 43, 'train_sid': 0.3429817182046396, 'val_sis': 0.6942785987681117}
+{'epoch': 44, 'train_sid': 0.3406280540389779, 'val_sis': 0.6942525033528782}
+{'epoch': 45, 'train_sid': 0.338905754207093, 'val_sis': 0.6949665645029036}
+{'epoch': 46, 'train_sid': 0.33690057625005276, 'val_sis': 0.6949694944777696}
+{'epoch': 47, 'train_sid': 0.33475397670710527, 'val_sis': 0.6952290303039321}
+{'epoch': 48, 'train_sid': 0.33320453899142183, 'val_sis': 0.6949898576563515}
+{'epoch': 49, 'train_sid': 0.33181041847040627, 'val_sis': 0.6950373892505484}
+{'epoch': 50, 'train_sid': 0.33037458959920907, 'val_sis': 0.6952464289343105}
+{'epoch': 51, 'train_sid': 0.32930557602717553, 'val_sis': 0.695535341038513}
+{'epoch': 52, 'train_sid': 0.32838639970178957, 'val_sis': 0.6951426426145072}
+{'epoch': 53, 'train_sid': 0.32735898675006114, 'val_sis': 0.6955267556787819}
+{'epoch': 54, 'train_sid': 0.32706795161888924, 'val_sis': 0.6952982299597482}
+{'epoch': 55, 'train_sid': 0.3264526742108074, 'val_sis': 0.6952461950999232}
+{'epoch': 56, 'train_sid': 0.32589810166829897, 'val_sis': 0.695436184300261}
+{'epoch': 57, 'train_sid': 0.32561767800354663, 'val_sis': 0.6955999659116973}
+{'epoch': 58, 'train_sid': 0.3255393609588529, 'val_sis': 0.6953584956368638}
+{'epoch': 59, 'train_sid': 0.3251877321873182, 'val_sis': 0.6954067825056189}
+wrote results/expB/gine_L6_ir_scaffold_s0/results.json {'sis': 0.7037021836695231, 'cosine': 0.850884802465835, 'sis_R1_fingerprint': 0.6503093859736799, 'sis_R2_multiple_bond': 0.8206625299113683, 'sis_R3_XH_stretch': 0.7648473321921914, 'f1_10': 0.4270001814838642, 'f1_15': 0.49621493069426115, 'f1_20': 0.5706979950722103}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 21546.78it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.0477855992170029, 'val_sis': 0.5615603782112101}
+{'epoch': 1, 'train_sid': 0.7942849331431918, 'val_sis': 0.5818328597777892}
+{'epoch': 2, 'train_sid': 0.732216669085585, 'val_sis': 0.5983409560307826}
+{'epoch': 3, 'train_sid': 0.695016363962197, 'val_sis': 0.6043309307244225}
+{'epoch': 4, 'train_sid': 0.6681017503326322, 'val_sis': 0.6121262198998604}
+{'epoch': 5, 'train_sid': 0.6484068065513799, 'val_sis': 0.6171351215422564}
+{'epoch': 6, 'train_sid': 0.6329678121908211, 'val_sis': 0.6215202698711466}
+{'epoch': 7, 'train_sid': 0.6196849561767813, 'val_sis': 0.6241794232088776}
+{'epoch': 8, 'train_sid': 0.608880670055931, 'val_sis': 0.6249711839171724}
+{'epoch': 9, 'train_sid': 0.60010293405733, 'val_sis': 0.6306252803507042}
+{'epoch': 10, 'train_sid': 0.5909480364970219, 'val_sis': 0.6304414132089468}
+{'epoch': 11, 'train_sid': 0.5838560879966359, 'val_sis': 0.634076442404476}
+{'epoch': 12, 'train_sid': 0.5782110157572193, 'val_sis': 0.6342637408373653}
+{'epoch': 13, 'train_sid': 0.5715204258023957, 'val_sis': 0.6356619509474046}
+{'epoch': 14, 'train_sid': 0.5666819254925222, 'val_sis': 0.6382180800523849}
+{'epoch': 15, 'train_sid': 0.5613979473526095, 'val_sis': 0.6377619066217097}
+{'epoch': 16, 'train_sid': 0.5566438152098362, 'val_sis': 0.6398194211836821}
+{'epoch': 17, 'train_sid': 0.5525563407827306, 'val_sis': 0.6401067559279665}
+{'epoch': 18, 'train_sid': 0.5487020951730234, 'val_sis': 0.6404584963375964}
+{'epoch': 19, 'train_sid': 0.5448005077279644, 'val_sis': 0.6408100479901314}
+{'epoch': 20, 'train_sid': 0.5409943792555068, 'val_sis': 0.6419970776424916}
+{'epoch': 21, 'train_sid': 0.5376858643911503, 'val_sis': 0.6425715480172421}
+{'epoch': 22, 'train_sid': 0.5338937411705653, 'val_sis': 0.6442786336306463}
+{'epoch': 23, 'train_sid': 0.5305333868588931, 'val_sis': 0.6453443160323253}
+{'epoch': 24, 'train_sid': 0.5277225120200051, 'val_sis': 0.644782398569557}
+{'epoch': 25, 'train_sid': 0.5249283335827015, 'val_sis': 0.6461366409023144}
+{'epoch': 26, 'train_sid': 0.5216017126669118, 'val_sis': 0.6461050069863408}
+{'epoch': 27, 'train_sid': 0.5191928978319521, 'val_sis': 0.6475359921706492}
+{'epoch': 28, 'train_sid': 0.5174090097347895, 'val_sis': 0.6485888648962274}
+{'epoch': 29, 'train_sid': 0.5141094769592638, 'val_sis': 0.6486790214317448}
+{'epoch': 30, 'train_sid': 0.5119440277417501, 'val_sis': 0.6484144083197417}
+{'epoch': 31, 'train_sid': 0.5098308207076273, 'val_sis': 0.6496084424366868}
+{'epoch': 32, 'train_sid': 0.5069663288784616, 'val_sis': 0.6492188112818138}
+{'epoch': 33, 'train_sid': 0.5048937325492318, 'val_sis': 0.649953758359133}
+{'epoch': 34, 'train_sid': 0.5029578470521503, 'val_sis': 0.6498078872202161}
+{'epoch': 35, 'train_sid': 0.5009425029342557, 'val_sis': 0.6512767646816865}
+{'epoch': 36, 'train_sid': 0.49866206973423194, 'val_sis': 0.6517798870014424}
+{'epoch': 37, 'train_sid': 0.4975033828137833, 'val_sis': 0.6526846850409392}
+{'epoch': 38, 'train_sid': 0.49578973242530117, 'val_sis': 0.6527178954778504}
+{'epoch': 39, 'train_sid': 0.4936277343167199, 'val_sis': 0.6510463272758774}
+{'epoch': 40, 'train_sid': 0.491871792850671, 'val_sis': 0.6513146585099069}
+{'epoch': 41, 'train_sid': 0.49046577557369514, 'val_sis': 0.6514674578455292}
+{'epoch': 42, 'train_sid': 0.48871219908749614, 'val_sis': 0.6535099546788841}
+{'epoch': 43, 'train_sid': 0.4875662054176684, 'val_sis': 0.6532224702464863}
+{'epoch': 44, 'train_sid': 0.4864872834932657, 'val_sis': 0.6541187336212626}
+{'epoch': 45, 'train_sid': 0.4849898866665216, 'val_sis': 0.6532921033965449}
+{'epoch': 46, 'train_sid': 0.4840943530017947, 'val_sis': 0.6543621769470769}
+{'epoch': 47, 'train_sid': 0.48309557058928926, 'val_sis': 0.6539601924665855}
+{'epoch': 48, 'train_sid': 0.4821883132060369, 'val_sis': 0.6544847187454506}
+{'epoch': 49, 'train_sid': 0.4813550855274554, 'val_sis': 0.6542669966079371}
+{'epoch': 50, 'train_sid': 0.4806086423220458, 'val_sis': 0.6547485902349647}
+{'epoch': 51, 'train_sid': 0.4793772830639356, 'val_sis': 0.6543179279963084}
+{'epoch': 52, 'train_sid': 0.4795220940569301, 'val_sis': 0.654734505962041}
+{'epoch': 53, 'train_sid': 0.47856380545798644, 'val_sis': 0.6547118054128486}
+{'epoch': 54, 'train_sid': 0.4787781301839852, 'val_sis': 0.6545064359240476}
+{'epoch': 55, 'train_sid': 0.47793601199432656, 'val_sis': 0.6548962302869957}
+{'epoch': 56, 'train_sid': 0.47787181974193194, 'val_sis': 0.6547521810894921}
+{'epoch': 57, 'train_sid': 0.477276814977328, 'val_sis': 0.6548699722668442}
+{'epoch': 58, 'train_sid': 0.47753428960288014, 'val_sis': 0.6548615174413626}
+{'epoch': 59, 'train_sid': 0.47752675704750014, 'val_sis': 0.654864347482752}
+wrote results/expB/cb_canon_ir_scaffold_s0/results.json {'sis': 0.6704670801397068, 'cosine': 0.826290192490022, 'sis_R1_fingerprint': 0.6301460938535421, 'sis_R2_multiple_bond': 0.7395651909546425, 'sis_R3_XH_stretch': 0.728470803646246, 'f1_10': 0.39587062279526036, 'f1_15': 0.46987108082485896, 'f1_20': 0.5527630772804784}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23168.12it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.112531241443422, 'val_sis': 0.5472593993721586}
+{'epoch': 1, 'train_sid': 0.8662059942881266, 'val_sis': 0.5692136388330384}
+{'epoch': 2, 'train_sid': 0.8027321710262769, 'val_sis': 0.5795498450124277}
+{'epoch': 3, 'train_sid': 0.7645567914586008, 'val_sis': 0.5861286919224399}
+{'epoch': 4, 'train_sid': 0.7388529245500212, 'val_sis': 0.5920590452000102}
+{'epoch': 5, 'train_sid': 0.717633918185293, 'val_sis': 0.59840838058294}
+{'epoch': 6, 'train_sid': 0.701699130181913, 'val_sis': 0.6038796551514224}
+{'epoch': 7, 'train_sid': 0.687025573960057, 'val_sis': 0.6053776080488411}
+{'epoch': 8, 'train_sid': 0.6765748464766844, 'val_sis': 0.6087867035078495}
+{'epoch': 9, 'train_sid': 0.6668806503584356, 'val_sis': 0.6105211584621592}
+{'epoch': 10, 'train_sid': 0.657395100004879, 'val_sis': 0.6111825553933509}
+{'epoch': 11, 'train_sid': 0.6490115591037421, 'val_sis': 0.6136985888386081}
+{'epoch': 12, 'train_sid': 0.6425203623595062, 'val_sis': 0.6160880317733527}
+{'epoch': 13, 'train_sid': 0.6360974486227389, 'val_sis': 0.617416602141288}
+{'epoch': 14, 'train_sid': 0.6300227456622653, 'val_sis': 0.6199414409063788}
+{'epoch': 15, 'train_sid': 0.6256301438366926, 'val_sis': 0.6211497639594926}
+{'epoch': 16, 'train_sid': 0.620332482273196, 'val_sis': 0.6223587190746133}
+{'epoch': 17, 'train_sid': 0.6140516117031192, 'val_sis': 0.6238390575790433}
+{'epoch': 18, 'train_sid': 0.6104030421486607, 'val_sis': 0.6246956063778176}
+{'epoch': 19, 'train_sid': 0.6058191841031298, 'val_sis': 0.6266137987665414}
+{'epoch': 20, 'train_sid': 0.6021926580387869, 'val_sis': 0.6280401777149296}
+{'epoch': 21, 'train_sid': 0.5977862347791224, 'val_sis': 0.627068383667288}
+{'epoch': 22, 'train_sid': 0.595051215313099, 'val_sis': 0.6288905692653634}
+{'epoch': 23, 'train_sid': 0.5918463338304449, 'val_sis': 0.629883281362871}
+{'epoch': 24, 'train_sid': 0.5879086359783455, 'val_sis': 0.6312642047404674}
+{'epoch': 25, 'train_sid': 0.5847842148056737, 'val_sis': 0.6311197374221942}
+{'epoch': 26, 'train_sid': 0.5820362458258499, 'val_sis': 0.631710897164164}
+{'epoch': 27, 'train_sid': 0.578468985395667, 'val_sis': 0.633727155882901}
+{'epoch': 28, 'train_sid': 0.5754760167480987, 'val_sis': 0.6344001860722477}
+{'epoch': 29, 'train_sid': 0.5729131974187898, 'val_sis': 0.6352764369997577}
+{'epoch': 30, 'train_sid': 0.5701907160473458, 'val_sis': 0.6334463995675621}
+{'epoch': 31, 'train_sid': 0.5679343293478459, 'val_sis': 0.6360494047125892}
+{'epoch': 32, 'train_sid': 0.5653590035291366, 'val_sis': 0.6354046106052758}
+{'epoch': 33, 'train_sid': 0.5625579546999049, 'val_sis': 0.6370947605715584}
+{'epoch': 34, 'train_sid': 0.5606865129353088, 'val_sis': 0.6364673756138306}
+{'epoch': 35, 'train_sid': 0.5573495822188295, 'val_sis': 0.6371799945840816}
+{'epoch': 36, 'train_sid': 0.5555660372530973, 'val_sis': 0.6376308363470302}
+{'epoch': 37, 'train_sid': 0.5536335839165581, 'val_sis': 0.6383670262515364}
+{'epoch': 38, 'train_sid': 0.5522987877145226, 'val_sis': 0.6390441039272312}
+{'epoch': 39, 'train_sid': 0.5503671832658626, 'val_sis': 0.6388761953519583}
+{'epoch': 40, 'train_sid': 0.5490344791132726, 'val_sis': 0.6397307342905805}
+{'epoch': 41, 'train_sid': 0.5466809413315338, 'val_sis': 0.6396277405635304}
+{'epoch': 42, 'train_sid': 0.5450029076249511, 'val_sis': 0.6409251195070829}
+{'epoch': 43, 'train_sid': 0.5435886441557496, 'val_sis': 0.6399908911058944}
+{'epoch': 44, 'train_sid': 0.5419375111291438, 'val_sis': 0.6409620278262705}
+{'epoch': 45, 'train_sid': 0.5407813770903481, 'val_sis': 0.6400128942594056}
+{'epoch': 46, 'train_sid': 0.5400285930913171, 'val_sis': 0.6413505533712046}
+{'epoch': 47, 'train_sid': 0.5386278196985339, 'val_sis': 0.6417786440807675}
+{'epoch': 48, 'train_sid': 0.5375842076024892, 'val_sis': 0.6420185130524536}
+{'epoch': 49, 'train_sid': 0.5368380261424147, 'val_sis': 0.6414787806317758}
+{'epoch': 50, 'train_sid': 0.536542953937142, 'val_sis': 0.6420565262114427}
+{'epoch': 51, 'train_sid': 0.535674199314765, 'val_sis': 0.6416423753923618}
+{'epoch': 52, 'train_sid': 0.5351090829313537, 'val_sis': 0.6419970387990955}
+{'epoch': 53, 'train_sid': 0.534216899452386, 'val_sis': 0.642402075495113}
+{'epoch': 54, 'train_sid': 0.5342757460511761, 'val_sis': 0.6422049040212627}
+{'epoch': 55, 'train_sid': 0.5335895416913209, 'val_sis': 0.6424524691557155}
+{'epoch': 56, 'train_sid': 0.5335326719799159, 'val_sis': 0.6422639790335788}
+{'epoch': 57, 'train_sid': 0.5330077359705796, 'val_sis': 0.6422428419233042}
+{'epoch': 58, 'train_sid': 0.5332795807608852, 'val_sis': 0.6421877238902862}
+{'epoch': 59, 'train_sid': 0.5331781282469078, 'val_sis': 0.6421614987237191}
+wrote results/expB/cb_rand_ir_scaffold_s0/results.json {'sis': 0.6580913874306976, 'cosine': 0.8160013058140737, 'sis_R1_fingerprint': 0.6209813373751368, 'sis_R2_multiple_bond': 0.735404456515132, 'sis_R3_XH_stretch': 0.7156984688234941, 'f1_10': 0.3832765697396938, 'f1_15': 0.4545660472125376, 'f1_20': 0.5377910884256146}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23673.92it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 0.9544071752348063, 'val_sis': 0.588510073577499}
+{'epoch': 1, 'train_sid': 0.6797153929133474, 'val_sis': 0.6110167974338675}
+{'epoch': 2, 'train_sid': 0.6160001735628388, 'val_sis': 0.6260505224463996}
+{'epoch': 3, 'train_sid': 0.5779241191752162, 'val_sis': 0.6347132797481605}
+{'epoch': 4, 'train_sid': 0.5521306826376621, 'val_sis': 0.6389121844517801}
+{'epoch': 5, 'train_sid': 0.5327369188820874, 'val_sis': 0.6453355843881446}
+{'epoch': 6, 'train_sid': 0.5174767409945712, 'val_sis': 0.6494997939112025}
+{'epoch': 7, 'train_sid': 0.5049159629109465, 'val_sis': 0.6516900959416333}
+{'epoch': 8, 'train_sid': 0.49443626915231165, 'val_sis': 0.652463185351062}
+{'epoch': 9, 'train_sid': 0.48540251817968155, 'val_sis': 0.6540129928386341}
+{'epoch': 10, 'train_sid': 0.4780395758740696, 'val_sis': 0.6565530346010221}
+{'epoch': 11, 'train_sid': 0.47091163591838175, 'val_sis': 0.6580035293186941}
+{'epoch': 12, 'train_sid': 0.46492147732664035, 'val_sis': 0.6586889347970606}
+{'epoch': 13, 'train_sid': 0.4591525755546711, 'val_sis': 0.6588147176981038}
+{'epoch': 14, 'train_sid': 0.45412586559484036, 'val_sis': 0.6595367329058004}
+{'epoch': 15, 'train_sid': 0.4495409898919824, 'val_sis': 0.6615038860454989}
+{'epoch': 16, 'train_sid': 0.44483906825383507, 'val_sis': 0.6626840321136375}
+{'epoch': 17, 'train_sid': 0.44040833465111107, 'val_sis': 0.6635027650453499}
+{'epoch': 18, 'train_sid': 0.4361099899551015, 'val_sis': 0.6648053289775638}
+{'epoch': 19, 'train_sid': 0.43278311104686173, 'val_sis': 0.6639138695477577}
+{'epoch': 20, 'train_sid': 0.4289070032261036, 'val_sis': 0.665365793112424}
+{'epoch': 21, 'train_sid': 0.4257745824110361, 'val_sis': 0.6654123054338449}
+{'epoch': 22, 'train_sid': 0.4225227034754223, 'val_sis': 0.6660883127650995}
+{'epoch': 23, 'train_sid': 0.419453180719305, 'val_sis': 0.6658727743627189}
+{'epoch': 24, 'train_sid': 0.41618768914982124, 'val_sis': 0.6671547690987994}
+{'epoch': 25, 'train_sid': 0.41339311217084346, 'val_sis': 0.667816101071495}
+{'epoch': 26, 'train_sid': 0.4104889527147199, 'val_sis': 0.6677266482365529}
+{'epoch': 27, 'train_sid': 0.4077957885500825, 'val_sis': 0.6677695731484861}
+{'epoch': 28, 'train_sid': 0.4050320283130363, 'val_sis': 0.668214156597946}
+{'epoch': 29, 'train_sid': 0.4026007095972697, 'val_sis': 0.6668029038046887}
+{'epoch': 30, 'train_sid': 0.40031915181948813, 'val_sis': 0.667755019126522}
+{'epoch': 31, 'train_sid': 0.39799825078175394, 'val_sis': 0.6687333595353561}
+{'epoch': 32, 'train_sid': 0.3955570889475905, 'val_sis': 0.6690411955724682}
+{'epoch': 33, 'train_sid': 0.39355978494808996, 'val_sis': 0.6689585368445498}
+{'epoch': 34, 'train_sid': 0.3911022650974768, 'val_sis': 0.6703020474092691}
+{'epoch': 35, 'train_sid': 0.38936965976968224, 'val_sis': 0.6702112380292216}
+{'epoch': 36, 'train_sid': 0.3871103491680122, 'val_sis': 0.671250956726011}
+{'epoch': 37, 'train_sid': 0.3850091725955775, 'val_sis': 0.6705249222243933}
+{'epoch': 38, 'train_sid': 0.3835280329356959, 'val_sis': 0.6710203017635059}
+{'epoch': 39, 'train_sid': 0.3820241743031843, 'val_sis': 0.6713559083638239}
+{'epoch': 40, 'train_sid': 0.3806850329593376, 'val_sis': 0.671460941442969}
+{'epoch': 41, 'train_sid': 0.37889100471396503, 'val_sis': 0.6714882417663829}
+{'epoch': 42, 'train_sid': 0.37747074520146406, 'val_sis': 0.6716684850066189}
+{'epoch': 43, 'train_sid': 0.3760501190836047, 'val_sis': 0.6716899072032304}
+{'epoch': 44, 'train_sid': 0.3745734025298813, 'val_sis': 0.6724078493653366}
+{'epoch': 45, 'train_sid': 0.37315626276863945, 'val_sis': 0.6724571062112447}
+{'epoch': 46, 'train_sid': 0.3723368035054501, 'val_sis': 0.672719836070178}
+{'epoch': 47, 'train_sid': 0.37155143868776014, 'val_sis': 0.6727156868348328}
+{'epoch': 48, 'train_sid': 0.3705121243809476, 'val_sis': 0.6730845512438841}
+{'epoch': 49, 'train_sid': 0.36974975330594145, 'val_sis': 0.6729712411759574}
+{'epoch': 50, 'train_sid': 0.36929638135580367, 'val_sis': 0.6729939306857233}
+{'epoch': 51, 'train_sid': 0.3682460906328978, 'val_sis': 0.673156996087739}
+{'epoch': 52, 'train_sid': 0.367776792579227, 'val_sis': 0.6732012082783019}
+{'epoch': 53, 'train_sid': 0.3673406978448232, 'val_sis': 0.6733306394722334}
+{'epoch': 54, 'train_sid': 0.36679411066903006, 'val_sis': 0.6733311202184434}
+{'epoch': 55, 'train_sid': 0.3665361916209445, 'val_sis': 0.673360161253538}
+{'epoch': 56, 'train_sid': 0.36651826758443573, 'val_sis': 0.6732969264175939}
+{'epoch': 57, 'train_sid': 0.36607768874109525, 'val_sis': 0.6734338696765688}
+{'epoch': 58, 'train_sid': 0.36596519818276535, 'val_sis': 0.6734216572110533}
+{'epoch': 59, 'train_sid': 0.3657449621477245, 'val_sis': 0.6734186460526149}
+wrote results/expB/cb_canon_ecfp1_ir_scaffold_s0/results.json {'sis': 0.6894110203432979, 'cosine': 0.839826263208845, 'sis_R1_fingerprint': 0.6424693079534314, 'sis_R2_multiple_bond': 0.7806358685827129, 'sis_R3_XH_stretch': 0.7521074376657945, 'f1_10': 0.4162731984710943, 'f1_15': 0.4917670819568808, 'f1_20': 0.5738906455311964}
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 21628.54it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 0, 'train_sid': 0.9694450280548613, 'val_sis': 0.5838246733053053}
+{'epoch': 1, 'train_sid': 0.6854060466642733, 'val_sis': 0.6049677655160336}
+{'epoch': 2, 'train_sid': 0.6151349027215699, 'val_sis': 0.616169128320489}
+{'epoch': 3, 'train_sid': 0.5741947690645853, 'val_sis': 0.6232385658279415}
+{'epoch': 4, 'train_sid': 0.5453672882215477, 'val_sis': 0.6270775139157868}
+{'epoch': 5, 'train_sid': 0.5245679986697657, 'val_sis': 0.6312929842321803}
+{'epoch': 6, 'train_sid': 0.5077783391431526, 'val_sis': 0.6344051986980729}
+{'epoch': 7, 'train_sid': 0.49391908351285957, 'val_sis': 0.6358586663634506}
+{'epoch': 8, 'train_sid': 0.48269997875631593, 'val_sis': 0.6381120378710967}
+{'epoch': 9, 'train_sid': 0.47321742942303785, 'val_sis': 0.6389239416951644}
+{'epoch': 10, 'train_sid': 0.46474668711055944, 'val_sis': 0.6392252717358735}
+{'epoch': 11, 'train_sid': 0.4578767131140203, 'val_sis': 0.6398929067371821}
+{'epoch': 12, 'train_sid': 0.4504279946103508, 'val_sis': 0.640796495713667}
+{'epoch': 13, 'train_sid': 0.4442364791293203, 'val_sis': 0.6403269187268015}
+{'epoch': 14, 'train_sid': 0.4393599361549189, 'val_sis': 0.6427483083029404}
+{'epoch': 15, 'train_sid': 0.43381954773708625, 'val_sis': 0.6419813664077378}
+{'epoch': 16, 'train_sid': 0.4292348516208154, 'val_sis': 0.6425030719081176}
+{'epoch': 17, 'train_sid': 0.4241532693306605, 'val_sis': 0.6426872851663007}
+{'epoch': 18, 'train_sid': 0.4197959558095461, 'val_sis': 0.6429785529000248}
+{'epoch': 19, 'train_sid': 0.41605821741215976, 'val_sis': 0.6433454136976033}
+{'epoch': 20, 'train_sid': 0.41244291607980377, 'val_sis': 0.6429220145531892}
+{'epoch': 21, 'train_sid': 0.4084052206557474, 'val_sis': 0.6434861110764833}
+{'epoch': 22, 'train_sid': 0.4050288549175969, 'val_sis': 0.6433411424337355}
+{'epoch': 23, 'train_sid': 0.4014062236120671, 'val_sis': 0.6440678584013868}
+{'epoch': 24, 'train_sid': 0.39859622131895134, 'val_sis': 0.6449176539656947}
+{'epoch': 25, 'train_sid': 0.39528274797363044, 'val_sis': 0.6452402457258238}
+{'epoch': 26, 'train_sid': 0.3922510153717465, 'val_sis': 0.6445074717153481}
+{'epoch': 27, 'train_sid': 0.38976575371659833, 'val_sis': 0.6450387845418323}
+{'epoch': 28, 'train_sid': 0.3869241543390133, 'val_sis': 0.6454120831035055}
+{'epoch': 29, 'train_sid': 0.384011717527001, 'val_sis': 0.6446835668316157}
+{'epoch': 30, 'train_sid': 0.381342218098817, 'val_sis': 0.6444545063018617}
+{'epoch': 31, 'train_sid': 0.37918222027796283, 'val_sis': 0.6450461172061113}
+{'epoch': 32, 'train_sid': 0.37660519293061007, 'val_sis': 0.6459460861931842}
+{'epoch': 33, 'train_sid': 0.374254701645286, 'val_sis': 0.6451358552306581}
+{'epoch': 34, 'train_sid': 0.37216396232446036, 'val_sis': 0.6458803395803722}
+{'epoch': 35, 'train_sid': 0.37039913174546796, 'val_sis': 0.6452157046276381}
+{'epoch': 36, 'train_sid': 0.3683977926586881, 'val_sis': 0.64578426409595}
+{'epoch': 37, 'train_sid': 0.36575929316473593, 'val_sis': 0.6460798216062758}
+{'epoch': 38, 'train_sid': 0.3638438487494433, 'val_sis': 0.6461471083153186}
+{'epoch': 39, 'train_sid': 0.3623855474554462, 'val_sis': 0.6464224375942101}
+{'epoch': 40, 'train_sid': 0.36043531592981315, 'val_sis': 0.6459232644249738}
+{'epoch': 41, 'train_sid': 0.35886294587894724, 'val_sis': 0.6466347317537101}
+{'epoch': 42, 'train_sid': 0.3573690363286454, 'val_sis': 0.6464579024360462}
+{'epoch': 43, 'train_sid': 0.35584825211101107, 'val_sis': 0.6463250337327625}
+{'epoch': 44, 'train_sid': 0.3548652902797416, 'val_sis': 0.6471355207928663}
+{'epoch': 45, 'train_sid': 0.35336885349250136, 'val_sis': 0.6470989833070524}
+{'epoch': 46, 'train_sid': 0.3525862878487434, 'val_sis': 0.6472122970875579}
+{'epoch': 47, 'train_sid': 0.35124214942808507, 'val_sis': 0.6472811412017316}
+{'epoch': 48, 'train_sid': 0.3504431882390269, 'val_sis': 0.6473072014644845}
+{'epoch': 49, 'train_sid': 0.3492690459077741, 'val_sis': 0.647391037427167}
+{'epoch': 50, 'train_sid': 0.3490756531924377, 'val_sis': 0.6475612915707323}
+{'epoch': 51, 'train_sid': 0.3480991155277064, 'val_sis': 0.6473955821521196}
+{'epoch': 52, 'train_sid': 0.34758982606876043, 'val_sis': 0.647338481537906}
+{'epoch': 53, 'train_sid': 0.34697846582642305, 'val_sis': 0.6474487404356247}
+{'epoch': 54, 'train_sid': 0.34654041311623135, 'val_sis': 0.6474855752979324}
+{'epoch': 55, 'train_sid': 0.34639709337993907, 'val_sis': 0.6476059021852326}
+{'epoch': 56, 'train_sid': 0.3464498779288045, 'val_sis': 0.6475769154795826}
+{'epoch': 57, 'train_sid': 0.3459518364182225, 'val_sis': 0.6475389846684246}
+{'epoch': 58, 'train_sid': 0.3460788423264468, 'val_sis': 0.647557721832162}
+{'epoch': 59, 'train_sid': 0.34591824691972617, 'val_sis': 0.6475655751587092}
+wrote results/expB/cb_canon_ecfp2_ir_scaffold_s0/results.json {'sis': 0.6665189678632923, 'cosine': 0.8155663784871358, 'sis_R1_fingerprint': 0.629466637235505, 'sis_R2_multiple_bond': 0.7530892848274746, 'sis_R3_XH_stretch': 0.7344975472995469, 'f1_10': 0.3980474072561191, 'f1_15': 0.4736730460468894, 'f1_20': 0.5608210568501147}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 18099.50it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 0.9756649625890049, 'val_sis': 0.5807808658261971}
+{'epoch': 1, 'train_sid': 0.6924706202966195, 'val_sis': 0.6014997842714529}
+{'epoch': 2, 'train_sid': 0.6210316559414805, 'val_sis': 0.6127981975816224}
+{'epoch': 3, 'train_sid': 0.5792386628227469, 'val_sis': 0.6198266323620947}
+{'epoch': 4, 'train_sid': 0.5497999783651328, 'val_sis': 0.6241497289281731}
+{'epoch': 5, 'train_sid': 0.5283614182913745, 'val_sis': 0.6264546898096365}
+{'epoch': 6, 'train_sid': 0.5118177175889781, 'val_sis': 0.6309922004568246}
+{'epoch': 7, 'train_sid': 0.49822172666037523, 'val_sis': 0.6316162057001976}
+{'epoch': 8, 'train_sid': 0.48702408104767037, 'val_sis': 0.6311655966683011}
+{'epoch': 9, 'train_sid': 0.47677417695522306, 'val_sis': 0.6335660433146074}
+{'epoch': 10, 'train_sid': 0.46821284220542436, 'val_sis': 0.6351209224964207}
+{'epoch': 11, 'train_sid': 0.4610292336087168, 'val_sis': 0.6346530761840926}
+{'epoch': 12, 'train_sid': 0.45417378956888926, 'val_sis': 0.6342155777027206}
+{'epoch': 13, 'train_sid': 0.448101528632788, 'val_sis': 0.6354504496876767}
+{'epoch': 14, 'train_sid': 0.44270503910971276, 'val_sis': 0.635845465990614}
+{'epoch': 15, 'train_sid': 0.4372041944368386, 'val_sis': 0.6354777414987969}
+{'epoch': 16, 'train_sid': 0.432854793984213, 'val_sis': 0.636155667658001}
+{'epoch': 17, 'train_sid': 0.4278254845260102, 'val_sis': 0.6366703144200916}
+{'epoch': 18, 'train_sid': 0.42370907476654757, 'val_sis': 0.6359412440416181}
+{'epoch': 19, 'train_sid': 0.4204439573817783, 'val_sis': 0.6365434456585075}
+{'epoch': 20, 'train_sid': 0.4160555530845383, 'val_sis': 0.6366128718380476}
+{'epoch': 21, 'train_sid': 0.4120500303712892, 'val_sis': 0.636631097499106}
+{'epoch': 22, 'train_sid': 0.4086988455351488, 'val_sis': 0.6369004313589944}
+{'epoch': 23, 'train_sid': 0.40537441361833504, 'val_sis': 0.637718903903663}
+{'epoch': 24, 'train_sid': 0.40195501590216604, 'val_sis': 0.6378827712393144}
+{'epoch': 25, 'train_sid': 0.39901488577878036, 'val_sis': 0.6372714609845984}
+{'epoch': 26, 'train_sid': 0.39591467251748214, 'val_sis': 0.6379735771655625}
+{'epoch': 27, 'train_sid': 0.3933600420937126, 'val_sis': 0.6379189674070538}
+{'epoch': 28, 'train_sid': 0.3901381246469639, 'val_sis': 0.6388491853492292}
+{'epoch': 29, 'train_sid': 0.388088016230383, 'val_sis': 0.6379376488445728}
+{'epoch': 30, 'train_sid': 0.38503705241062025, 'val_sis': 0.6386545516673928}
+{'epoch': 31, 'train_sid': 0.3828894395519186, 'val_sis': 0.637878110734703}
+{'epoch': 32, 'train_sid': 0.3798489622863722, 'val_sis': 0.6388189556370762}
+{'epoch': 33, 'train_sid': 0.3776896876317483, 'val_sis': 0.6387344954737103}
+{'epoch': 34, 'train_sid': 0.37544103069805806, 'val_sis': 0.6390756689112095}
+{'epoch': 35, 'train_sid': 0.37351824280656415, 'val_sis': 0.6382094321771304}
+{'epoch': 36, 'train_sid': 0.3715165267020096, 'val_sis': 0.6394571690012119}
+{'epoch': 37, 'train_sid': 0.3696966183774265, 'val_sis': 0.6400923898294236}
+{'epoch': 38, 'train_sid': 0.36772074456568116, 'val_sis': 0.6393084420724837}
+{'epoch': 39, 'train_sid': 0.3655066781573825, 'val_sis': 0.640339888985824}
+{'epoch': 40, 'train_sid': 0.3640194810834932, 'val_sis': 0.6400720329876671}
+{'epoch': 41, 'train_sid': 0.3626116728341138, 'val_sis': 0.6405470761982618}
+{'epoch': 42, 'train_sid': 0.3608446341605834, 'val_sis': 0.6400727321976979}
+{'epoch': 43, 'train_sid': 0.359232802670679, 'val_sis': 0.6402436871832742}
+{'epoch': 44, 'train_sid': 0.358116763535841, 'val_sis': 0.6400770588537068}
+{'epoch': 45, 'train_sid': 0.35696730495970924, 'val_sis': 0.6409075239869961}
+{'epoch': 46, 'train_sid': 0.3559582695916847, 'val_sis': 0.640498470655169}
+{'epoch': 47, 'train_sid': 0.35469434242925524, 'val_sis': 0.6407730320941821}
+{'epoch': 48, 'train_sid': 0.3537468015411754, 'val_sis': 0.6405223323988875}
+{'epoch': 49, 'train_sid': 0.3527864781426795, 'val_sis': 0.6406076437032668}
+{'epoch': 50, 'train_sid': 0.3522205514304432, 'val_sis': 0.6407398613096774}
+{'epoch': 51, 'train_sid': 0.35130473419472025, 'val_sis': 0.6406910320463924}
+{'epoch': 52, 'train_sid': 0.35091528800534616, 'val_sis': 0.6406560526234186}
+{'epoch': 53, 'train_sid': 0.35036091179023554, 'val_sis': 0.6407159787720937}
+{'epoch': 54, 'train_sid': 0.34986046261993453, 'val_sis': 0.6407232378374129}
+{'epoch': 55, 'train_sid': 0.35000538123242647, 'val_sis': 0.6408986509679493}
+wrote results/expB/cb_canon_ecfp3_ir_scaffold_s0/results.json {'sis': 0.6613693906151104, 'cosine': 0.8104317551983613, 'sis_R1_fingerprint': 0.6258976954967617, 'sis_R2_multiple_bond': 0.7446965759266155, 'sis_R3_XH_stretch': 0.7303378055621477, 'f1_10': 0.39305645087103913, 'f1_15': 0.4678092700365036, 'f1_20': 0.5540794513237018}
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 22632.67it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 0, 'train_sid': 0.9026899066972144, 'val_sis': 0.5928037379064135}
+{'epoch': 1, 'train_sid': 0.6822173120063029, 'val_sis': 0.6130963330288577}
+{'epoch': 2, 'train_sid': 0.631621895822478, 'val_sis': 0.6233288195290659}
+{'epoch': 3, 'train_sid': 0.6022986695354368, 'val_sis': 0.6308507718508983}
+{'epoch': 4, 'train_sid': 0.5813801708044829, 'val_sis': 0.6363681448017245}
+{'epoch': 5, 'train_sid': 0.5651180076010434, 'val_sis': 0.6407801962568143}
+{'epoch': 6, 'train_sid': 0.5524197356200512, 'val_sis': 0.6427447118774643}
+{'epoch': 7, 'train_sid': 0.5425572610195772, 'val_sis': 0.6441283408293692}
+{'epoch': 8, 'train_sid': 0.5341407343929196, 'val_sis': 0.6471838554976773}
+{'epoch': 9, 'train_sid': 0.5260656226196406, 'val_sis': 0.6485077719031406}
+{'epoch': 10, 'train_sid': 0.5198726820357051, 'val_sis': 0.6498306091899321}
+{'epoch': 11, 'train_sid': 0.5138459433743983, 'val_sis': 0.651853038927941}
+{'epoch': 12, 'train_sid': 0.507652493097164, 'val_sis': 0.6535097348897141}
+{'epoch': 13, 'train_sid': 0.5021981201422068, 'val_sis': 0.6544636298630937}
+{'epoch': 14, 'train_sid': 0.49820489795119677, 'val_sis': 0.6548988837203596}
+{'epoch': 15, 'train_sid': 0.49267094521610827, 'val_sis': 0.6564241845113575}
+{'epoch': 16, 'train_sid': 0.4889166916226163, 'val_sis': 0.6575158090867488}
+{'epoch': 17, 'train_sid': 0.48480361964967517, 'val_sis': 0.656571650640537}
+{'epoch': 18, 'train_sid': 0.481024408671591, 'val_sis': 0.6581015113323269}
+{'epoch': 19, 'train_sid': 0.4769359713719215, 'val_sis': 0.6588169569185156}
+{'epoch': 20, 'train_sid': 0.4735887609882119, 'val_sis': 0.660015991853836}
+{'epoch': 21, 'train_sid': 0.4702138630696285, 'val_sis': 0.6602348448869654}
+{'epoch': 22, 'train_sid': 0.46690617085974895, 'val_sis': 0.6595014242193107}
+{'epoch': 23, 'train_sid': 0.4637425311553625, 'val_sis': 0.6612649035164817}
+{'epoch': 24, 'train_sid': 0.46074512391178696, 'val_sis': 0.6616940709303831}
+{'epoch': 25, 'train_sid': 0.4579803623902945, 'val_sis': 0.6622208327677288}
+{'epoch': 26, 'train_sid': 0.4552322517942499, 'val_sis': 0.6619193019004935}
+{'epoch': 27, 'train_sid': 0.4519440142460811, 'val_sis': 0.6630648230720726}
+{'epoch': 28, 'train_sid': 0.4490749411376906, 'val_sis': 0.6631526981101844}
+{'epoch': 29, 'train_sid': 0.4464140643676122, 'val_sis': 0.6640669127553028}
+{'epoch': 30, 'train_sid': 0.4445985146510748, 'val_sis': 0.6640623946928608}
+{'epoch': 31, 'train_sid': 0.44156642740155444, 'val_sis': 0.6654113232650758}
+{'epoch': 32, 'train_sid': 0.43860103605706013, 'val_sis': 0.6654183410314488}
+{'epoch': 33, 'train_sid': 0.43680380487147674, 'val_sis': 0.6660839980858958}
+{'epoch': 34, 'train_sid': 0.4335699176714744, 'val_sis': 0.6660341304751048}
+{'epoch': 35, 'train_sid': 0.4317609448491791, 'val_sis': 0.6663295733488527}
+{'epoch': 36, 'train_sid': 0.42991621376555644, 'val_sis': 0.6663795707212385}
+{'epoch': 37, 'train_sid': 0.4277789851765574, 'val_sis': 0.6673354012661684}
+{'epoch': 38, 'train_sid': 0.42562892959441667, 'val_sis': 0.6676627102206628}
+{'epoch': 39, 'train_sid': 0.4238473275193462, 'val_sis': 0.6676997376841614}
+{'epoch': 40, 'train_sid': 0.4223407120984278, 'val_sis': 0.6678813705503545}
+{'epoch': 41, 'train_sid': 0.4200324971734742, 'val_sis': 0.6682018669519317}
+{'epoch': 42, 'train_sid': 0.41863038462621194, 'val_sis': 0.6683962413436928}
+{'epoch': 43, 'train_sid': 0.41655734004797756, 'val_sis': 0.6686467080900718}
+{'epoch': 44, 'train_sid': 0.415381802894451, 'val_sis': 0.6689440455665716}
+{'epoch': 45, 'train_sid': 0.4144570579499374, 'val_sis': 0.6692921843760533}
+{'epoch': 46, 'train_sid': 0.4128054452163202, 'val_sis': 0.669186656109133}
+{'epoch': 47, 'train_sid': 0.41153433698194997, 'val_sis': 0.6697035279219107}
+{'epoch': 48, 'train_sid': 0.41045573780566086, 'val_sis': 0.6694155504780884}
+{'epoch': 49, 'train_sid': 0.40960991805718266, 'val_sis': 0.6695772074999308}
+{'epoch': 50, 'train_sid': 0.40847533032482053, 'val_sis': 0.6696728265361757}
+{'epoch': 51, 'train_sid': 0.4079957710372077, 'val_sis': 0.6698156712896011}
+{'epoch': 52, 'train_sid': 0.40736478004190657, 'val_sis': 0.6698036849223142}
+{'epoch': 53, 'train_sid': 0.4072404216837, 'val_sis': 0.6700881331914821}
+{'epoch': 54, 'train_sid': 0.4063027691326024, 'val_sis': 0.6700386738888732}
+{'epoch': 55, 'train_sid': 0.4063365619123718, 'val_sis': 0.6701171323785311}
+{'epoch': 56, 'train_sid': 0.40547073821962615, 'val_sis': 0.6701788728138446}
+{'epoch': 57, 'train_sid': 0.40584301503352177, 'val_sis': 0.6701390667374527}
+{'epoch': 58, 'train_sid': 0.40509214805968013, 'val_sis': 0.6701594308366295}
+{'epoch': 59, 'train_sid': 0.4050675404660496, 'val_sis': 0.6701547359961504}
+wrote results/expB/cb_canon_rdkit_ir_scaffold_s0/results.json {'sis': 0.6843139024636924, 'cosine': 0.8359418846960467, 'sis_R1_fingerprint': 0.639560274960284, 'sis_R2_multiple_bond': 0.7669208518237107, 'sis_R3_XH_stretch': 0.7436441253641762, 'f1_10': 0.407523155467583, 'f1_15': 0.4802241778580382, 'f1_20': 0.5627231817814144}
+wrote results/expB/knn_raman_scaffold_s0/results.json {'sis': 0.5205640971769613, 'cosine': 0.7315940078467382, 'sis_R1_fingerprint': 0.5285260060492558, 'sis_R2_multiple_bond': 0.6197507487674243, 'sis_R3_XH_stretch': 0.5262586610137214, 'f1_10': 0.4638872374654107, 'f1_15': 0.5388745503314525, 'f1_20': 0.6138628645158638}
+{'epoch': 0, 'train_sid': 0.9633142503691309, 'val_sis': 0.5680816029745817}
+{'epoch': 1, 'train_sid': 0.7623019534128683, 'val_sis': 0.5894086262075587}
+{'epoch': 2, 'train_sid': 0.7114722450574239, 'val_sis': 0.5974913637936627}
+{'epoch': 3, 'train_sid': 0.6787685596648557, 'val_sis': 0.6002771362137393}
+{'epoch': 4, 'train_sid': 0.656390850632279, 'val_sis': 0.6079034244054038}
+{'epoch': 5, 'train_sid': 0.6383258592199397, 'val_sis': 0.6100902326952724}
+{'epoch': 6, 'train_sid': 0.6231054080121311, 'val_sis': 0.6155016602837101}
+{'epoch': 7, 'train_sid': 0.6101444768316951, 'val_sis': 0.6162089152581838}
+{'epoch': 8, 'train_sid': 0.5986849811342028, 'val_sis': 0.6174704896200311}
+{'epoch': 9, 'train_sid': 0.5886670711599751, 'val_sis': 0.6222219351781985}
+{'epoch': 10, 'train_sid': 0.5783695138163036, 'val_sis': 0.6224873480847293}
+{'epoch': 11, 'train_sid': 0.5708348752907765, 'val_sis': 0.6225084395321987}
+{'epoch': 12, 'train_sid': 0.5628681569555659, 'val_sis': 0.6252332267417052}
+{'epoch': 13, 'train_sid': 0.5558510364573679, 'val_sis': 0.6245504690874243}
+{'epoch': 14, 'train_sid': 0.5494432107166007, 'val_sis': 0.6291374905649812}
+{'epoch': 15, 'train_sid': 0.5429467887790115, 'val_sis': 0.629486127847852}
+{'epoch': 16, 'train_sid': 0.5381377742246345, 'val_sis': 0.6292851129240091}
+{'epoch': 17, 'train_sid': 0.5326542185412513, 'val_sis': 0.6293671216270406}
+{'epoch': 18, 'train_sid': 0.5270592392594726, 'val_sis': 0.6331365817726539}
+{'epoch': 19, 'train_sid': 0.521303787165218, 'val_sis': 0.6343251422153542}
+{'epoch': 20, 'train_sid': 0.5166703909635544, 'val_sis': 0.6346754214273618}
+{'epoch': 21, 'train_sid': 0.5120397947820616, 'val_sis': 0.6344516189974065}
+{'epoch': 22, 'train_sid': 0.5080153300070468, 'val_sis': 0.6353126542172065}
+{'epoch': 23, 'train_sid': 0.5029591767140377, 'val_sis': 0.637705495630286}
+{'epoch': 24, 'train_sid': 0.498814978238977, 'val_sis': 0.6378741958697842}
+{'epoch': 25, 'train_sid': 0.4947637008296119, 'val_sis': 0.6389639420374712}
+{'epoch': 26, 'train_sid': 0.4912224796819098, 'val_sis': 0.6371861215050724}
+{'epoch': 27, 'train_sid': 0.4869395952901722, 'val_sis': 0.6398883955229147}
+{'epoch': 28, 'train_sid': 0.4832744485066261, 'val_sis': 0.6418990002797063}
+{'epoch': 29, 'train_sid': 0.4799457536067492, 'val_sis': 0.6406997837110321}
+{'epoch': 30, 'train_sid': 0.4765675863733998, 'val_sis': 0.6418180039750517}
+{'epoch': 31, 'train_sid': 0.47301119897100663, 'val_sis': 0.6408848595019293}
+{'epoch': 32, 'train_sid': 0.4702552814910441, 'val_sis': 0.6425164858844482}
+{'epoch': 33, 'train_sid': 0.4664518469277723, 'val_sis': 0.6424580853188}
+{'epoch': 34, 'train_sid': 0.46329148735529113, 'val_sis': 0.6440283811716051}
+{'epoch': 35, 'train_sid': 0.46065484252240924, 'val_sis': 0.643486612308797}
+{'epoch': 36, 'train_sid': 0.4578615477055679, 'val_sis': 0.6434128453506487}
+{'epoch': 37, 'train_sid': 0.45491548390300185, 'val_sis': 0.6449680756210544}
+{'epoch': 38, 'train_sid': 0.4524806273940169, 'val_sis': 0.6460205772193549}
+{'epoch': 39, 'train_sid': 0.44998806715011597, 'val_sis': 0.6454447312517827}
+{'epoch': 40, 'train_sid': 0.44756793096477604, 'val_sis': 0.6460912564981915}
+{'epoch': 41, 'train_sid': 0.4449669123063853, 'val_sis': 0.645960421850611}
+{'epoch': 42, 'train_sid': 0.4430293196145399, 'val_sis': 0.6462376987082011}
+{'epoch': 43, 'train_sid': 0.4407803262089506, 'val_sis': 0.6467524336668751}
+{'epoch': 44, 'train_sid': 0.4392361229584541, 'val_sis': 0.6463812288512273}
+{'epoch': 45, 'train_sid': 0.43700438222767396, 'val_sis': 0.6473755394396496}
+{'epoch': 46, 'train_sid': 0.43501511595131437, 'val_sis': 0.647435129034339}
+{'epoch': 47, 'train_sid': 0.43392705030647327, 'val_sis': 0.648142471630598}
+{'epoch': 48, 'train_sid': 0.43268139406486794, 'val_sis': 0.647420907141408}
+{'epoch': 49, 'train_sid': 0.4311343792044086, 'val_sis': 0.6480235504369518}
+{'epoch': 50, 'train_sid': 0.43024212375835136, 'val_sis': 0.6477358231523483}
+{'epoch': 51, 'train_sid': 0.42860820727583804, 'val_sis': 0.6482449116731449}
+{'epoch': 52, 'train_sid': 0.4277143036141808, 'val_sis': 0.6481609110050461}
+{'epoch': 53, 'train_sid': 0.4279687421557344, 'val_sis': 0.6480862755895122}
+{'epoch': 54, 'train_sid': 0.4269103589985106, 'val_sis': 0.6483705298875513}
+{'epoch': 55, 'train_sid': 0.4263087895549374, 'val_sis': 0.6482309710168249}
+{'epoch': 56, 'train_sid': 0.42615150581171485, 'val_sis': 0.648340970841297}
+{'epoch': 57, 'train_sid': 0.4258087553359844, 'val_sis': 0.6483608512626725}
+{'epoch': 58, 'train_sid': 0.42519189019997916, 'val_sis': 0.6483511172343873}
+{'epoch': 59, 'train_sid': 0.4251015270565763, 'val_sis': 0.6484578156159533}
+wrote results/expB/gine_L1_raman_scaffold_s0/results.json {'sis': 0.6403550575762702, 'cosine': 0.823934386533608, 'sis_R1_fingerprint': 0.5746124699905988, 'sis_R2_multiple_bond': 0.6665632026153712, 'sis_R3_XH_stretch': 0.6599450906267391, 'f1_10': 0.5243258249449102, 'f1_15': 0.5864980907308078, 'f1_20': 0.6379253467399485}
+skip (already done): results/expB/gine_L2_raman_scaffold_s0
+skip (already done): results/expB/gine_L3_raman_scaffold_s0
+skip (already done): results/expB/gine_L4_raman_scaffold_s0
+skip (already done): results/expB/gine_L6_raman_scaffold_s0
+skip (already done): results/expB/cb_canon_raman_scaffold_s0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 15846.74it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.1769903301456828, 'val_sis': 0.5395517598294206}
+{'epoch': 1, 'train_sid': 0.9066757377283072, 'val_sis': 0.5590039663149752}
+{'epoch': 2, 'train_sid': 0.841947501603468, 'val_sis': 0.5700997221737827}
+{'epoch': 3, 'train_sid': 0.8005019825917703, 'val_sis': 0.5827334119301748}
+{'epoch': 4, 'train_sid': 0.7713455064061248, 'val_sis': 0.587596577484979}
+{'epoch': 5, 'train_sid': 0.7477088560292751, 'val_sis': 0.5938278113697615}
+{'epoch': 6, 'train_sid': 0.7300410425957339, 'val_sis': 0.601483637836896}
+{'epoch': 7, 'train_sid': 0.7142452524032121, 'val_sis': 0.6047545365988762}
+{'epoch': 8, 'train_sid': 0.7003543332035159, 'val_sis': 0.6079380299613396}
+{'epoch': 9, 'train_sid': 0.690050803437645, 'val_sis': 0.6105238384101892}
+{'epoch': 10, 'train_sid': 0.6806829048527612, 'val_sis': 0.6149887085043203}
+{'epoch': 11, 'train_sid': 0.6716118496877176, 'val_sis': 0.6148981977476324}
+{'epoch': 12, 'train_sid': 0.6631827277165873, 'val_sis': 0.61971972820991}
+{'epoch': 13, 'train_sid': 0.6548973951074812, 'val_sis': 0.6199729011764198}
+{'epoch': 14, 'train_sid': 0.6489205082257589, 'val_sis': 0.6223233928790395}
+{'epoch': 15, 'train_sid': 0.6432714285673918, 'val_sis': 0.6221487368781858}
+{'epoch': 16, 'train_sid': 0.6373970250288645, 'val_sis': 0.6256499908436806}
+{'epoch': 17, 'train_sid': 0.6315875173350911, 'val_sis': 0.6271713469085849}
+{'epoch': 18, 'train_sid': 0.6270409338268232, 'val_sis': 0.626907945675622}
+{'epoch': 19, 'train_sid': 0.6222885721995507, 'val_sis': 0.6268556557957325}
+{'epoch': 20, 'train_sid': 0.6178172572895333, 'val_sis': 0.6291121155610697}
+{'epoch': 21, 'train_sid': 0.6135596639580196, 'val_sis': 0.6315094996644165}
+{'epoch': 22, 'train_sid': 0.6088998780574327, 'val_sis': 0.6304997738023678}
+{'epoch': 23, 'train_sid': 0.6052481510756929, 'val_sis': 0.6320331668674688}
+{'epoch': 24, 'train_sid': 0.6015483737727743, 'val_sis': 0.6289890991946896}
+{'epoch': 25, 'train_sid': 0.5983643465571933, 'val_sis': 0.6351957581409227}
+{'epoch': 26, 'train_sid': 0.5946154976332629, 'val_sis': 0.6336823314499426}
+{'epoch': 27, 'train_sid': 0.5916620609936891, 'val_sis': 0.6350709134274717}
+{'epoch': 28, 'train_sid': 0.5883019163284773, 'val_sis': 0.6349966810450919}
+{'epoch': 29, 'train_sid': 0.5861355493098129, 'val_sis': 0.6364454137210219}
+{'epoch': 30, 'train_sid': 0.5825231051003491, 'val_sis': 0.636128642937354}
+{'epoch': 31, 'train_sid': 0.5793421276925522, 'val_sis': 0.6378306022122419}
+{'epoch': 32, 'train_sid': 0.5768099971391537, 'val_sis': 0.6377873031631003}
+{'epoch': 33, 'train_sid': 0.5742117081527357, 'val_sis': 0.6393607702015581}
+{'epoch': 34, 'train_sid': 0.5721302425051913, 'val_sis': 0.6386708754420833}
+{'epoch': 35, 'train_sid': 0.5694008344485436, 'val_sis': 0.639970712790002}
+{'epoch': 36, 'train_sid': 0.5673755802122163, 'val_sis': 0.6394750800811883}
+{'epoch': 37, 'train_sid': 0.5655668430490258, 'val_sis': 0.6414013462401723}
+{'epoch': 38, 'train_sid': 0.5631905529602075, 'val_sis': 0.6408450706404755}
+{'epoch': 39, 'train_sid': 0.5606358749263081, 'val_sis': 0.6417722812354798}
+{'epoch': 40, 'train_sid': 0.5593236136215705, 'val_sis': 0.64208793082254}
+{'epoch': 41, 'train_sid': 0.5574067307107242, 'val_sis': 0.641503650949046}
+{'epoch': 42, 'train_sid': 0.5557963799179336, 'val_sis': 0.6424471585598326}
+{'epoch': 43, 'train_sid': 0.5540067791938782, 'val_sis': 0.6427269777082728}
+{'epoch': 44, 'train_sid': 0.5523604129567559, 'val_sis': 0.6423346564864374}
+{'epoch': 45, 'train_sid': 0.5511409309175279, 'val_sis': 0.6431151588380514}
+{'epoch': 46, 'train_sid': 0.5501231143136084, 'val_sis': 0.6430752896569817}
+{'epoch': 47, 'train_sid': 0.5490564742941916, 'val_sis': 0.6431837283936257}
+{'epoch': 48, 'train_sid': 0.5474494736503672, 'val_sis': 0.6433049542646274}
+{'epoch': 49, 'train_sid': 0.5461956986306626, 'val_sis': 0.6440135003498773}
+{'epoch': 50, 'train_sid': 0.5460170155690041, 'val_sis': 0.6440012056220373}
+{'epoch': 51, 'train_sid': 0.5457016788515043, 'val_sis': 0.6437073684298208}
+{'epoch': 52, 'train_sid': 0.5450145727322425, 'val_sis': 0.64415610854841}
+{'epoch': 53, 'train_sid': 0.5440745069656843, 'val_sis': 0.644036134266913}
+{'epoch': 54, 'train_sid': 0.5443081663714515, 'val_sis': 0.6441945416633811}
+{'epoch': 55, 'train_sid': 0.5438024434042565, 'val_sis': 0.644102209561567}
+{'epoch': 56, 'train_sid': 0.5430050105592351, 'val_sis': 0.6441339855203598}
+{'epoch': 57, 'train_sid': 0.5429758829835021, 'val_sis': 0.6441870623696667}
+{'epoch': 58, 'train_sid': 0.5431567771935168, 'val_sis': 0.644188916456078}
+{'epoch': 59, 'train_sid': 0.5426526884973785, 'val_sis': 0.6441439122667421}
+wrote results/expB/cb_rand_raman_scaffold_s0/results.json {'sis': 0.6505193591715447, 'cosine': 0.8341278597181117, 'sis_R1_fingerprint': 0.5799407690024005, 'sis_R2_multiple_bond': 0.6531727561787299, 'sis_R3_XH_stretch': 0.6714148055076414, 'f1_10': 0.5059194027997463, 'f1_15': 0.5728614630258768, 'f1_20': 0.631249525551403}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 22236.48it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_sid': 1.0153903874350183, 'val_sis': 0.5801558428941835}
+{'epoch': 1, 'train_sid': 0.7177966910379904, 'val_sis': 0.6101194204681273}
+{'epoch': 2, 'train_sid': 0.6480195066811126, 'val_sis': 0.6229498762370861}
+{'epoch': 3, 'train_sid': 0.6062925621315285, 'val_sis': 0.6332357873285447}
+{'epoch': 4, 'train_sid': 0.5765680260864305, 'val_sis': 0.640455876187086}
+{'epoch': 5, 'train_sid': 0.5541656890769063, 'val_sis': 0.6451505434758583}
+{'epoch': 6, 'train_sid': 0.5363143724055938, 'val_sis': 0.6502698179231509}
+{'epoch': 7, 'train_sid': 0.5209516413417863, 'val_sis': 0.6518299636262898}
+{'epoch': 8, 'train_sid': 0.5087848398052616, 'val_sis': 0.6546169450636526}
+{'epoch': 9, 'train_sid': 0.49829330687169676, 'val_sis': 0.6574660080294891}
+{'epoch': 10, 'train_sid': 0.48866691166236076, 'val_sis': 0.6585112353263637}
+{'epoch': 11, 'train_sid': 0.4810945538091071, 'val_sis': 0.6607756670582124}
+{'epoch': 12, 'train_sid': 0.474196007737407, 'val_sis': 0.661697483897413}
+{'epoch': 13, 'train_sid': 0.4675037052528358, 'val_sis': 0.6627893495997684}
+{'epoch': 14, 'train_sid': 0.4607535829882563, 'val_sis': 0.6643998460438921}
+{'epoch': 15, 'train_sid': 0.45569803089271355, 'val_sis': 0.66330990301462}
+{'epoch': 16, 'train_sid': 0.45074849816752066, 'val_sis': 0.6659502055738896}
+{'epoch': 17, 'train_sid': 0.44552870826956664, 'val_sis': 0.6667703551504729}
+{'epoch': 18, 'train_sid': 0.4410659050867881, 'val_sis': 0.6677593123928195}
+{'epoch': 19, 'train_sid': 0.4362204791955006, 'val_sis': 0.6688063606844857}
+{'epoch': 20, 'train_sid': 0.43280068610185457, 'val_sis': 0.6689402912960373}
+{'epoch': 21, 'train_sid': 0.4288420973368633, 'val_sis': 0.669775064561601}
+{'epoch': 22, 'train_sid': 0.4251252652686319, 'val_sis': 0.6703225488244658}
+{'epoch': 23, 'train_sid': 0.42175975920241554, 'val_sis': 0.6697428908967095}
+{'epoch': 24, 'train_sid': 0.41828540523111085, 'val_sis': 0.6710463838767674}
+{'epoch': 25, 'train_sid': 0.4150242825349172, 'val_sis': 0.6716030936667334}
+{'epoch': 26, 'train_sid': 0.41174810495641495, 'val_sis': 0.6724265792983993}
+{'epoch': 27, 'train_sid': 0.4091001714085355, 'val_sis': 0.6724031204134207}
+{'epoch': 28, 'train_sid': 0.4060237563686606, 'val_sis': 0.6726631530878452}
+{'epoch': 29, 'train_sid': 0.40308017756467984, 'val_sis': 0.6731654864035522}
+{'epoch': 30, 'train_sid': 0.4002558258580573, 'val_sis': 0.6734363840835322}
+{'epoch': 31, 'train_sid': 0.3975858331830413, 'val_sis': 0.673841929461564}
+{'epoch': 32, 'train_sid': 0.3950352641903324, 'val_sis': 0.6738650586155646}
+{'epoch': 33, 'train_sid': 0.39261929532628, 'val_sis': 0.6748285552372928}
+{'epoch': 34, 'train_sid': 0.39030260730672767, 'val_sis': 0.6753126660794713}
+{'epoch': 35, 'train_sid': 0.38798082114001853, 'val_sis': 0.6755930632161697}
+{'epoch': 36, 'train_sid': 0.3861461885549404, 'val_sis': 0.6754469148104728}
+{'epoch': 37, 'train_sid': 0.38383500303751156, 'val_sis': 0.6754561842575932}
+{'epoch': 38, 'train_sid': 0.3822838529392525, 'val_sis': 0.6758411018586491}
+{'epoch': 39, 'train_sid': 0.38010925039832977, 'val_sis': 0.6761079894594076}
+{'epoch': 40, 'train_sid': 0.3782435533809073, 'val_sis': 0.6767993481566977}
+{'epoch': 41, 'train_sid': 0.37652572985784505, 'val_sis': 0.6764795140747281}
+{'epoch': 42, 'train_sid': 0.3746156919885565, 'val_sis': 0.6771612879727823}
+{'epoch': 43, 'train_sid': 0.37323024177256925, 'val_sis': 0.6772191946881079}
+{'epoch': 44, 'train_sid': 0.3722963216128173, 'val_sis': 0.6777816744386023}
+{'epoch': 45, 'train_sid': 0.3709601535841271, 'val_sis': 0.6781228009002893}
+{'epoch': 46, 'train_sid': 0.3697768615351783, 'val_sis': 0.6779433159274244}
+{'epoch': 47, 'train_sid': 0.36871411469247606, 'val_sis': 0.6784100007960127}
+{'epoch': 48, 'train_sid': 0.36724122534563514, 'val_sis': 0.6783338677681624}
+{'epoch': 49, 'train_sid': 0.3667009436421924, 'val_sis': 0.6784333954932226}
+{'epoch': 50, 'train_sid': 0.3657324419713315, 'val_sis': 0.6783489863191541}
+{'epoch': 51, 'train_sid': 0.36523734791043366, 'val_sis': 0.6787082395327498}
+{'epoch': 52, 'train_sid': 0.3641790328938284, 'val_sis': 0.6786668093281597}
+{'epoch': 53, 'train_sid': 0.36380499045789977, 'val_sis': 0.6787222690046664}
+{'epoch': 54, 'train_sid': 0.3637199507451352, 'val_sis': 0.678757143191263}
+{'epoch': 55, 'train_sid': 0.3637539625903706, 'val_sis': 0.6788721970206067}
+{'epoch': 56, 'train_sid': 0.36321792120550883, 'val_sis': 0.678830218041765}
+{'epoch': 57, 'train_sid': 0.36302667907726616, 'val_sis': 0.6788272705341704}
+{'epoch': 58, 'train_sid': 0.36274824061511474, 'val_sis': 0.6788163235824484}
+{'epoch': 59, 'train_sid': 0.36268687833238533, 'val_sis': 0.678814039100321}
+wrote results/expB/cb_canon_ecfp1_raman_scaffold_s0/results.json {'sis': 0.6857183558497248, 'cosine': 0.8589382349812237, 'sis_R1_fingerprint': 0.586652904661035, 'sis_R2_multiple_bond': 0.6830000072363455, 'sis_R3_XH_stretch': 0.7127387704725652, 'f1_10': 0.5563647380755176, 'f1_15': 0.6196128515264628, 'f1_20': 0.6674775649305287}
+skip (already done): results/expB/cb_canon_ecfp2_raman_scaffold_s0
+skip (already done): results/expB/cb_canon_ecfp3_raman_scaffold_s0
+skip (already done): results/expB/cb_canon_rdkit_raman_scaffold_s0
+skip (already done): results/expB/knn_ir_scaffold_s0
+skip (already done): results/expB/gine_L1_ir_scaffold_s0
+skip (already done): results/expB/gine_L2_ir_scaffold_s0
+skip (already done): results/expB/gine_L3_ir_scaffold_s0
+skip (already done): results/expB/gine_L4_ir_scaffold_s0
+skip (already done): results/expB/gine_L6_ir_scaffold_s0
+skip (already done): results/expB/cb_canon_ir_scaffold_s0
+skip (already done): results/expB/cb_rand_ir_scaffold_s0
+skip (already done): results/expB/cb_canon_ecfp1_ir_scaffold_s0
+skip (already done): results/expB/cb_canon_ecfp2_ir_scaffold_s0
+skip (already done): results/expB/cb_canon_ecfp3_ir_scaffold_s0
+skip (already done): results/expB/cb_canon_rdkit_ir_scaffold_s0

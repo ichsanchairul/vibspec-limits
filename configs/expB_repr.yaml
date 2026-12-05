@@ -1,0 +1,31 @@
+# Experiment B: representation comparison for SMILES -> spectrum prediction.
+data: data/qm9s_grid4.npz
+out_dir: results/expB
+split_dir: data/splits
+split: scaffold
+seed: 0
+modality: raman                    # raman | ir
+max_molecules: null
+train_fraction: 1.0
+alphas: [0.1, 0.05]
+model:
+  family: chemberta                # chemberta | gine | ecfp_mlp | knn
+  backbone: DeepChem/ChemBERTa-77M-MLM
+  adapt: lora
+  lora_r: 8
+  lora_alpha: 16
+  smiles_mode: canonical           # canonical | randomized
+  tta: 10                          # K random SMILES at test time (invariance probe); 0 = off
+  report_tta_as_main: false
+  feats: none                      # none | ecfp0..ecfp3 | rdkit
+  gine_layers: 4
+  gine_d: 256
+  k: 10
+train:
+  epochs: 60
+  batch_size: 128
+  lr: 1.0e-3
+  lr_mol: 5.0e-4
+  weight_decay: 1.0e-4
+  patience: 10
+  workers: 2

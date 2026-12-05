@@ -1,0 +1,298 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 20818.33it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 275, in <module>
+    main()
+    ~~~~^^
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 137, in main
+    sched = torch.optim.lr_scheduler.LambdaLR(
+        opt, lambda s: min(1.0, (s + 1) / warm) * 0.5 * (1 + math.cos(math.pi * min(1.0, s / total))))
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 395, in __init__
+    super().__init__(optimizer, last_epoch)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 174, in __init__
+    self._initial_step()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 180, in _initial_step
+    self.step()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 282, in step
+    self._update_lr(epoch)
+    ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 288, in _update_lr
+    values = self.get_lr()
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 464, in get_lr
+    base_lr * lmbda(self.last_epoch)
+    ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can't multiply sequence by non-int of type 'float'
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23394.88it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 275, in <module>
+    main()
+    ~~~~^^
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 137, in main
+    sched = torch.optim.lr_scheduler.LambdaLR(
+        opt, lambda s: min(1.0, (s + 1) / warm) * 0.5 * (1 + math.cos(math.pi * min(1.0, s / total))))
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 395, in __init__
+    super().__init__(optimizer, last_epoch)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 174, in __init__
+    self._initial_step()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 180, in _initial_step
+    self.step()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 282, in step
+    self._update_lr(epoch)
+    ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 288, in _update_lr
+    values = self.get_lr()
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 464, in get_lr
+    base_lr * lmbda(self.last_epoch)
+    ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can't multiply sequence by non-int of type 'float'
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 23033.69it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 275, in <module>
+    main()
+    ~~~~^^
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 137, in main
+    sched = torch.optim.lr_scheduler.LambdaLR(
+        opt, lambda s: min(1.0, (s + 1) / warm) * 0.5 * (1 + math.cos(math.pi * min(1.0, s / total))))
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 395, in __init__
+    super().__init__(optimizer, last_epoch)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 174, in __init__
+    self._initial_step()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 180, in _initial_step
+    self.step()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 282, in step
+    self._update_lr(epoch)
+    ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 288, in _update_lr
+    values = self.get_lr()
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 464, in get_lr
+    base_lr * lmbda(self.last_epoch)
+    ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can't multiply sequence by non-int of type 'float'
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 19735.27it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 275, in <module>
+    main()
+    ~~~~^^
+  File "/content/vibspec-limits/src/vibspec/train_clip.py", line 137, in main
+    sched = torch.optim.lr_scheduler.LambdaLR(
+        opt, lambda s: min(1.0, (s + 1) / warm) * 0.5 * (1 + math.cos(math.pi * min(1.0, s / total))))
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 395, in __init__
+    super().__init__(optimizer, last_epoch)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 174, in __init__
+    self._initial_step()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 180, in _initial_step
+    self.step()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 282, in step
+    self._update_lr(epoch)
+    ~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 288, in _update_lr
+    values = self.get_lr()
+  File "/usr/local/lib/python3.13/dist-packages/torch/optim/lr_scheduler.py", line 464, in get_lr
+    base_lr * lmbda(self.last_epoch)
+    ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can't multiply sequence by non-int of type 'float'
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 13279.46it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 5.337092558542888, 'val_R@1': 0.0068, 'temperature': 0.07229471951723099}
+{'epoch': 1, 'train_loss': 4.0843008909469996, 'val_R@1': 0.0292, 'temperature': 0.07056228816509247}
+{'epoch': 2, 'train_loss': 3.510244079125233, 'val_R@1': 0.042, 'temperature': 0.06743359565734863}
+{'epoch': 3, 'train_loss': 3.1199618455691214, 'val_R@1': 0.0712, 'temperature': 0.06444194167852402}
+{'epoch': 4, 'train_loss': 2.8378569132242446, 'val_R@1': 0.0788, 'temperature': 0.06234091892838478}
+{'epoch': 5, 'train_loss': 2.6892184294187107, 'val_R@1': 0.1056, 'temperature': 0.06121021881699562}
+{'epoch': 6, 'train_loss': 2.569529942977123, 'val_R@1': 0.116, 'temperature': 0.06073550507426262}
+{'epoch': 7, 'train_loss': 2.5236094181354227, 'val_R@1': 0.1168, 'temperature': 0.060657575726509094}
+wrote results/expA_paper/main_scaffold_s1/results.json
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 20275.27it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 0, 'train_loss': 5.388549651855078, 'val_R@1': 0.0028, 'temperature': 0.07214925438165665}
+{'epoch': 1, 'train_loss': 4.2326168188681965, 'val_R@1': 0.0116, 'temperature': 0.07099877297878265}
+{'epoch': 2, 'train_loss': 3.5168056915967894, 'val_R@1': 0.0444, 'temperature': 0.06771483272314072}
+{'epoch': 3, 'train_loss': 3.104166981501457, 'val_R@1': 0.074, 'temperature': 0.06458591669797897}
+{'epoch': 4, 'train_loss': 2.843683597369072, 'val_R@1': 0.0948, 'temperature': 0.06246189773082733}
+{'epoch': 5, 'train_loss': 2.6571040550867715, 'val_R@1': 0.1044, 'temperature': 0.061210863292217255}
+{'epoch': 6, 'train_loss': 2.5562157997718225, 'val_R@1': 0.118, 'temperature': 0.06073207035660744}
+{'epoch': 7, 'train_loss': 2.4939036674988575, 'val_R@1': 0.1184, 'temperature': 0.060659009963274}
+wrote results/expA_paper/pe_index_scaffold_s1/results.json
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 22797.47it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 5.388322640687991, 'val_R@1': 0.0044, 'temperature': 0.07205656170845032}
+{'epoch': 1, 'train_loss': 4.164853887680249, 'val_R@1': 0.0244, 'temperature': 0.07045119255781174}
+{'epoch': 2, 'train_loss': 3.4351225235523324, 'val_R@1': 0.0596, 'temperature': 0.06705354154109955}
+{'epoch': 3, 'train_loss': 2.961878831569965, 'val_R@1': 0.0832, 'temperature': 0.06365293264389038}
+{'epoch': 4, 'train_loss': 2.6521329818627772, 'val_R@1': 0.1016, 'temperature': 0.0614384263753891}
+{'epoch': 5, 'train_loss': 2.4845486909915238, 'val_R@1': 0.1172, 'temperature': 0.060290589928627014}
+{'epoch': 6, 'train_loss': 2.3963330067121067, 'val_R@1': 0.1232, 'temperature': 0.059806473553180695}
+{'epoch': 7, 'train_loss': 2.341679790081122, 'val_R@1': 0.1264, 'temperature': 0.05973750352859497}
+wrote results/expA_paper/main_scaffold_s2/results.json
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/53 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 53/53 [00:00<00:00, 20418.67it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: DeepChem/ChemBERTa-77M-MLM
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.decoder.bias      | UNEXPECTED |  | 
+lm_head.decoder.weight    | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+{'epoch': 0, 'train_loss': 5.338619550069173, 'val_R@1': 0.006, 'temperature': 0.07240527123212814}
+{'epoch': 1, 'train_loss': 4.137852506759839, 'val_R@1': 0.0292, 'temperature': 0.07115570455789566}
+{'epoch': 2, 'train_loss': 3.4515831745587864, 'val_R@1': 0.0524, 'temperature': 0.06787404417991638}
+{'epoch': 3, 'train_loss': 2.991012747471149, 'val_R@1': 0.0776, 'temperature': 0.06448832899332047}
+{'epoch': 4, 'train_loss': 2.7220508318680983, 'val_R@1': 0.0908, 'temperature': 0.062289975583553314}
+{'epoch': 5, 'train_loss': 2.517831420287108, 'val_R@1': 0.1116, 'temperature': 0.06100265681743622}
+{'epoch': 6, 'train_loss': 2.408457419811151, 'val_R@1': 0.11, 'temperature': 0.06050620228052139}
+{'epoch': 7, 'train_loss': 2.3703881349319067, 'val_R@1': 0.1188, 'temperature': 0.06043116748332977}
+wrote results/expA_paper/pe_index_scaffold_s2/results.json

@@ -1,0 +1,38 @@
+{
+ "nitrile": {
+  "label": "C≡N stretch, Raman 2200–2350",
+  "n_with": 16366,
+  "n_without": 113368,
+  "median_with": 0.58251953125,
+  "median_without": 0.00028705596923828125,
+  "frac_with_band_gt5pct": 0.999877795429549,
+  "frac_without_band_gt5pct": 0.03233716745466093
+ },
+ "alkyne": {
+  "label": "C≡C stretch, Raman 2050–2300",
+  "n_with": 16979,
+  "n_without": 112755,
+  "median_with": 1.0,
+  "median_without": 0.000255584716796875,
+  "frac_with_band_gt5pct": 0.999646622298133,
+  "frac_without_band_gt5pct": 0.13022038933971886
+ },
+ "carbonyl": {
+  "label": "C=O stretch, IR 1650–1900",
+  "n_with": 44508,
+  "n_without": 85226,
+  "median_with": 1.0,
+  "median_without": 0.0017795562744140625,
+  "frac_with_band_gt5pct": 0.9994383032263863,
+  "frac_without_band_gt5pct": 0.19975124961866098
+ },
+ "hydroxyl": {
+  "label": "O–H stretch, IR 3500–3800",
+  "n_with": 42627,
+  "n_without": 87107,
+  "median_with": 0.253662109375,
+  "median_without": 0.0006256103515625,
+  "frac_with_band_gt5pct": 0.9882234264667934,
+  "frac_without_band_gt5pct": 0.1460732202922842
+ }
+}
