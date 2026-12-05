@@ -1,4 +1,5 @@
 # vibspec-limits
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24870369.svg)](https://doi.org/10.5281/zenodo.24870369)
 
 Code, data and analysis for a study of why graph neural networks predict vibrational (IR and Raman) spectra better than a SMILES chemical language model, and of cross-modal spectrum–structure retrieval with calibrated (conformal) candidate sets.
 
