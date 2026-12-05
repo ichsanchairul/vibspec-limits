@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-0878-8133"
     affiliation: "Department of Chemistry, Faculty of Science and Technology, UIN Raden Fatah Palembang, Indonesia"
 version: 1.3.0
+doi: 10.5281/zenodo.24870370
 date-released: 2026-12-06
 license: MIT
 repository-code: "https://github.com/ichsanchairul/vibspec-limits"
